@@ -24,7 +24,7 @@ export const clean = (s: string) =>
 
 const text = (min: number, max: number, msg: string) =>
   z
-    .string({ required_error: msg })
+    .string({ error: msg })
     .transform(clean)
     .pipe(z.string().min(min, msg).max(max, `Máximo ${max} caracteres.`));
 
@@ -36,9 +36,9 @@ export const leadSchema = z.object({
     .pipe(z.string().regex(/^(\+?57)?3\d{9}$|^(\+?57)?60\d{8}$|^\+\d{8,15}$/, 'Escribe un celular válido, por ejemplo 310 123 4567.')),
   email: z.string().transform(clean).pipe(z.string().email('Escribe un correo válido, por ejemplo nombre@empresa.com.').max(120)),
   company: text(0, 100, '').optional().default(''),
-  interest: z.enum(interestValues, { errorMap: () => ({ message: 'Selecciona qué necesitas.' }) }),
+  interest: z.enum(interestValues, { error: 'Selecciona qué necesitas.' }),
   message: text(10, 600, 'Cuéntanos brevemente qué necesitas (mínimo 10 caracteres).'),
-  consentData: z.literal(true, { errorMap: () => ({ message: 'Debes autorizar el tratamiento de datos para que podamos contactarte.' }) }),
+  consentData: z.literal(true, { error: 'Debes autorizar el tratamiento de datos para que podamos contactarte.' }),
   consentMarketing: z.boolean().optional().default(false),
   // Atribución
   pageUrl: z.string().max(300).optional().default(''),
