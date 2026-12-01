@@ -21,7 +21,7 @@ export default function Recursos() {
         crumbs={[{ name: 'Inicio', path: '/' }, { name: 'Recursos', path: '/recursos/' }]}
         eyebrow="Centro de conocimiento"
         title="Guías legales para gerentes y equipos de pymes"
-        lead="Información clara sobre las decisiones laborales, comerciales, tributarias y de cumplimiento que enfrenta una empresa. Contenido general: para tu caso concreto, consulta con un abogado."
+        lead="Información clara sobre las decisiones laborales, comerciales, tributarias y de cumplimiento que enfrenta una empresa. Contenido general: para su caso concreto, consulte con un abogado."
       />
       <section className="section">
         <div className="container">

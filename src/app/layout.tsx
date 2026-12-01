@@ -18,15 +18,14 @@ const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--f-mono', display:
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'AVENZA LEX | Asesoría legal empresarial por suscripción',
+    default: 'AVENZA LEX | Abogados para empresas y personas en Bogotá',
     template: '%s | AVENZA LEX',
   },
   description:
-    'Asesoría jurídica para empresas por suscripción en Colombia: consultas y documentos ilimitados, línea directa por WhatsApp y respuesta en 48, 24 o 12 horas hábiles.',
+    'Abogados en Bogotá para empresas y personas: planes jurídicos por suscripción desde $666.000 + IVA, deudas, pensiones, trámites y bienestar laboral.',
   applicationName: site.name,
   authors: [{ name: site.legalName }],
   formatDetection: { telephone: false },
-  icons: { icon: '/icon.svg', apple: '/brand/logo-avenza-lex.png' },
   verification: process.env.NEXT_PUBLIC_GSC_VERIFICATION ? { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION } : undefined,
 };
 

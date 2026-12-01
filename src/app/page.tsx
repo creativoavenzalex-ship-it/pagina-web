@@ -3,30 +3,28 @@ import Image from 'next/image';
 import type { Metadata } from 'next';
 import { Icon, Arrow } from '@/components/Icon';
 import { HeroBg, Steps, CtaFinal, ResourceCard } from '@/components/Sections';
-import { NeedCard } from '@/components/NeedCard';
 import { PlansSection } from '@/components/PlansSection';
+import { LaunchPrice } from '@/components/PersonaBits';
 import { Faq } from '@/components/Faq';
-import { needs, solutions } from '@/content/solutions';
-import { exclusions, fairUse } from '@/content/plans';
+import { solutions } from '@/content/solutions';
+import { exclusions, hoursPolicy, cop } from '@/content/plans';
+import { personaLines, startingPoint, membership, launchUntil } from '@/content/personas';
+import { bienestarTiers, bienestarPlanBonus } from '@/content/bienestar';
 import { faqGroups } from '@/content/faqs';
 import { articles } from '@/content/articles';
 import { site, whatsappLink } from '@/lib/site';
 import { pageMeta } from '@/lib/seo';
 
 export const metadata: Metadata = pageMeta({
-  title: 'AVENZA LEX | Asesoría legal empresarial por suscripción',
+  title: 'AVENZA LEX | Abogados para empresas y personas en Bogotá',
   description:
-    'Tu área jurídica por suscripción: consultas y documentos ilimitados, línea directa por WhatsApp y respuesta en 48, 24 o 12 horas hábiles. Diagnóstico gratis.',
+    'Asesoría jurídica por suscripción para empresas desde $666.000 + IVA y soluciones para personas: deudas, pensiones y trámites. Orientación inicial gratis.',
   path: '/',
 });
 
 /*
- * Titulares evaluados para el hero:
- *  A. «Las decisiones importantes de tu empresa merecen un respaldo a la altura.»  ← elegido
- *  B. «Protege lo que has construido. Decide con respaldo jurídico.»
- *  C. «No esperes a tener un problema para tener abogado.»
- * Se elige A: habla de decisiones (no de miedo), encaja con «Legal · Negocios · Finanzas»
- * y deja a B/C como ganchos secundarios en anuncios y secciones.
+ * Titular: «Abogados para empresas y personas en Bogotá» (propuesta del cliente, dic. 2026).
+ * Concentra la búsqueda principal (abogados + Bogotá) y presenta las dos audiencias desde el H1.
  */
 
 function HeroConsole() {
@@ -56,22 +54,22 @@ function HeroConsole() {
                   <small>Gerencia · 9:12</small>
                 </div>
                 <div className="msg in">
-                  Claro. Envíanos la liquidación proyectada; la revisamos con el Método M65 antes del pago.
-                  <small>Abogado asignado · 9:40</small>
+                  Claro. Envíenos la liquidación proyectada; la revisamos con el Método M65 antes del pago.
+                  <small>AVENZA LEX · 9:40</small>
                 </div>
                 <div className="msg in">
-                  Observación: la base debe incluir las comisiones. Te enviamos el ajuste y la carta.
-                  <small>Abogado asignado · 11:05</small>
+                  Observación: la base debe incluir las comisiones. Le enviamos el ajuste y la carta.
+                  <small>AVENZA LEX · 11:05</small>
                 </div>
               </div>
             </div>
             <div className="c-card">
-              <div className="c-label">Diagnóstico inicial</div>
+              <div className="c-label">Informe mensual · horas del plan</div>
               <ul className="checklist">
-                <li><Icon name="check" size={16} className="ok" /> Contratos laborales <em>al día</em></li>
-                <li><Icon name="alert" size={16} className="warn" /> Reglamento interno <em>actualizar</em></li>
-                <li><Icon name="alert" size={16} className="warn" /> Política de datos <em>pendiente</em></li>
-                <li><Icon name="check" size={16} className="ok" /> Contratos con proveedores <em>revisados</em></li>
+                <li><Icon name="check" size={16} className="ok" /> Consultas por WhatsApp <em>1 h 15 min</em></li>
+                <li><Icon name="check" size={16} className="ok" /> Contrato con proveedor <em>1 h 30 min</em></li>
+                <li><Icon name="check" size={16} className="ok" /> Reunión virtual <em>45 min</em></li>
+                <li><Icon name="alert" size={16} className="warn" /> Disponible este mes <em>2 h 30 min</em></li>
               </ul>
               <div className="bar"><i /></div>
             </div>
@@ -85,155 +83,152 @@ function HeroConsole() {
       </div>
       <div className="float-badge b1">
         <span className="ico"><Icon name="doc" size={18} /></span>
-        <span><strong>Documentos ilimitados</strong>Contratos, cartas y actas</span>
+        <span><strong>Cotización escrita</strong>Antes de empezar</span>
       </div>
       <div className="float-badge b2">
         <span className="ico"><Icon name="lock" size={18} /></span>
-        <span><strong>Reserva profesional</strong>Tu información protegida</span>
+        <span><strong>Reserva profesional</strong>Ley 1581 de 2012</span>
       </div>
     </div>
   );
 }
 
+const lineCards = [
+  {
+    href: '/soluciones/',
+    k: 'Para empresas',
+    t: 'Su área jurídica por suscripción',
+    d: 'Laboral, contratos, cartera y procesos disciplinarios, con horas de trabajo profesional al mes y tiempos de respuesta definidos.',
+    from: 'Desde $666.000 al mes + IVA',
+    note: 'Planes Esencial, Empresarial y Corporativo',
+    icon: 'building' as const,
+  },
+  {
+    href: '/personas/',
+    k: 'Para personas',
+    t: 'AVENZA PERSONAS',
+    d: 'Deudas, centrales de riesgo, pensiones, trámites desde el exterior, reclamos de consumidor y arriendos.',
+    from: `Consulta desde ${startingPoint.price}`,
+    note: 'IVA incluido · tarifa de lanzamiento',
+    icon: 'users' as const,
+  },
+  {
+    href: '/bienestar-laboral/',
+    k: 'Para sus trabajadores',
+    t: 'AVENZA BIENESTAR',
+    d: 'Orientación jurídica y financiera confidencial como beneficio laboral para su equipo.',
+    from: 'Desde $19.900 por trabajador al mes + IVA',
+    note: 'Mínimo 15 trabajadores',
+    icon: 'heart' as const,
+  },
+];
+
 export default function Home() {
-  const featured = articles.slice(0, 6);
+  const featured = articles.slice(0, 3);
   return (
     <>
-      {/* 2 · HERO */}
+      {/* HERO */}
       <section className="hero">
         <HeroBg />
         <div className="container">
           <div className="hero-inner">
             <div className="hero-copy">
               <span className="pill">
-                <b>Nuevo</b> Planes de asistencia jurídica para empresas
+                <b>Bogotá</b> Atención presencial y virtual
               </span>
               <h1 className="h-display">
-                Las decisiones importantes de tu empresa merecen <em>un respaldo a la altura.</em>
+                Abogados para empresas y personas <em>en Bogotá.</em>
               </h1>
               <p className="lead" style={{ maxWidth: 580 }}>
-                AVENZA LEX es tu área jurídica por suscripción: abogados que conocen tu empresa, consultas y documentos
-                ilimitados y una línea directa por WhatsApp con tiempos de respuesta definidos.
+                Asesoría jurídica permanente para su empresa y soluciones claras para sus deudas, su pensión y sus trámites. Le
+                decimos qué necesita, cuánto cuesta y cuánto tarda, antes de empezar.
               </p>
               <div className="hero-actions" data-reveal style={{ ['--d' as string]: '240ms' }}>
-                <Link href="#necesidades" className="btn" data-track="cta_click" data-track-label="hero_primary">
-                  Encuentra la solución que necesitas <Arrow />
+                <Link href="#empresas" className="btn" data-track="cta_click" data-track-label="hero_empresa">
+                  Soy empresa <Arrow />
                 </Link>
-                <Link href="#como-funciona" className="btn btn-ghost" data-track="cta_click" data-track-label="hero_secondary">
-                  Conoce cómo podemos ayudarte
+                <Link href="#personas" className="btn btn-ghost" data-track="cta_click" data-track-label="hero_persona">
+                  Soy persona <Arrow />
                 </Link>
               </div>
               <div className="hero-meta" data-reveal style={{ ['--d' as string]: '320ms' }}>
-                <span><Icon name="check" size={16} /> Diagnóstico legal gratuito de 20 min</span>
+                <span><Icon name="check" size={16} /> Orientación inicial gratuita</span>
                 <span><Icon name="check" size={16} /> Sin cláusula de permanencia</span>
+                <span><Icon name="check" size={16} /> Factura electrónica</span>
               </div>
             </div>
             <HeroConsole />
           </div>
 
           <div className="trust-strip" data-reveal>
-            <div><strong>12–48 h</strong><span>Tiempo máximo de respuesta según tu plan (horas hábiles)</span></div>
-            <div><strong>Ilimitadas</strong><span>Consultas por WhatsApp, llamada y correo</span></div>
-            <div><strong>0</strong><span>Cláusulas de permanencia: pagas por periodos</span></div>
-            <div><strong>20 min</strong><span>Diagnóstico legal inicial sin costo</span></div>
+            <div><strong>12–48 h</strong><span>Tiempo máximo de respuesta a empresas, según el plan (horas hábiles)</span></div>
+            <div><strong>4 · 6 · 12+</strong><span>Horas profesionales al mes en los planes empresariales</span></div>
+            <div><strong>0</strong><span>Cláusulas de permanencia: se paga por periodos</span></div>
+            <div><strong>Gratis</strong><span>Orientación inicial: 20 min a empresas, 15 min a personas</span></div>
           </div>
         </div>
       </section>
 
-      {/* 3 · IDENTIFICACIÓN DE NECESIDADES */}
-      <section className="section bg-mist" id="necesidades">
+      {/* TRES LÍNEAS */}
+      <section className="section bg-mist" id="lineas">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">Empieza por tu situación</span>
-            <h2 className="h-2">¿Qué necesitas resolver hoy?</h2>
-            <p className="lead">
-              Elige la situación que más se parece a la tuya. Te mostramos qué la origina, cómo se atiende y qué ganas al
-              resolverla a tiempo.
-            </p>
+            <span className="eyebrow">Tres líneas de servicio</span>
+            <h2 className="h-2">¿Qué necesita resolver?</h2>
+            <p className="lead">Elija la suya. Cada línea tiene alcance, tarifas y condiciones publicadas.</p>
           </div>
-          <div className="needs-grid">
-            {needs.map((n, i) => (
-              <NeedCard key={n.title} n={n} i={i} />
+          <div className="lines-grid">
+            {lineCards.map((c, i) => (
+              <article className="line-card" key={c.t} data-reveal style={{ ['--d' as string]: `${i * 90}ms` }}>
+                <span className="ico-tile"><Icon name={c.icon} size={22} /></span>
+                <span className="kicker">{c.k}</span>
+                <h3>
+                  <Link href={c.href} className="stretched">{c.t}</Link>
+                </h3>
+                <p>{c.d}</p>
+                <span className="from">
+                  {c.from}
+                  <small>{c.note}</small>
+                </span>
+              </article>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 4 · PROPUESTA DE VALOR */}
-      <section className="section" id="por-que">
-        <div className="container value-grid">
-          <div className="stack" data-reveal>
-            <span className="eyebrow">Por qué existe AVENZA LEX</span>
-            <h2 className="h-2">
-              Un abogado no debería aparecer solo cuando <span className="serif-em accent">el problema ya creció.</span>
-            </h2>
-            <div className="pas">
-              <div className="pas-item">
-                <span className="k">El problema</span>
-                <p>Hay decisiones que parecen sencillas hasta que descubres sus implicaciones: una liquidación, un contrato, una base de datos.</p>
-              </div>
-              <div className="pas-item">
-                <span className="k">Lo que suele pasar</span>
-                <p>Pagas por caso, llegas tarde y nadie conoce tu empresa. Un abogado de planta, en cambio, es un costo fijo que pocas pymes sostienen.</p>
-              </div>
-              <div className="pas-item">
-                <span className="k">Nuestra respuesta</span>
-                <p>Una estructura de acompañamiento por suscripción: el respaldo jurídico que necesitas, organizado, con alcance claro y tarifa fija.</p>
-              </div>
-            </div>
-            <div className="row-wrap" style={{ marginTop: 8 }}>
-              <Link href="/soluciones/planes/" className="btn btn-navy" data-track="cta_click" data-track-label="value_planes">
-                Conoce tus alternativas <Arrow />
-              </Link>
-            </div>
-          </div>
-          <div className="value-cards">
-            {[
-              { t: 'Respaldo para decisiones importantes', d: 'Antes de despedir, firmar, contratar o responder a una autoridad, consultas con quien conoce tu empresa.' },
-              { t: 'Todo en un mismo lugar', d: 'Laboral, contratos, cartera, datos personales y temas societarios sin buscar cada servicio por separado.' },
-              { t: 'Atención organizada', d: 'Canal directo, tiempos máximos de respuesta e informe mensual de gestión y procesos.' },
-              { t: 'Alcance claro desde el inicio', d: 'Sabes qué incluye tu plan, qué no y cuánto cuesta lo adicional. Sin letra pequeña.' },
-            ].map((v, i) => (
-              <div className="v-card" key={v.t} data-reveal style={{ ['--d' as string]: `${i * 90}ms` }}>
-                <span className="num">0{i + 1}</span>
-                <h3>{v.t}</h3>
-                <p>{v.d}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 5 · SOLUCIONES: PLANES */}
-      <section className="section bg-dark" id="planes" style={{ overflow: 'hidden' }}>
+      {/* EMPRESAS · PLANES */}
+      <section className="section bg-dark" id="empresas" style={{ overflow: 'hidden' }}>
         <HeroBg />
         <div className="container on-dark">
           <div className="section-head">
-            <span className="eyebrow">Planes de asistencia jurídica</span>
-            <h2 className="h-2">Tu área jurídica, al tamaño de tu empresa.</h2>
+            <span className="eyebrow">Planes empresariales</span>
+            <h2 className="h-2">Un plan al tamaño de su empresa.</h2>
             <p className="lead">
-              Tres planes con consultas, documentos y reuniones virtuales ilimitadas. Cambia la velocidad de respuesta, el
-              acompañamiento presencial y los servicios especializados.
+              Cada plan incluye horas de trabajo profesional al mes para consultas, documentos y reuniones. Pago anticipado,
+              sin permanencia. Valores antes de IVA.
             </p>
           </div>
           <PlansSection source="home" />
           <div className="plans-note">
-            <span>No incluido en ningún plan: {exclusions.join(' ').toLowerCase()}</span>
-            <span>Uso razonable: {fairUse}</span>
+            <span>{hoursPolicy}</span>
+            <span>
+              No incluido: {exclusions.join(' ').toLowerCase()} Si un asunto llega a un juez, se atiende con contrato y honorarios
+              propios, con el descuento de su plan (20, 30 o 40 %).
+            </span>
             <Link href="/soluciones/planes/#comparar" className="link-arrow" style={{ color: '#fff', marginTop: 6 }}>
-              Comparar todos los beneficios <Arrow />
+              Ver comparación completa <Arrow />
             </Link>
           </div>
         </div>
       </section>
 
-      {/* 5b · SOLUCIONES ESPECIALIZADAS */}
+      {/* EMPRESAS · SERVICIOS */}
       <section className="section" id="servicios">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">Servicios especializados</span>
+            <span className="eyebrow">Servicios para empresas</span>
             <h2 className="h-2">Soluciones concretas para situaciones concretas.</h2>
-            <p className="lead">Incluidas o con tarifa preferencial en los planes, y disponibles para empresas que aún no están afiliadas.</p>
+            <p className="lead">Incluidas o con condiciones preferenciales en los planes, y disponibles para empresas sin plan.</p>
           </div>
           <div className="sol-list">
             {solutions.map((s, i) => (
@@ -241,7 +236,7 @@ export default function Home() {
                 <svg className="corner" viewBox="0 0 180 180" aria-hidden="true">
                   <circle cx="120" cy="60" r="80" fill="none" stroke="#e3e7f6" />
                   <circle cx="120" cy="60" r="55" fill="none" stroke="#e3e7f6" />
-                  <path d="M40 150C80 100 120 80 180 74" stroke="#c8102e" strokeWidth="2" fill="none" opacity=".5" />
+                  <path d="M40 150C80 100 120 80 180 74" stroke="#ab1926" strokeWidth="2" fill="none" opacity=".5" />
                 </svg>
                 <span className="ico-tile"><Icon name={s.icon} size={22} /></span>
                 <span className={`provider ${s.provider}`}>{s.provider === 'propio' ? 'Servicio de AVENZA LEX' : 'Red aliada'}</span>
@@ -251,16 +246,6 @@ export default function Home() {
                   </Link>
                 </h3>
                 <p>{s.short}</p>
-                <dl>
-                  <div>
-                    <dt>Para quién</dt>
-                    <dd>{s.forWho[0]}</dd>
-                  </div>
-                  <div>
-                    <dt>Qué ganas</dt>
-                    <dd>{s.benefits[0].title}: {s.benefits[0].text}</dd>
-                  </div>
-                </dl>
                 <span className="link-arrow">
                   Conocer más <Arrow />
                 </span>
@@ -270,94 +255,143 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 6 · CÓMO FUNCIONA */}
-      <section className="section bg-dark" id="como-funciona">
-        <div className="container on-dark">
-          <div className="section-head center">
-            <span className="eyebrow">Cómo funciona</span>
-            <h2 className="h-2">De la duda al siguiente paso, en cuatro etapas.</h2>
-            <p className="lead">Sin trámites innecesarios. Sabes qué pasa en cada momento y quién te atiende.</p>
-          </div>
-          <Steps />
-          <div className="center" style={{ marginTop: 56 }}>
-            <a className="btn btn-wa" href={whatsappLink({ source: 'home-como-funciona' })} target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-track-label="como_funciona">
-              <Icon name="whatsapp" size={18} /> Empezar por WhatsApp
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* 7 · CONFIANZA */}
-      <section className="section bg-mist" id="confianza">
+      {/* PERSONAS */}
+      <section className="section bg-mist" id="personas">
         <div className="container">
-          <div className="section-head">
-            <span className="eyebrow">Confianza</span>
-            <h2 className="h-2">¿Por qué confiar en AVENZA LEX?</h2>
-            <p className="lead">Porque te mostramos, por escrito, cómo trabajamos: tiempos, alcance, exclusiones y quién responde por la firma.</p>
-          </div>
-          <div className="trust-grid">
-            <div className="trust-card span2" data-reveal>
-              <span className="ico-tile"><Icon name="clock" size={22} /></span>
-              <h3>Tiempos de respuesta comprometidos</h3>
-              <p>
-                Cada plan define un tiempo máximo de respuesta en horas hábiles: 48 (Esencial), 24 (Empresarial) y 12
-                (Corporativo). Sabes cuándo vas a tener una respuesta antes de preguntar.
+          <div className="row-wrap" style={{ justifyContent: 'space-between', alignItems: 'end', marginBottom: 40 }}>
+            <div className="section-head" style={{ marginBottom: 0 }}>
+              <span className="eyebrow">AVENZA PERSONAS</span>
+              <h2 className="h-2">Su plata, sus trámites y sus derechos.</h2>
+              <p className="lead">
+                Revisamos su caso, le explicamos las alternativas y hacemos la gestión por usted, en Bogotá o desde cualquier
+                país. Tarifas de lanzamiento hasta el {launchUntil}, IVA incluido.
               </p>
             </div>
-            <div className="trust-card" data-reveal style={{ ['--d' as string]: '90ms' }}>
-              <span className="ico-tile"><Icon name="lock" size={22} /></span>
-              <h3>Confidencialidad</h3>
-              <p>La información de tu empresa se maneja con reserva profesional y conforme a la Ley 1581 de 2012.</p>
+            <Link href="/personas/" className="btn btn-ghost" data-track="cta_click" data-track-label="home_personas">
+              Ver servicios y tarifas <Arrow />
+            </Link>
+          </div>
+          <div className="persona-grid">
+            {personaLines.map((l, i) => (
+              <article className="persona-card" key={l.slug} data-reveal style={{ ['--d' as string]: `${(i % 3) * 80}ms` }}>
+                <span className="ico-tile"><Icon name={l.icon} size={22} /></span>
+                <h3>
+                  <Link href={`/personas/${l.slug}/`} className="stretched">{l.name}</Link>
+                </h3>
+                <p>{l.short}</p>
+                <span className="price-tag">{l.from}</span>
+              </article>
+            ))}
+          </div>
+          <div className="offer-row">
+            <div className="panel">
+              <h3>Punto de partida: consulta y revisión de documentos</h3>
+              <p><LaunchPrice regular={startingPoint.regular} price={`${startingPoint.price} IVA incluido`} /></p>
+              <p className="muted">Le entregamos por escrito sus alternativas y la cotización. Si contrata dentro de los 15 días siguientes, abonamos el 50 % de la consulta a sus honorarios.</p>
             </div>
-            <div className="trust-card" data-reveal>
-              <span className="ico-tile"><Icon name="doc" size={22} /></span>
-              <h3>Alcance transparente</h3>
-              <p>Publicamos qué incluye cada plan, qué no incluye y el uso razonable de los servicios ilimitados.</p>
+            <div className="panel">
+              <h3>Membresía: {membership.monthly.price} al mes o {membership.yearly.price} al año</h3>
+              <p className="muted">Una orientación de 30 minutos al mes, 15 % de descuento en todos los servicios y una revisión anual de su historial en centrales de riesgo.</p>
             </div>
-            <div className="trust-card" data-reveal style={{ ['--d' as string]: '90ms' }}>
-              <span className="ico-tile"><Icon name="chart" size={22} /></span>
-              <h3>Informe mensual de gestión</h3>
-              <p>Cada mes recibes el estado de tus consultas, documentos y procesos. En el plan Corporativo, con reunión de cierre.</p>
+          </div>
+          <p className="muted" style={{ fontSize: 14, marginTop: 18, maxWidth: 820 }}>
+            No garantizamos descuentos, eliminaciones de reportes, puntajes crediticios ni aprobaciones: la decisión final es de la
+            entidad. Solo pedimos eliminar un reporte cuando existe una causal legal.
+          </p>
+        </div>
+      </section>
+
+      {/* BIENESTAR */}
+      <section className="section bg-dark" id="bienestar" style={{ overflow: 'hidden' }}>
+        <HeroBg />
+        <div className="container on-dark value-grid">
+          <div className="stack" data-reveal>
+            <span className="eyebrow">AVENZA BIENESTAR</span>
+            <h2 className="h-2">Un beneficio que su equipo sí va a usar.</h2>
+            <p className="lead">
+              Las deudas y los trámites pendientes se notan en la concentración. Cada trabajador inscrito recibe una orientación
+              personal de 20 minutos al mes, una charla virtual mensual, modelos de peticiones y 15 % de descuento en AVENZA
+              PERSONAS.
+            </p>
+            <p>
+              La empresa recibe un informe trimestral sin datos personales, una sola factura y la cláusula modelo para pactarlo
+              como beneficio no salarial (art. 128 CST). Nadie en la empresa sabe quién consulta ni sobre qué.
+            </p>
+            <div className="row-wrap">
+              <Link href="/bienestar-laboral/" className="btn" data-track="cta_click" data-track-label="home_bienestar">
+                Conocer AVENZA BIENESTAR <Arrow />
+              </Link>
             </div>
-            <div className="trust-card" data-reveal style={{ ['--d' as string]: '180ms' }}>
-              <span className="ico-tile"><Icon name="link" size={22} /></span>
-              <h3>Red aliada identificada</h3>
-              <p>Te decimos qué presta AVENZA LEX directamente y qué un aliado, como el centro de conciliación con tarifa preferencial.</p>
+          </div>
+          <div className="tier-table" role="table" aria-label="Valor de AVENZA BIENESTAR por trabajador al mes" data-reveal>
+            <div className="tier-row head" role="row">
+              <span role="columnheader">Trabajadores</span>
+              <span role="columnheader">Por trabajador al mes</span>
             </div>
+            {bienestarTiers.map((t) => (
+              <div className="tier-row" role="row" key={t.range}>
+                <span role="cell">{t.range}</span>
+                <strong role="cell">{cop(t.price)} <small>+ IVA</small></strong>
+              </div>
+            ))}
+            <div className="tier-foot">Mínimo 15 trabajadores. Sin permanencia. {bienestarPlanBonus}</div>
           </div>
         </div>
       </section>
 
-      {/* 7b · QUIÉN RESPONDE */}
-      <section className="section">
+      {/* QUIÉN RESPONDE */}
+      <section className="section" id="confianza">
         <div className="container founder">
           <Image
             src="/img/equipo/fredy-hernandez.jpg"
-            alt="Fredy Hernando Hernández Camacho, representante legal de AVENZA LEX"
+            alt="Fredy Hernando Hernández Camacho, socio y representante legal de AVENZA LEX"
             width={900}
             height={1200}
             sizes="(min-width: 900px) 420px, 100vw"
             className="founder-photo"
           />
           <div className="stack">
-            <span className="eyebrow">Quién responde por la firma</span>
-            <h2 className="h-2">Detrás de cada respuesta hay una persona que da la cara.</h2>
+            <span className="eyebrow">Quién responde</span>
+            <h2 className="h-2">Una firma dirigida por sus socios, que atienden personalmente cada cuenta.</h2>
             <p className="lead">
-              AVENZA LEX nació para que las empresas tengan a quién llamar antes de tomar una decisión importante, no después.
-              Cada plan tiene un abogado asignado y la firma responde por el trabajo de su equipo.
+              {site.legalName} es una firma de Bogotá. Somos facilitadores: analizamos cada situación, proponemos alternativas y
+              acompañamos su ejecución, con respuesta rápida y una línea directa por WhatsApp.
             </p>
+            <ul className="ticks">
+              <li><Icon name="clock" size={16} /> Tiempos máximos de respuesta por plan: 48, 24 o 12 horas hábiles.</li>
+              <li><Icon name="chart" size={16} /> Informe mensual de gestión con el detalle de las horas usadas.</li>
+              <li><Icon name="doc" size={16} /> Alcance, exclusiones y tarifas publicados. Cotización escrita antes de empezar.</li>
+              <li><Icon name="lock" size={16} /> Reserva profesional y tratamiento de datos conforme a la Ley 1581 de 2012.</li>
+            </ul>
             <p className="founder-sign">
               <strong>{site.legalRep}</strong>
-              <span>Representante legal, {site.legalName}</span>
+              <span>Socio y representante legal · Abogado y conciliador extrajudicial</span>
             </p>
             <div className="row-wrap">
-              <Link href="/nosotros/" className="btn btn-ghost">Conoce la firma</Link>
+              <Link href="/nosotros/" className="btn btn-ghost">Conozca la firma</Link>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 8 · CENTRO DE CONOCIMIENTO */}
+      {/* CÓMO TRABAJAMOS */}
+      <section className="section bg-dark" id="como-funciona">
+        <div className="container on-dark">
+          <div className="section-head center">
+            <span className="eyebrow">Cómo trabajamos</span>
+            <h2 className="h-2">De la duda al siguiente paso, en cuatro etapas.</h2>
+            <p className="lead">Sin trámites innecesarios. Usted sabe qué pasa en cada momento y quién le atiende.</p>
+          </div>
+          <Steps />
+          <div className="center" style={{ marginTop: 56 }}>
+            <a className="btn btn-wa" href={whatsappLink({ source: 'home-como-funciona' })} target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-track-label="como_funciona">
+              <Icon name="whatsapp" size={18} /> Escribir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* CENTRO DE CONOCIMIENTO */}
       <section className="section" id="recursos">
         <div className="container">
           <div className="row-wrap" style={{ justifyContent: 'space-between', alignItems: 'end', marginBottom: 48 }}>
@@ -378,7 +412,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 9 · FAQ */}
+      {/* FAQ */}
       <section className="section bg-mist" id="preguntas">
         <div className="container">
           <div className="section-head">
@@ -389,8 +423,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 10 · CONVERSIÓN FINAL */}
-      <CtaFinal source="home-cta" />
+      <CtaFinal source="home-cta" defaultInterest="no-se" />
     </>
   );
 }

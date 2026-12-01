@@ -7,9 +7,9 @@ import { pageMeta } from '@/lib/seo';
 import { site } from '@/lib/site';
 
 export const metadata: Metadata = pageMeta({
-  title: 'Nosotros: firma de asesoría legal empresarial en Bogotá',
+  title: 'Nosotros: firma de abogados en Bogotá',
   description:
-    'Conoce AVENZA LEX S.A.S.: firma bogotana de asistencia jurídica empresarial por suscripción. Legal, negocios y finanzas con un modelo de atención organizado.',
+    'AVENZA LEX S.A.S.: firma bogotana dirigida por sus socios. Planes jurídicos para empresas, servicios para personas y bienestar laboral.',
   path: '/nosotros/',
 });
 
@@ -19,8 +19,8 @@ export default function Nosotros() {
       <PageHero
         crumbs={[{ name: 'Inicio', path: '/' }, { name: 'Nosotros', path: '/nosotros/' }]}
         eyebrow="Nosotros"
-        title="Conectamos las decisiones de tu empresa con el respaldo jurídico que necesitan."
-        lead="AVENZA LEX S.A.S. es una firma de Bogotá que integra lo legal, los negocios y las finanzas en un modelo de asistencia jurídica por suscripción para empresas."
+        title="Somos facilitadores: analizamos, proponemos y acompañamos."
+        lead="AVENZA LEX S.A.S. es una firma de Bogotá, dirigida por sus socios, que integra lo legal, los negocios y las finanzas para empresas, personas y trabajadores."
       />
       <section className="section">
         <div className="container value-grid">
@@ -32,17 +32,18 @@ export default function Nosotros() {
               paga. Creamos AVENZA LEX para que el respaldo jurídico esté presente antes, en las decisiones de todos los días.
             </p>
             <p className="muted">
-              Nuestro modelo combina un canal directo de atención, tiempos máximos de respuesta, documentos ilimitados y
-              servicios especializados como la auditoría de liquidaciones con el Método M65 y el cobro de cartera por honorario
-              de éxito.
+              Para las empresas, planes por suscripción con horas de trabajo profesional al mes, canal directo y tiempos máximos
+              de respuesta. Para las personas, AVENZA PERSONAS: deudas, pensiones, trámites y reclamos con tarifas publicadas.
+              Y para los equipos de trabajo, AVENZA BIENESTAR. Cuando un asunto requiere un especialista, lo coordinamos con
+              nuestra red de abogados aliados.
             </p>
           </div>
           <div className="value-cards">
             {[
               { i: 'shield' as const, t: 'Legal', d: 'Laboral, seguridad social, contratos, procesos disciplinarios, datos personales y asuntos societarios.' },
               { i: 'building' as const, t: 'Negocios', d: 'Contratos con clientes y proveedores, protección de marca y decisiones de la gerencia con soporte.' },
-              { i: 'coins' as const, t: 'Finanzas', d: 'Cobro de cartera, orden en la nómina y asuntos tributarios en coordinación con tu contador.' },
-              { i: 'lock' as const, t: 'Reserva', d: 'La información de cada empresa se maneja con confidencialidad profesional.' },
+              { i: 'coins' as const, t: 'Finanzas', d: 'Cobro de cartera, orden en la nómina y asuntos tributarios en coordinación con su contador.' },
+              { i: 'lock' as const, t: 'Reserva', d: 'La información de cada cliente se maneja con reserva profesional y conforme a la Ley 1581 de 2012.' },
             ].map((v, k) => (
               <div className="v-card" key={v.t} data-reveal style={{ ['--d' as string]: `${k * 90}ms` }}>
                 <span className="ico-tile"><Icon name={v.i} size={20} /></span>
@@ -62,18 +63,19 @@ export default function Nosotros() {
           </div>
           <div className="trust-grid">
             <figure className="person">
-              <Image src="/img/equipo/fredy-hernandez.jpg" alt="Fredy Hernando Hernández Camacho, representante legal de AVENZA LEX" width={900} height={1200} sizes="(min-width: 768px) 360px, 100vw" />
+              <Image src="/img/equipo/fredy-hernandez.jpg" alt="Fredy Hernando Hernández Camacho, socio y representante legal de AVENZA LEX" width={900} height={1200} sizes="(min-width: 768px) 360px, 100vw" />
               <figcaption>
                 <strong>{site.legalRep}</strong>
-                <span>Representante legal · {site.legalName}</span>
+                <span>Socio y representante legal · Abogado y conciliador extrajudicial</span>
               </figcaption>
             </figure>
             <div className="trust-card span2">
               <span className="ico-tile"><Icon name="link" size={22} /></span>
-              <h3>Equipo de abogados y red aliada</h3>
+              <h3>Socios que atienden cada cuenta y red aliada</h3>
               <p>
-                Cada empresa afiliada cuenta con un abogado asignado y el respaldo del equipo de la firma. Las conciliaciones se
-                realizan en un centro de conciliación aliado y los asuntos tributarios se coordinan con el contador de la empresa.
+                La firma está dirigida por sus dos socios, que atienden personalmente cada cuenta. Cuando un asunto requiere un
+                especialista, lo coordinamos con nuestra red de abogados aliados. Las conciliaciones se realizan en un centro de
+                conciliación aliado y los asuntos tributarios se coordinan con el contador de la empresa.
               </p>
             </div>
           </div>

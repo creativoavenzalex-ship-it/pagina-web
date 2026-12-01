@@ -22,7 +22,7 @@ export const categories: {
   {
     slug: 'seguridad-social',
     name: 'Seguridad social y UGPP',
-    description: 'Aportes a salud, pensión y parafiscales, fiscalización de la UGPP y cómo preparar a tu empresa antes de un requerimiento.',
+    description: 'Aportes a salud, pensión y parafiscales, fiscalización de la UGPP y cómo preparar a su empresa antes de un requerimiento.',
     seoTitle: 'UGPP y seguridad social para empresas',
     metaDescription: 'Qué revisa la UGPP, cómo se calcula la base de aportes y qué hacer si llega un requerimiento. Guías para empleadores en Colombia.',
     hue: 200,
@@ -38,7 +38,7 @@ export const categories: {
   {
     slug: 'comercial-y-contratos',
     name: 'Comercial y contratos',
-    description: 'Contratos con clientes y proveedores, confidencialidad y cobro de cartera: cómo proteger la caja de tu empresa.',
+    description: 'Contratos con clientes y proveedores, confidencialidad y cobro de cartera: cómo proteger la caja de su empresa.',
     seoTitle: 'Contratos comerciales y cobro de cartera',
     metaDescription: 'Cláusulas clave en contratos con proveedores y la ruta para cobrar a un cliente que no paga. Guías comerciales para empresas.',
     hue: 250,
@@ -54,9 +54,9 @@ export const categories: {
   {
     slug: 'propiedad-intelectual',
     name: 'Propiedad intelectual',
-    description: 'Registro de marca y protección de los activos intangibles de tu negocio.',
+    description: 'Registro de marca y protección de los activos intangibles de su negocio.',
     seoTitle: 'Registro de marca y propiedad intelectual',
-    metaDescription: 'Cómo registrar una marca en Colombia ante la SIC y convertir tu nombre comercial en un activo. Guías para empresas.',
+    metaDescription: 'Cómo registrar una marca en Colombia ante la SIC y convertir su nombre comercial en un activo. Guías para empresas.',
     hue: 350,
   },
   {
@@ -64,15 +64,15 @@ export const categories: {
     name: 'Protección de datos',
     description: 'Ley 1581 de 2012 aplicada a WhatsApp, formularios y bases de datos de clientes.',
     seoTitle: 'Protección de datos personales para empresas',
-    metaDescription: 'Autorización, política de tratamiento y bases de datos: lo que tu empresa debe cumplir en WhatsApp y formularios según la Ley 1581.',
+    metaDescription: 'Autorización, política de tratamiento y bases de datos: lo que su empresa debe cumplir en WhatsApp y formularios según la Ley 1581.',
     hue: 190,
   },
   {
     slug: 'gestion-legal-pyme',
     name: 'Gestión legal de la pyme',
-    description: 'Cómo organizar la asesoría jurídica de tu empresa: abogado de planta, por caso o por suscripción.',
+    description: 'Cómo organizar la asesoría jurídica de su empresa: abogado de planta, por caso o por suscripción.',
     seoTitle: 'Asesoría legal para pymes: cómo elegir',
-    metaDescription: 'Abogado de planta, por caso o por suscripción: compara modelos de asesoría legal para pymes y elige según el tamaño de tu empresa.',
+    metaDescription: 'Abogado de planta, por caso o por suscripción: compara modelos de asesoría legal para pymes y elige según el tamaño de su empresa.',
     hue: 230,
   },
 ];

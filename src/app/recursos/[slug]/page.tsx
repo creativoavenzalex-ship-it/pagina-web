@@ -109,7 +109,7 @@ export default async function ArticlePage({ params }: Props) {
 
             <p className="disclaimer">
               Este contenido es informativo y general; no constituye asesoría jurídica personalizada ni crea una relación
-              abogado-cliente. La normativa puede cambiar: verifica la vigencia y consulta tu caso con un profesional.
+              abogado-cliente. La normativa puede cambiar: verifique la vigencia y consulte su caso con un profesional.
             </p>
             <nav className="row-wrap" aria-label="Artículos anterior y siguiente" style={{ justifyContent: 'space-between' }}>
               {prev ? <Link className="link-arrow" href={`/recursos/${prev.slug}/`}>← {prev.title}</Link> : <span />}

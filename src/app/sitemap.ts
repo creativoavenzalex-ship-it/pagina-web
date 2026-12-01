@@ -4,6 +4,7 @@ import { articles } from '@/content/articles';
 import { categories } from '@/content/categories';
 import { solutions } from '@/content/solutions';
 import { plans } from '@/content/plans';
+import { personaLines } from '@/content/personas';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date('2026-12-01');
@@ -19,6 +20,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     s('/soluciones/planes/', 0.95, 'weekly'),
     ...plans.map((p) => s(`/soluciones/planes/${p.id}/`, 0.85)),
     ...solutions.map((x) => s(`/soluciones/${x.slug}/`, 0.85)),
+    s('/personas/', 0.95, 'weekly'),
+    ...personaLines.map((l) => s(`/personas/${l.slug}/`, 0.85)),
+    s('/bienestar-laboral/', 0.9),
     s('/recursos/', 0.8, 'weekly'),
     ...categories.map((c) => s(`/recursos/categoria/${c.slug}/`, 0.6, 'weekly')),
     ...articles.map((a) => s(`/recursos/${a.slug}/`, 0.7, 'monthly', new Date(a.updatedAt))),

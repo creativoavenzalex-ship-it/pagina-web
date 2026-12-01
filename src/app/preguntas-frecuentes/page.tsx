@@ -21,7 +21,7 @@ export default function FaqPage() {
         crumbs={[{ name: 'Inicio', path: '/' }, { name: 'Preguntas frecuentes', path: '/preguntas-frecuentes/' }]}
         eyebrow="Preguntas frecuentes"
         title="Preguntas frecuentes sobre AVENZA LEX"
-        lead="Cómo funciona la asesoría legal por suscripción, qué incluye cada plan y cómo protegemos tu información."
+        lead="Planes para empresas, servicios para personas, AVENZA BIENESTAR y cómo protegemos su información."
       />
       <section className="section">
         <div className="container">

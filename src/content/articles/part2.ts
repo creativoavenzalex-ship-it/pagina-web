@@ -10,9 +10,9 @@ export const articlesPart2: Article[] = [
     title: '7 cláusulas que todo contrato con proveedores debe tener',
     seoTitle: '7 cláusulas clave en un contrato con proveedores',
     metaDescription:
-      'Objeto medible, anticipo con póliza, multas, confidencialidad, propiedad intelectual, terminación y conflictos: las 7 cláusulas que protegen a tu pyme.',
+      'Objeto medible, anticipo con póliza, multas, confidencialidad, propiedad intelectual, terminación y conflictos: las 7 cláusulas que protegen a su pyme.',
     excerpt:
-      'Pagaste el anticipo y el proveedor no entregó. Estas siete cláusulas definen qué pasa en ese momento y te dan herramientas para actuar.',
+      'Usted pagó el anticipo y el proveedor no entregó. Estas siete cláusulas definen qué pasa en ese momento y le dan herramientas para actuar.',
     keyword: 'cláusulas contrato con proveedores',
     relatedKeywords: [
       'contrato de suministro pyme',
@@ -25,11 +25,11 @@ export const articlesPart2: Article[] = [
     publishedAt: '2026-12-01',
     updatedAt: '2026-12-01',
     intro:
-      'Un buen contrato con proveedores debe tener, como mínimo, siete cláusulas: objeto y entregables medibles, forma de pago y garantía del anticipo, plazos con multas o cláusula penal, confidencialidad, propiedad de lo que se produce, terminación anticipada y un mecanismo claro para resolver conflictos. Con ellas, cuando algo sale mal, ya sabes qué pasa, quién responde y cómo reclamar.',
+      'Un buen contrato con proveedores debe tener, como mínimo, siete cláusulas: objeto y entregables medibles, forma de pago y garantía del anticipo, plazos con multas o cláusula penal, confidencialidad, propiedad de lo que se produce, terminación anticipada y un mecanismo claro para resolver conflictos. Con ellas, cuando algo sale mal, ya sabe qué pasa, quién responde y cómo reclamar.',
     body: [
       {
         type: 'p',
-        text: 'Le pagaste el anticipo a un proveedor, pasaron las semanas y la entrega nunca llegó. Revisas el contrato y descubres que dice poco: un objeto genérico, un valor y una firma. No hay fecha exacta, no hay multa, no hay garantía sobre el dinero que ya giraste. En ese punto, cada reclamo se vuelve una discusión de interpretación. Esta guía repasa las siete cláusulas que, en la práctica, más protegen a una pyme cuando contrata bienes o servicios.',
+        text: 'Usted le pagó el anticipo a un proveedor, pasaron las semanas y la entrega nunca llegó. Revisa el contrato y descubre que dice poco: un objeto genérico, un valor y una firma. No hay fecha exacta, no hay multa, no hay garantía sobre el dinero que ya giró. En ese punto, cada reclamo se vuelve una discusión de interpretación. Esta guía repasa las siete cláusulas que, en la práctica, más protegen a una pyme cuando contrata bienes o servicios.',
       },
       { type: 'h2', id: 'objeto-y-entregables', text: '1. Objeto y entregables medibles' },
       {
@@ -57,17 +57,17 @@ export const articlesPart2: Article[] = [
       {
         type: 'ul',
         items: [
-          'Define el porcentaje del anticipo y los hitos para los pagos restantes.',
-          'Exige la póliza antes de girar el anticipo y verifica que el beneficiario sea tu empresa.',
-          'Considera también una póliza de cumplimiento y, según el caso, de calidad del bien o servicio.',
-          'Establece que los pagos se hacen contra factura y acta de recibo.',
+          'Defina el porcentaje del anticipo y los hitos para los pagos restantes.',
+          'Exija la póliza antes de girar el anticipo y verifique que el beneficiario sea su empresa.',
+          'Considere también una póliza de cumplimiento y, según el caso, de calidad del bien o servicio.',
+          'Establezca que los pagos se hacen contra factura y acta de recibo.',
         ],
       },
       {
         type: 'callout',
         tone: 'example',
         title: 'Ejemplo práctico (hipotético)',
-        text: 'Imagina una empresa de alimentos que contrata la fabricación de 5.000 empaques y paga el 40 % por adelantado. El contrato exige póliza de buen manejo del anticipo y un cronograma con entregas parciales. A la tercera semana el proveedor deja de responder. Como el contrato fija fechas, tiene póliza y define cómo se declara el incumplimiento, la empresa puede documentar el retraso, requerir por escrito al proveedor y, si no hay respuesta, presentar la reclamación ante la aseguradora con los soportes. Sin esas cláusulas, el camino sería mucho más largo e incierto.',
+        text: 'Imagine una empresa de alimentos que contrata la fabricación de 5.000 empaques y paga el 40 % por adelantado. El contrato exige póliza de buen manejo del anticipo y un cronograma con entregas parciales. A la tercera semana el proveedor deja de responder. Como el contrato fija fechas, tiene póliza y define cómo se declara el incumplimiento, la empresa puede documentar el retraso, requerir por escrito al proveedor y, si no hay respuesta, presentar la reclamación ante la aseguradora con los soportes. Sin esas cláusulas, el camino sería mucho más largo e incierto.',
       },
       { type: 'h2', id: 'plazos-multas-clausula-penal', text: '3. Plazos, multas y cláusula penal' },
       {
@@ -82,27 +82,27 @@ export const articlesPart2: Article[] = [
       { type: 'h3', id: 'clausula-penal', text: 'Cláusula penal' },
       {
         type: 'p',
-        text: 'La cláusula penal es una suma pactada de antemano para el caso de incumplimiento. Su utilidad es que evita discusiones largas sobre el monto del perjuicio. Conviene redactar con cuidado si la pena es compatible con reclamar además los perjuicios y cómo se descuenta de saldos pendientes, porque una redacción ambigua puede limitar lo que realmente puedes cobrar.',
+        text: 'La cláusula penal es una suma pactada de antemano para el caso de incumplimiento. Su utilidad es que evita discusiones largas sobre el monto del perjuicio. Conviene redactar con cuidado si la pena es compatible con reclamar además los perjuicios y cómo se descuenta de saldos pendientes, porque una redacción ambigua puede limitar lo que realmente puede cobrar.',
       },
       { type: 'h2', id: 'confidencialidad-nda', text: '4. Confidencialidad y acuerdo NDA' },
       {
         type: 'p',
-        text: 'Muchos proveedores acceden a tus precios, bases de clientes, fórmulas, procesos o planes comerciales. La cláusula de confidencialidad, o un **acuerdo de confidencialidad (NDA)** independiente, define qué información es reservada, para qué puede usarse, por cuánto tiempo se mantiene la obligación y qué ocurre al terminar la relación (devolución o destrucción de la información).',
+        text: 'Muchos proveedores acceden a sus precios, bases de clientes, fórmulas, procesos o planes comerciales. La cláusula de confidencialidad, o un **acuerdo de confidencialidad (NDA)** independiente, define qué información es reservada, para qué puede usarse, por cuánto tiempo se mantiene la obligación y qué ocurre al terminar la relación (devolución o destrucción de la información).',
       },
       {
         type: 'p',
-        text: 'Si el proveedor trata datos personales de tus clientes o trabajadores, el contrato también debería regular ese tratamiento como encargado, con instrucciones y medidas de seguridad, en línea con el régimen de protección de datos.',
+        text: 'Si el proveedor trata datos personales de sus clientes o trabajadores, el contrato también debería regular ese tratamiento como encargado, con instrucciones y medidas de seguridad, en línea con el régimen de protección de datos.',
       },
       { type: 'h2', id: 'propiedad-intelectual', text: '5. Propiedad de lo que se produce' },
       {
         type: 'p',
-        text: 'Logos, software, fotografías, textos, moldes, planos: si un proveedor los crea para tu empresa, no asumas que automáticamente son tuyos. En materia de derecho de autor, la regla de la obra por encargo tiene requisitos y conviene que el contrato los recoja de forma expresa. La cláusula de **propiedad intelectual** debe decir quién es titular de los derechos patrimoniales, si se ceden o se licencian, para qué territorios y usos, y si el proveedor puede reutilizar elementos en trabajos para terceros.',
+        text: 'Logos, software, fotografías, textos, moldes, planos: si un proveedor los crea para su empresa, no asuma que automáticamente son suyos. En materia de derecho de autor, la regla de la obra por encargo tiene requisitos y conviene que el contrato los recoja de forma expresa. La cláusula de **propiedad intelectual** debe decir quién es titular de los derechos patrimoniales, si se ceden o se licencian, para qué territorios y usos, y si el proveedor puede reutilizar elementos en trabajos para terceros.',
       },
       {
         type: 'callout',
         tone: 'warning',
         title: 'Ojo con los entregables digitales',
-        text: 'Pide también los archivos fuente y las credenciales de cualquier plataforma creada a nombre de tu empresa. Más de una pyme ha descubierto, al cambiar de proveedor, que no tiene acceso a su propio sitio web o a los archivos editables de su marca.',
+        text: 'Pida también los archivos fuente y las credenciales de cualquier plataforma creada a nombre de su empresa. Más de una pyme ha descubierto, al cambiar de proveedor, que no tiene acceso a su propio sitio web o a los archivos editables de su marca.',
       },
       { type: 'h2', id: 'terminacion-anticipada', text: '6. Terminación anticipada' },
       {
@@ -138,21 +138,21 @@ export const articlesPart2: Article[] = [
       },
       {
         type: 'p',
-        text: 'Si eliges arbitraje, revisa que la cláusula indique el centro, el número de árbitros y la ciudad, porque los costos de un tribunal pueden ser altos frente a contratos pequeños. Una cláusula escalonada (arreglo directo, luego conciliación y luego juez o árbitro) suele dar orden al conflicto.',
+        text: 'Si elige arbitraje, revise que la cláusula indique el centro, el número de árbitros y la ciudad, porque los costos de un tribunal pueden ser altos frente a contratos pequeños. Una cláusula escalonada (arreglo directo, luego conciliación y luego juez o árbitro) suele dar orden al conflicto.',
       },
-      { type: 'h3', id: 'como-revisar-tus-contratos', text: 'Antes de cerrar: cómo revisar los contratos que ya firmaste' },
+      { type: 'h3', id: 'como-revisar-tus-contratos', text: 'Antes de cerrar: cómo revisar los contratos que ya firmó' },
       {
         type: 'p',
-        text: 'No hace falta rehacer todos tus contratos de una vez. Empieza por los proveedores que manejan anticipos altos, información sensible o entregables estratégicos, y verifica:',
+        text: 'No hace falta rehacer todos sus contratos de una vez. Empiece por los proveedores que manejan anticipos altos, información sensible o entregables estratégicos, y verifique:',
       },
       {
         type: 'ul',
         items: [
           '¿El objeto describe entregables medibles?',
-          '¿Hay pólizas vigentes y a favor de tu empresa?',
+          '¿Hay pólizas vigentes y a favor de su empresa?',
           '¿Existen fechas y consecuencias por retraso?',
           '¿Está claro quién es dueño de lo que se produce?',
-          '¿Sabes cómo terminar y ante quién reclamar?',
+          '¿Sabe cómo terminar y ante quién reclamar?',
         ],
       },
       {
@@ -184,8 +184,8 @@ export const articlesPart2: Article[] = [
       'proteccion-datos-personales-whatsapp-formularios',
     ],
     cta: {
-      title: '¿Tus contratos con proveedores te protegen de verdad?',
-      text: 'Con un plan de asistencia legal revisamos y redactamos tus contratos de forma continua, para que cada negociación quede bien amarrada desde el inicio.',
+      title: '¿Sus contratos con proveedores le protegen de verdad?',
+      text: 'Con un plan de asistencia legal revisamos y redactamos sus contratos con las horas de trabajo profesional de su plan, para que cada negociación quede bien amarrada desde el inicio.',
       solution: 'planes',
     },
   },
@@ -196,12 +196,12 @@ export const articlesPart2: Article[] = [
   {
     slug: 'ugpp-fiscalizacion-aportes-pymes',
     category: 'seguridad-social',
-    title: 'UGPP: qué es, por qué fiscaliza a las pymes y qué hacer si te llega un requerimiento',
+    title: 'UGPP: qué es, por qué fiscaliza a las pymes y qué hacer si le llega un requerimiento',
     seoTitle: 'UGPP y pymes: fiscalización de aportes, qué hacer',
     metaDescription:
-      'Qué es la UGPP, por qué revisa los aportes de las pymes, la regla del 40 % en pagos no salariales y contratistas, y qué hacer si recibes un requerimiento.',
+      'Qué es la UGPP, por qué revisa los aportes de las pymes, la regla del 40 % en pagos no salariales y contratistas, y qué hacer si recibe un requerimiento.',
     excerpt:
-      'La UGPP revisa que los aportes a seguridad social se paguen completos. Entiende la regla del 40 % y qué hacer en los primeros días tras un requerimiento.',
+      'La UGPP revisa que los aportes a seguridad social se paguen completos. Entienda la regla del 40 % y qué hacer en los primeros días tras un requerimiento.',
     keyword: 'UGPP fiscalización aportes',
     relatedKeywords: [
       'requerimiento UGPP',
@@ -214,7 +214,7 @@ export const articlesPart2: Article[] = [
     publishedAt: '2026-12-01',
     updatedAt: '2026-12-01',
     intro:
-      'La UGPP es la entidad que verifica que empleadores e independientes paguen completos y a tiempo los aportes a seguridad social. Fiscaliza a las pymes porque es frecuente encontrar diferencias en la base de cotización, sobre todo por pagos no salariales que superan el 40 % de la remuneración o por contratistas mal liquidados. Si te llega un requerimiento, no lo ignores: revisa el plazo, reúne los soportes y evalúa corregir, porque hacerlo a tiempo suele salir más barato.',
+      'La UGPP es la entidad que verifica que empleadores e independientes paguen completos y a tiempo los aportes a seguridad social. Fiscaliza a las pymes porque es frecuente encontrar diferencias en la base de cotización, sobre todo por pagos no salariales que superan el 40 % de la remuneración o por contratistas mal liquidados. Si le llega un requerimiento, no lo ignore: revise el plazo, reúna los soportes y evalúe corregir, porque hacerlo a tiempo suele salir más barato.',
     body: [
       { type: 'h2', id: 'que-es-la-ugpp', text: 'Qué es la UGPP' },
       {
@@ -257,7 +257,7 @@ export const articlesPart2: Article[] = [
         type: 'callout',
         tone: 'example',
         title: 'Ejemplo práctico (hipotético)',
-        text: 'Imagina una empresa que paga a un trabajador un salario de $3.000.000 y una bonificación no salarial mensual de $2.500.000. La remuneración total es $5.500.000 y el 40 % equivale a $2.200.000. Como la bonificación supera ese límite en $300.000, ese excedente debe sumarse al IBC: la cotización se haría sobre $3.300.000 y no solo sobre $3.000.000. Si la empresa cotizó solo sobre el salario durante varios meses, la diferencia acumulada es la que podría reclamar la UGPP.',
+        text: 'Imagine una empresa que paga a un trabajador un salario de $3.000.000 y una bonificación no salarial mensual de $2.500.000. La remuneración total es $5.500.000 y el 40 % equivale a $2.200.000. Como la bonificación supera ese límite en $300.000, ese excedente debe sumarse al IBC: la cotización se haría sobre $3.300.000 y no solo sobre $3.000.000. Si la empresa cotizó solo sobre el salario durante varios meses, la diferencia acumulada es la que podría reclamar la UGPP.',
       },
       { type: 'h2', id: 'aportes-de-contratistas-independientes', text: 'Aportes de contratistas independientes' },
       {
@@ -282,24 +282,24 @@ export const articlesPart2: Article[] = [
       {
         type: 'ol',
         items: [
-          '**No lo ignores.** Dejar vencer los plazos reduce tus opciones de defensa y puede agravar las consecuencias.',
-          '**Identifica qué recibiste.** No es lo mismo una solicitud de información, un requerimiento para declarar o corregir, o una liquidación oficial. Cada uno tiene efectos y términos distintos.',
-          '**Anota el plazo.** El propio documento indica el término para responder. Cuéntalo con cuidado desde la notificación.',
-          '**Reúne los soportes.** Contratos, nóminas, planillas PILA, desprendibles, acuerdos de pagos no salariales, cuentas de cobro y soportes de verificación de contratistas.',
-          '**Revisa los cálculos de la UGPP.** A veces hay errores en los cruces de información, personas que ya no trabajaban o pagos mal clasificados.',
-          '**Decide si corriges.** Si encuentras diferencias reales, evalúa corregir las planillas antes de la siguiente etapa.',
+          '**No lo ignore.** Dejar vencer los plazos reduce sus opciones de defensa y puede agravar las consecuencias.',
+          '**Identifique qué recibió.** No es lo mismo una solicitud de información, un requerimiento para declarar o corregir, o una liquidación oficial. Cada uno tiene efectos y términos distintos.',
+          '**Anote el plazo.** El propio documento indica el término para responder. Cuéntelo con cuidado desde la notificación.',
+          '**Reúna los soportes.** Contratos, nóminas, planillas PILA, desprendibles, acuerdos de pagos no salariales, cuentas de cobro y soportes de verificación de contratistas.',
+          '**Revise los cálculos de la UGPP.** A veces hay errores en los cruces de información, personas que ya no trabajaban o pagos mal clasificados.',
+          '**Decida si corrige.** Si encuentra diferencias reales, evalúe corregir las planillas antes de la siguiente etapa.',
         ],
       },
       { type: 'h3', id: 'como-organizar-los-soportes', text: 'Cómo organizar los soportes' },
       {
         type: 'p',
-        text: 'Ayuda mucho preparar una matriz por trabajador o contratista y por mes, con lo pagado, lo cotizado y la diferencia que señala la UGPP. Así puedes separar las diferencias que tienen explicación (una incapacidad, un retiro, un pago que no era remuneración) de las que sí corresponden a aportes pendientes. Esa matriz se convierte en la columna vertebral de la respuesta y facilita cualquier corrección posterior.',
+        text: 'Ayuda mucho preparar una matriz por trabajador o contratista y por mes, con lo pagado, lo cotizado y la diferencia que señala la UGPP. Así puede separar las diferencias que tienen explicación (una incapacidad, un retiro, un pago que no era remuneración) de las que sí corresponden a aportes pendientes. Esa matriz se convierte en la columna vertebral de la respuesta y facilita cualquier corrección posterior.',
       },
       {
         type: 'callout',
         tone: 'warning',
-        title: 'Evita responder con prisa y sin revisar',
-        text: 'Una respuesta incompleta o que acepta cifras sin analizarlas puede dejarte en peor posición. Responde dentro del plazo, pero con los soportes ordenados y una revisión técnica de cada diferencia señalada.',
+        title: 'Evite responder con prisa y sin revisar',
+        text: 'Una respuesta incompleta o que acepta cifras sin analizarlas puede dejarle en peor posición. Responda dentro del plazo, pero con los soportes ordenados y una revisión técnica de cada diferencia señalada.',
       },
       { type: 'h2', id: 'corregir-antes-cuesta-menos', text: 'Por qué corregir antes suele costar menos' },
       {
@@ -319,15 +319,15 @@ export const articlesPart2: Article[] = [
         type: 'p',
         text: 'Las cifras exactas dependen de la norma vigente y del tipo de conducta (omisión, inexactitud, mora o no entrega de información), por lo que cada caso debe calcularse de forma individual.',
       },
-      { type: 'h2', id: 'prevencion-practica', text: 'Prevención práctica para tu pyme' },
+      { type: 'h2', id: 'prevencion-practica', text: 'Prevención práctica para su pyme' },
       {
         type: 'ul',
         items: [
-          'Haz una revisión periódica de pagos no salariales frente al límite del 40 %.',
-          'Exige y archiva la planilla de aportes de cada contratista antes de pagar.',
-          'Concilia la nómina electrónica con la PILA cada mes.',
-          'Revisa si algún contrato de prestación de servicios funciona en la práctica como laboral.',
-          'Centraliza en una carpeta los soportes de los últimos años.',
+          'Haga una revisión periódica de pagos no salariales frente al límite del 40 %.',
+          'Exija y archive la planilla de aportes de cada contratista antes de pagar.',
+          'Concilie la nómina electrónica con la PILA cada mes.',
+          'Revise si algún contrato de prestación de servicios funciona en la práctica como laboral.',
+          'Centralice en una carpeta los soportes de los últimos años.',
         ],
       },
       {
@@ -346,11 +346,11 @@ export const articlesPart2: Article[] = [
       },
       {
         q: '¿Debo verificar los aportes de mis contratistas?',
-        a: 'Sí. Como contratante debes verificar que el contratista haya cotizado sobre la base correcta antes de pagarle. Pedir la planilla con cada cuenta de cobro es una práctica sencilla y útil.',
+        a: 'Sí. Como contratante debe verificar que el contratista haya cotizado sobre la base correcta antes de pagarle. Pedir la planilla con cada cuenta de cobro es una práctica sencilla y útil.',
       },
       {
         q: '¿Qué pasa si no respondo un requerimiento de la UGPP?',
-        a: 'El proceso continúa sin tus argumentos ni soportes, lo que reduce tus posibilidades de defensa y puede llevar a sanciones adicionales. Siempre es mejor responder dentro del plazo.',
+        a: 'El proceso continúa sin sus argumentos ni soportes, lo que reduce sus posibilidades de defensa y puede llevar a sanciones adicionales. Siempre es mejor responder dentro del plazo.',
       },
     ],
     related: [
@@ -359,8 +359,8 @@ export const articlesPart2: Article[] = [
       'checklist-legal-cierre-de-ano-laboral',
     ],
     cta: {
-      title: '¿Te llegó un requerimiento de la UGPP o quieres revisar tus aportes?',
-      text: 'Agenda un diagnóstico legal gratuito de 20 minutos y te ayudamos a identificar los puntos de riesgo y los próximos pasos.',
+      title: '¿Le llegó un requerimiento de la UGPP o quiere revisar sus aportes?',
+      text: 'Agende un diagnóstico legal gratuito de 20 minutos y le ayudamos a identificar los puntos de riesgo y los próximos pasos.',
       solution: 'diagnostico-legal-gratuito',
     },
   },
@@ -371,12 +371,12 @@ export const articlesPart2: Article[] = [
   {
     slug: 'abogado-de-planta-por-caso-o-suscripcion',
     category: 'gestion-legal-pyme',
-    title: 'Abogado de planta, por caso o por suscripción: cuál le conviene a tu pyme',
+    title: 'Abogado de planta, por caso o por suscripción: cuál le conviene a su pyme',
     seoTitle: 'Abogado de planta, por caso o suscripción: cuál elegir',
     metaDescription:
-      'Compara abogado de planta, asesoría por caso y suscripción legal para pymes: costos, ventajas, límites y preguntas clave antes de contratar.',
+      'Compare abogado de planta, asesoría por caso y suscripción legal para pymes: costos, ventajas, límites y preguntas clave antes de contratar.',
     excerpt:
-      'Abogado interno, honorarios por caso o una suscripción mensual: comparamos los tres modelos y te damos preguntas para elegir según el tamaño de tu empresa.',
+      'Abogado interno, honorarios por caso o una suscripción mensual: comparamos los tres modelos y le damos preguntas para elegir según el tamaño de su empresa.',
     keyword: 'abogado para pymes',
     relatedKeywords: [
       'asesoría legal por suscripción',
@@ -389,11 +389,11 @@ export const articlesPart2: Article[] = [
     publishedAt: '2026-12-01',
     updatedAt: '2026-12-01',
     intro:
-      'Un abogado de planta da dedicación total pero implica un costo fijo alto con prestaciones; contratar por caso solo cuesta cuando hay un problema, aunque normalmente llegas tarde; y la suscripción legal combina prevención continua con una tarifa fija. Para la mayoría de pymes, el modelo más eficiente depende del volumen de consultas y de cuánto valor le das a prevenir antes que reaccionar.',
+      'Un abogado de planta da dedicación total pero implica un costo fijo alto con prestaciones; contratar por caso solo cuesta cuando hay un problema, aunque normalmente llega tarde; y la suscripción legal combina prevención continua con una tarifa fija. Para la mayoría de pymes, el modelo más eficiente depende del volumen de consultas y de cuánto valor le da a prevenir antes que reaccionar.',
     body: [
       {
         type: 'p',
-        text: 'Todas las empresas tienen asuntos legales, aunque no siempre lo noten: contratos con clientes, trabajadores, impuestos, datos personales, marca. La pregunta no es si necesitas apoyo legal, sino **cómo organizarlo** para que sea útil y sostenible. Estos son los tres modelos más comunes y lo que conviene saber de cada uno.',
+        text: 'Todas las empresas tienen asuntos legales, aunque no siempre lo noten: contratos con clientes, trabajadores, impuestos, datos personales, marca. La pregunta no es si necesita apoyo legal, sino **cómo organizarlo** para que sea útil y sostenible. Estos son los tres modelos más comunes y lo que conviene saber de cada uno.',
       },
       { type: 'h2', id: 'abogado-de-planta', text: 'Abogado de planta: dedicación total, costo fijo alto' },
       {
@@ -408,29 +408,29 @@ export const articlesPart2: Article[] = [
           '**Riesgo oculto**: si el abogado se retira, buena parte del conocimiento se va con él.',
         ],
       },
-      { type: 'h2', id: 'abogado-por-caso', text: 'Abogado por caso: pagas solo cuando hay un problema' },
+      { type: 'h2', id: 'abogado-por-caso', text: 'Abogado por caso: paga solo cuando hay un problema' },
       {
         type: 'p',
-        text: 'Es el modelo tradicional: surge un conflicto, buscas un abogado y pactas honorarios para ese asunto. Parece el más económico, porque no hay pagos mientras no pasa nada.',
+        text: 'Es el modelo tradicional: surge un conflicto, busca un abogado y pacta honorarios para ese asunto. Parece el más económico, porque no hay pagos mientras no pasa nada.',
       },
       {
         type: 'ul',
         items: [
-          '**Ventajas**: sin costos fijos, puedes elegir un especialista para cada tema.',
-          '**Desventajas**: normalmente se acude cuando el problema ya escaló; el abogado no conoce tu empresa y debe empezar desde cero; los honorarios varían en cada asunto.',
+          '**Ventajas**: sin costos fijos, puede elegir un especialista para cada tema.',
+          '**Desventajas**: normalmente se acude cuando el problema ya escaló; el abogado no conoce su empresa y debe empezar desde cero; los honorarios varían en cada asunto.',
           '**Riesgo oculto**: lo que no se previno (un contrato mal redactado, un despido sin procedimiento) suele salir más caro que haberlo revisado a tiempo.',
         ],
       },
       { type: 'h2', id: 'suscripcion-legal', text: 'Suscripción legal: prevención continua con tarifa fija' },
       {
         type: 'p',
-        text: 'En este modelo pagas una tarifa periódica y tienes acceso a un equipo legal para consultas, revisión y redacción de documentos. La idea es que consultes **antes** de firmar, despedir o decidir, no después.',
+        text: 'En este modelo paga una tarifa periódica y tiene acceso a un equipo legal para consultas, revisión y redacción de documentos, dentro de un número definido de horas de trabajo al mes. La idea es que consulte **antes** de firmar, despedir o decidir, no después.',
       },
       {
         type: 'ul',
         items: [
-          '**Ventajas**: costo predecible, acceso a varias áreas del derecho, el equipo va conociendo tu empresa, se fomenta la consulta preventiva.',
-          '**Desventajas**: no reemplaza la presencia física diaria de un abogado interno; los litigios y algunos asuntos especiales suelen cotizarse aparte.',
+          '**Ventajas**: costo predecible, acceso a varias áreas del derecho, el equipo va conociendo su empresa, se fomenta la consulta preventiva.',
+          '**Desventajas**: no reemplaza la presencia física diaria de un abogado interno; las horas incluidas son limitadas y los litigios y algunos asuntos especiales suelen manejarse aparte, con honorarios propios.',
           '**Clave**: entender con precisión qué incluye y qué no.',
         ],
       },
@@ -441,7 +441,7 @@ export const articlesPart2: Article[] = [
         rows: [
           ['Costo', 'Fijo alto + prestaciones', 'Variable, por asunto', 'Fijo y predecible'],
           ['Enfoque', 'Preventivo y operativo', 'Reactivo', 'Preventivo'],
-          ['Conocimiento de tu empresa', 'Alto', 'Bajo', 'Creciente con el tiempo'],
+          ['Conocimiento de su empresa', 'Alto', 'Bajo', 'Creciente con el tiempo'],
           ['Áreas cubiertas', 'Las que domine la persona', 'La del especialista elegido', 'Varias, según el equipo'],
           ['Disponibilidad', 'Horario laboral', 'Según agenda del abogado', 'Según tiempos de respuesta pactados'],
           ['Ideal para', 'Empresas con volumen legal alto y constante', 'Asuntos puntuales y aislados', 'Pymes que quieren prevenir con costo controlado'],
@@ -451,71 +451,71 @@ export const articlesPart2: Article[] = [
         type: 'callout',
         tone: 'example',
         title: 'Ejemplo práctico (hipotético)',
-        text: 'Imagina una empresa de 25 trabajadores que en un año necesita revisar contratos con clientes, actualizar su reglamento interno, responder dudas de nómina y atender un proceso disciplinario. Con el modelo por caso, cada asunto se cotiza por separado y muchos se consultan tarde. Con un abogado de planta, el costo fijo sería alto para ese volumen. Con una suscripción, todas esas consultas quedan dentro de una tarifa mensual y se resuelven antes de convertirse en conflictos.',
+        text: 'Imagine una empresa de 25 trabajadores que en un año necesita revisar contratos con clientes, actualizar su reglamento interno, responder dudas de nómina y atender un proceso disciplinario. Con el modelo por caso, cada asunto se cotiza por separado y muchos se consultan tarde. Con un abogado de planta, el costo fijo sería alto para ese volumen. Con una suscripción, esas consultas se atienden con las horas mensuales del plan y se resuelven antes de convertirse en conflictos.',
       },
-      { type: 'h2', id: 'senales-apoyo-legal-continuo', text: 'Señales de que tu pyme necesita apoyo legal continuo' },
+      { type: 'h2', id: 'senales-apoyo-legal-continuo', text: 'Señales de que su pyme necesita apoyo legal continuo' },
       {
         type: 'p',
-        text: 'Más allá del modelo, hay situaciones que indican que el apoyo legal ocasional ya se quedó corto. Si te identificas con varias de ellas, vale la pena pensar en un esquema permanente:',
+        text: 'Más allá del modelo, hay situaciones que indican que el apoyo legal ocasional ya se quedó corto. Si se identifica con varias de ellas, vale la pena pensar en un esquema permanente:',
       },
       {
         type: 'ul',
         items: [
-          'Firmas contratos con clientes o proveedores todos los meses y casi nunca los revisa un abogado.',
-          'Tu equipo crece y aparecen dudas frecuentes de nómina, jornada, vacaciones o permisos.',
-          'Has tenido que adelantar procesos disciplinarios o despidos sin una guía clara.',
-          'Recibes requerimientos de entidades como la DIAN, la UGPP o el Ministerio del Trabajo.',
-          'Manejas bases de datos de clientes y no sabes si cumples con el régimen de protección de datos.',
-          'Tu marca aún no está registrada o no sabes quién es dueño de tu sitio web y tus contenidos.',
+          'Firma contratos con clientes o proveedores todos los meses y casi nunca los revisa un abogado.',
+          'Su equipo crece y aparecen dudas frecuentes de nómina, jornada, vacaciones o permisos.',
+          'Ha tenido que adelantar procesos disciplinarios o despidos sin una guía clara.',
+          'Recibe requerimientos de entidades como la DIAN, la UGPP o el Ministerio del Trabajo.',
+          'Maneja bases de datos de clientes y no sabe si cumple con el régimen de protección de datos.',
+          'Su marca aún no está registrada o no sabe quién es dueño de su sitio web y sus contenidos.',
         ],
       },
       {
         type: 'p',
         text: 'Ninguna de estas situaciones es una emergencia por sí sola. El punto es que, sumadas, generan decisiones legales casi diarias, y tomar esas decisiones sin consultar aumenta la probabilidad de errores que luego son costosos de corregir.',
       },
-      { type: 'h2', id: 'preguntas-antes-de-contratar', text: 'Preguntas que debes hacer antes de contratar cualquier asesoría legal' },
+      { type: 'h2', id: 'preguntas-antes-de-contratar', text: 'Preguntas que debe hacer antes de contratar cualquier asesoría legal' },
       {
         type: 'p',
-        text: 'Sin importar el modelo, estas preguntas te ayudan a comparar ofertas de forma objetiva:',
+        text: 'Sin importar el modelo, estas preguntas le ayudan a comparar ofertas de forma objetiva:',
       },
       {
         type: 'ol',
         items: [
           '**¿Cuál es el tiempo máximo de respuesta?** Pide que esté por escrito y en horas o días hábiles.',
           '**¿Qué está excluido?** Litigios, trámites ante entidades, asuntos penales, auditorías especiales o temas internacionales.',
-          '**¿Quién atiende?** Si hablarás con abogados con experiencia o con personal de apoyo, y si hay un responsable fijo de tu cuenta.',
+          '**¿Quién atiende?** Si hablará con abogados con experiencia o con personal de apoyo, y si hay un responsable fijo de su cuenta.',
           '**¿Qué significa «uso razonable»?** Si hay límites de documentos, horas o reuniones, deben estar definidos.',
-          '**¿Hay cláusula de permanencia?** Y qué pasa si decides terminar antes.',
+          '**¿Hay cláusula de permanencia?** Y qué pasa si decide terminar antes.',
           '**¿El precio incluye IVA?** Una diferencia de varios puntos porcentuales cambia la comparación.',
         ],
       },
       {
         type: 'p',
-        text: 'Pide que las respuestas a estas preguntas queden en la propuesta o en el contrato de servicios. Una buena asesoría no tiene problema en poner por escrito su alcance, y eso te permite comparar ofertas con los mismos criterios.',
+        text: 'Pida que las respuestas a estas preguntas queden en la propuesta o en el contrato de servicios. Una buena asesoría no tiene problema en poner por escrito su alcance, y eso le permite comparar ofertas con los mismos criterios.',
       },
       {
         type: 'callout',
         tone: 'warning',
-        title: 'Desconfía de lo que suena ilimitado sin reglas',
-        text: 'Una oferta «ilimitada» debe venir acompañada de reglas claras de uso razonable y de exclusiones. Si nadie te las explica, es probable que las descubras cuando más necesites el servicio.',
+        title: 'Desconfíe de lo que suena ilimitado sin reglas',
+        text: 'Una oferta «ilimitada» debe venir acompañada de reglas claras de uso razonable y de exclusiones. Si nadie se las explica, es probable que las descubra cuando más necesite el servicio.',
       },
-      { type: 'h2', id: 'como-elegir-segun-tamano', text: 'Cómo elegir según el tamaño de tu empresa' },
+      { type: 'h2', id: 'como-elegir-segun-tamano', text: 'Cómo elegir según el tamaño de su empresa' },
       {
         type: 'p',
         text: 'El número de trabajadores es un buen indicador del volumen legal, porque la carga laboral y contractual crece con el equipo. Como referencia, así están pensados los planes de AVENZA LEX, cuyos precios son **sujetos a confirmación**, sin IVA y sin permanencia:',
       },
       {
         type: 'table',
-        head: ['Plan', 'Tamaño de empresa', 'Desde (mensual, sin IVA)', 'Respuesta máxima'],
+        head: ['Plan', 'Tamaño de empresa', 'Desde (mensual, sin IVA)', 'Horas al mes', 'Respuesta máxima'],
         rows: [
-          ['Esencial', 'Hasta 10 trabajadores', '$666.000', '48 horas hábiles'],
-          ['Empresarial', 'De 11 a 50 trabajadores', '$999.000', '24 horas hábiles'],
-          ['Corporativo', 'Más de 50 trabajadores', '$1.700.000', '12 horas hábiles'],
+          ['Esencial', 'Hasta 10 trabajadores', '$666.000', 'Hasta 4 h', '48 horas hábiles'],
+          ['Empresarial', 'De 11 a 50 trabajadores', '$999.000', 'Hasta 6 h', '24 horas hábiles'],
+          ['Corporativo', 'Más de 50 trabajadores', '$2.500.000 (a la medida, según diagnóstico)', 'Desde 12 h', '12 horas hábiles'],
         ],
       },
       {
         type: 'p',
-        text: 'Todos los planes incluyen consultas ilimitadas por WhatsApp, llamada o correo, revisión y redacción ilimitada de documentos bajo uso razonable, reuniones virtuales ilimitadas, un diagnóstico legal inicial y un informe mensual de gestión. Se pagan por anticipado de forma trimestral, semestral o anual. **Los asuntos penales no están incluidos en los planes.**',
+        text: 'Cada plan incluye un número definido de **horas de trabajo profesional al mes** (Esencial hasta 4 h, Empresarial hasta 6 h y Corporativo desde 12 h), que se usan en consultas por WhatsApp, llamada o correo, revisión y redacción de documentos y reuniones virtuales. Además incluyen un diagnóstico legal inicial y un informe mensual de gestión. Cada hora adicional cuesta $200.000 + IVA. Se pagan por anticipado de forma trimestral, semestral o anual, sin cláusula de permanencia. **Los asuntos penales no están incluidos en los planes.** Si un asunto llega a un juez, se maneja con un contrato y honorarios propios, con un descuento del 20 %, 30 % o 40 % para los miembros de plan.',
       },
       { type: 'h3', id: 'cuando-combinar-modelos', text: 'Cuándo combinar modelos' },
       {
@@ -524,7 +524,7 @@ export const articlesPart2: Article[] = [
       },
       {
         type: 'p',
-        text: 'Sea cual sea tu elección, empieza por un diagnóstico: identificar qué contratos, procesos laborales, obligaciones tributarias y activos de propiedad intelectual tiene hoy tu empresa te dirá qué tanto apoyo necesitas y con qué prioridad. Este artículo es información general y no reemplaza una evaluación de tu caso concreto.',
+        text: 'Sea cual sea su elección, empiece por un diagnóstico: identificar qué contratos, procesos laborales, obligaciones tributarias y activos de propiedad intelectual tiene hoy su empresa le dirá qué tanto apoyo necesita y con qué prioridad. Este artículo es información general y no reemplaza una evaluación de su caso concreto.',
       },
     ],
     faqs: [
@@ -534,7 +534,7 @@ export const articlesPart2: Article[] = [
       },
       {
         q: '¿Una suscripción legal incluye demandas?',
-        a: 'Por lo general, la representación en litigios se cotiza aparte. Pregunta siempre qué está excluido. En los planes de AVENZA LEX tampoco se incluyen asuntos penales.',
+        a: 'Por lo general, la representación en litigios se cotiza aparte. Pregunte siempre qué está excluido. En AVENZA LEX, si un asunto llega a un juez se maneja con un contrato y honorarios propios, con un descuento del 20 %, 30 % o 40 % para los miembros de plan. Los asuntos penales no están incluidos en los planes.',
       },
       {
         q: '¿Puedo cancelar una suscripción legal en cualquier momento?',
@@ -551,8 +551,8 @@ export const articlesPart2: Article[] = [
       'clausulas-contrato-proveedores',
     ],
     cta: {
-      title: 'Encuentra el plan legal que se ajusta a tu pyme',
-      text: 'Conoce los planes de asistencia legal de AVENZA LEX y empieza con un diagnóstico legal gratuito de 20 minutos.',
+      title: 'Encuentre el plan legal que se ajusta a su pyme',
+      text: 'Conozca los planes de asistencia legal de AVENZA LEX y empiece con un diagnóstico legal gratuito de 20 minutos.',
       solution: 'planes',
     },
   },
@@ -595,11 +595,11 @@ export const articlesPart2: Article[] = [
       {
         type: 'ul',
         items: [
-          'Describe los **hechos concretos**: qué ocurrió, cuándo y dónde.',
-          'Indica qué norma, cláusula del contrato o artículo del reglamento interno podría haberse incumplido.',
-          'Señala la posible falta y la sanción que podría aplicarse según el reglamento.',
-          'Relaciona las pruebas que tiene la empresa y ofrece acceso a ellas.',
-          'Fija fecha, hora y lugar (o enlace) de la diligencia, con un plazo razonable para preparar la defensa.',
+          'Describa los **hechos concretos**: qué ocurrió, cuándo y dónde.',
+          'Indique qué norma, cláusula del contrato o artículo del reglamento interno podría haberse incumplido.',
+          'Señale la posible falta y la sanción que podría aplicarse según el reglamento.',
+          'Relacione las pruebas que tiene la empresa y ofrece acceso a ellas.',
+          'Fije fecha, hora y lugar (o enlace) de la diligencia, con un plazo razonable para preparar la defensa.',
           'Informa el derecho a estar acompañado y a presentar pruebas.',
         ],
       },
@@ -621,11 +621,11 @@ export const articlesPart2: Article[] = [
       {
         type: 'ol',
         items: [
-          'Identifica a los asistentes y explica el motivo de la diligencia.',
-          'Lee los hechos de la citación.',
-          'Haz preguntas abiertas y neutrales; evita preguntas que presupongan culpa.',
-          'Permite que el trabajador aporte documentos, mencione testigos o solicite pruebas.',
-          'Pregunta al final si desea agregar algo más.',
+          'Identifique a los asistentes y explique el motivo de la diligencia.',
+          'Lea los hechos de la citación.',
+          'Haga preguntas abiertas y neutrales; evite preguntas que presupongan culpa.',
+          'Permita que el trabajador aporte documentos, mencione testigos o solicite pruebas.',
+          'Pregunte al final si desea agregar algo más.',
         ],
       },
       { type: 'h3', id: 'que-debe-contener-el-acta', text: 'Qué debe contener el acta' },
@@ -637,7 +637,7 @@ export const articlesPart2: Article[] = [
         type: 'callout',
         tone: 'example',
         title: 'Ejemplo práctico (hipotético)',
-        text: 'Imagina una empresa de logística donde un conductor llega tarde tres veces en un mes. La empresa lo cita por escrito con las fechas exactas, los registros de ingreso y el artículo del reglamento que regula la puntualidad. En la diligencia, el trabajador explica que dos de esos días hubo cierres viales y aporta la noticia correspondiente. La empresa valora la prueba, considera justificado ese retraso y decide un llamado de atención escrito por la tercera falta, en lugar de una suspensión. La decisión queda motivada y documentada.',
+        text: 'Imagine una empresa de logística donde un conductor llega tarde tres veces en un mes. La empresa lo cita por escrito con las fechas exactas, los registros de ingreso y el artículo del reglamento que regula la puntualidad. En la diligencia, el trabajador explica que dos de esos días hubo cierres viales y aporta la noticia correspondiente. La empresa valora la prueba, considera justificado ese retraso y decide un llamado de atención escrito por la tercera falta, en lugar de una suspensión. La decisión queda motivada y documentada.',
       },
       { type: 'h2', id: 'paso-4-decision-motivada', text: 'Paso 4: decisión escrita, motivada y proporcional' },
       {
@@ -692,7 +692,7 @@ export const articlesPart2: Article[] = [
       },
       {
         type: 'p',
-        text: 'La **Ley 2466 de 2025** introdujo cambios en el régimen disciplinario y en otros aspectos de la relación laboral, por lo que es recomendable revisar el reglamento y ajustarlo a la reforma. Al hacerlo, revisa también que el procedimiento disciplinario incorpore expresamente las garantías de debido proceso y que se hayan cumplido los requisitos de publicación.',
+        text: 'La **Ley 2466 de 2025** introdujo cambios en el régimen disciplinario y en otros aspectos de la relación laboral, por lo que es recomendable revisar el reglamento y ajustarlo a la reforma. Al hacerlo, revise también que el procedimiento disciplinario incorpore expresamente las garantías de debido proceso y que se hayan cumplido los requisitos de publicación.',
       },
       {
         type: 'callout',
@@ -710,7 +710,7 @@ export const articlesPart2: Article[] = [
         items: [
           'Si una queja corresponde a posible acoso laboral, debe tramitarse por la ruta prevista para ello.',
           'El proceso disciplinario no debe usarse como herramienta de presión o represalia contra quien presentó una queja.',
-          'Documenta por separado cada trámite y protege la confidencialidad de los involucrados.',
+          'Documente por separado cada trámite y proteja la confidencialidad de los involucrados.',
         ],
       },
       {
@@ -742,8 +742,8 @@ export const articlesPart2: Article[] = [
       'checklist-legal-cierre-de-ano-laboral',
     ],
     cta: {
-      title: '¿Tienes un proceso disciplinario en curso?',
-      text: 'Te acompañamos en la citación, la diligencia de descargos y la decisión para que cada paso quede documentado y con debido proceso.',
+      title: '¿Tiene un proceso disciplinario en curso?',
+      text: 'Le acompañamos en la citación, la diligencia de descargos y la decisión para que cada paso quede documentado y con debido proceso.',
       solution: 'descargos-y-procesos-disciplinarios',
     },
   },

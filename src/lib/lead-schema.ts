@@ -1,13 +1,20 @@
 import { z } from 'zod';
 
 export const interestOptions = [
-  { value: 'diagnostico', label: 'Diagnóstico legal gratuito' },
-  { value: 'plan-esencial', label: 'Plan Esencial (hasta 10 trabajadores)' },
-  { value: 'plan-empresarial', label: 'Plan Empresarial (11 a 50 trabajadores)' },
-  { value: 'plan-corporativo', label: 'Plan Corporativo (más de 50 trabajadores)' },
-  { value: 'auditoria-m65', label: 'Auditoría de liquidaciones (Método M65)' },
-  { value: 'cobro-cartera', label: 'Cobro de cartera' },
-  { value: 'disciplinario', label: 'Descargos y procesos disciplinarios' },
+  { value: 'diagnostico', label: 'Empresa · Diagnóstico legal gratuito' },
+  { value: 'plan-esencial', label: 'Empresa · Plan Esencial (hasta 10 trabajadores)' },
+  { value: 'plan-empresarial', label: 'Empresa · Plan Empresarial (11 a 50 trabajadores)' },
+  { value: 'plan-corporativo', label: 'Empresa · Plan Corporativo (más de 50 trabajadores)' },
+  { value: 'auditoria-m65', label: 'Empresa · Auditoría de liquidaciones (Método M65)' },
+  { value: 'cobro-cartera', label: 'Empresa · Cobro de cartera' },
+  { value: 'disciplinario', label: 'Empresa · Descargos y procesos disciplinarios' },
+  { value: 'bienestar', label: 'Empresa · AVENZA BIENESTAR para mis trabajadores' },
+  { value: 'persona-deudas', label: 'Persona · Deudas y finanzas personales' },
+  { value: 'persona-centrales', label: 'Persona · Centrales de riesgo' },
+  { value: 'persona-pensiones', label: 'Persona · Pensiones' },
+  { value: 'persona-exterior', label: 'Persona · Trámites desde el exterior' },
+  { value: 'persona-consumidor', label: 'Persona · Reclamos de consumidor' },
+  { value: 'persona-arriendos', label: 'Persona · Arriendos' },
   { value: 'no-se', label: 'No estoy seguro, necesito orientación' },
 ] as const;
 
@@ -29,16 +36,16 @@ const text = (min: number, max: number, msg: string) =>
     .pipe(z.string().min(min, msg).max(max, `Máximo ${max} caracteres.`));
 
 export const leadSchema = z.object({
-  name: text(3, 80, 'Escribe tu nombre completo.').refine((v) => /^[\p{L}\s.'-]+$/u.test(v), 'Usa solo letras en tu nombre.'),
+  name: text(3, 80, 'Escriba su nombre completo.').refine((v) => /^[\p{L}\s.'-]+$/u.test(v), 'Use solo letras en su nombre.'),
   phone: z
     .string()
     .transform((v) => v.replace(/[^\d+]/g, ''))
-    .pipe(z.string().regex(/^(\+?57)?3\d{9}$|^(\+?57)?60\d{8}$|^\+\d{8,15}$/, 'Escribe un celular válido, por ejemplo 310 123 4567.')),
-  email: z.string().transform(clean).pipe(z.string().email('Escribe un correo válido, por ejemplo nombre@empresa.com.').max(120)),
+    .pipe(z.string().regex(/^(\+?57)?3\d{9}$|^(\+?57)?60\d{8}$|^\+\d{8,15}$/, 'Escriba un celular válido, por ejemplo 310 123 4567.')),
+  email: z.string().transform(clean).pipe(z.string().email('Escriba un correo válido, por ejemplo nombre@empresa.com.').max(120)),
   company: text(0, 100, '').optional().default(''),
-  interest: z.enum(interestValues, { error: 'Selecciona qué necesitas.' }),
-  message: text(10, 600, 'Cuéntanos brevemente qué necesitas (mínimo 10 caracteres).'),
-  consentData: z.literal(true, { error: 'Debes autorizar el tratamiento de datos para que podamos contactarte.' }),
+  interest: z.enum(interestValues, { error: 'Seleccione qué necesita.' }),
+  message: text(10, 600, 'Cuéntenos brevemente qué necesita (mínimo 10 caracteres).'),
+  consentData: z.literal(true, { error: 'Debe autorizar el tratamiento de datos para que podamos contactarle.' }),
   consentMarketing: z.boolean().optional().default(false),
   // Atribución
   pageUrl: z.string().max(300).optional().default(''),

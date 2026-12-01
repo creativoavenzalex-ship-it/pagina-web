@@ -50,43 +50,43 @@ export const solutions: Solution[] = [
   {
     slug: 'diagnostico-legal-gratuito',
     name: 'Diagnóstico legal gratuito',
-    short: '20 minutos para ver con claridad qué debe revisar tu empresa.',
+    short: '20 minutos para ver con claridad qué debe revisar su empresa.',
     icon: 'scan',
     provider: 'propio',
     seo: {
       title: 'Diagnóstico legal gratuito para empresas',
       description:
-        'Agenda un diagnóstico legal gratuito de 20 minutos: identificamos riesgos laborales, contractuales y tributarios de tu empresa y los siguientes pasos.',
+        'Agende un diagnóstico legal gratuito de 20 minutos: identificamos riesgos laborales, contractuales y tributarios de su empresa y los siguientes pasos.',
       keyword: 'diagnóstico legal gratuito para empresas',
       related: ['revisión legal de empresa', 'auditoría legal pyme', 'asesoría legal gratuita empresas'],
     },
-    h1: 'Diagnóstico legal gratuito para tu empresa',
+    h1: 'Diagnóstico legal gratuito para su empresa',
     hook: {
-      problem: 'Hay decisiones que parecen sencillas hasta que descubres sus implicaciones.',
+      problem: 'Hay decisiones que parecen sencillas hasta que se descubren sus implicaciones.',
       consequence:
         'Un contrato sin cláusulas de salida, una liquidación incompleta o una base de datos sin autorización pueden seguir ahí, sin que nadie lo note, hasta el día en que generan un costo.',
       solution:
-        'En 20 minutos revisamos contigo los puntos que más exposición generan en una empresa y te decimos, con claridad, qué conviene atender primero.',
+        'En 20 minutos revisamos con usted los puntos que más exposición generan en una empresa y le decimos, con claridad, qué conviene atender primero.',
     },
     what:
-      'Es una conversación inicial y sin costo con el equipo de AVENZA LEX para identificar los frentes jurídicos que tu empresa debería revisar: laborales, contractuales, de seguridad social, tributarios en coordinación con tu contador y de protección de datos.',
+      'Es una conversación inicial y sin costo con el equipo de AVENZA LEX para identificar los frentes jurídicos que su empresa debería revisar: laborales, contractuales, de seguridad social, tributarios en coordinación con su contador y de protección de datos.',
     forWho: [
       'Gerentes y dueños de micro, pequeñas y medianas empresas.',
       'Jefes de talento humano y responsables de nómina.',
       'Empresas que quieren saber si un plan de asistencia jurídica les conviene antes de contratarlo.',
     ],
-    need: 'Saber dónde está expuesta tu empresa sin tener que comprometerte con un servicio antes de entenderlo.',
+    need: 'Saber dónde está expuesta su empresa sin tener que comprometerse con un servicio antes de entenderlo.',
     situations: [
-      'Vas a despedir o liquidar a un trabajador y no estás seguro de que todo esté en regla.',
-      'Se acerca el cierre de año y quieres revisar contratos, prestaciones y pagos pendientes.',
-      'Recibiste una comunicación de la UGPP, la DIAN o una autoridad y no sabes cómo responder.',
-      'Tu empresa crece y nadie ha revisado los contratos con clientes y proveedores.',
+      'Va a despedir o liquidar a un trabajador y no está seguro de que todo esté en regla.',
+      'Se acerca el cierre de año y quiere revisar contratos, prestaciones y pagos pendientes.',
+      'Recibió una comunicación de la UGPP, la DIAN o una autoridad y no sabe cómo responder.',
+      'Su empresa crece y nadie ha revisado los contratos con clientes y proveedores.',
     ],
     how: [
-      { title: 'Agendas', text: 'Por WhatsApp o con el formulario eliges el momento para la conversación.' },
-      { title: 'Conversamos 20 minutos', text: 'Hacemos preguntas puntuales sobre tu operación, contratos y equipo.' },
-      { title: 'Identificamos prioridades', text: 'Te mostramos qué frentes requieren atención y cuáles pueden esperar.' },
-      { title: 'Conoces tus opciones', text: 'Te explicamos qué plan o servicio corresponde, su alcance y su costo.' },
+      { title: 'Usted agenda', text: 'Por WhatsApp o con el formulario elige el momento para la conversación.' },
+      { title: 'Conversamos 20 minutos', text: 'Hacemos preguntas puntuales sobre su operación, contratos y equipo.' },
+      { title: 'Identificamos prioridades', text: 'Le mostramos qué frentes requieren atención y cuáles pueden esperar.' },
+      { title: 'Conoce sus opciones', text: 'Le explicamos qué plan o servicio corresponde, su alcance y su costo.' },
     ],
     includes: [
       'Conversación virtual o telefónica de hasta 20 minutos.',
@@ -95,14 +95,14 @@ export const solutions: Solution[] = [
       'Explicación clara del plan o servicio que corresponde, si aplica.',
     ],
     benefits: [
-      { title: 'Claridad antes de decidir', text: 'Entiendes tu situación antes de contratar cualquier servicio.' },
-      { title: 'Sin compromiso', text: 'El diagnóstico no te obliga a contratar ningún plan.' },
-      { title: 'Prioridades concretas', text: 'Sales sabiendo qué atender primero y por qué.' },
+      { title: 'Claridad antes de decidir', text: 'Entiende su situación antes de contratar cualquier servicio.' },
+      { title: 'Sin compromiso', text: 'El diagnóstico no le obliga a contratar ningún plan.' },
+      { title: 'Prioridades concretas', text: 'Sale sabiendo qué atender primero y por qué.' },
     ],
     faqs: [
       {
         q: '¿El diagnóstico legal tiene algún costo?',
-        a: 'No. La conversación inicial de hasta 20 minutos es gratuita y no te obliga a contratar ningún servicio.',
+        a: 'No. La conversación inicial de hasta 20 minutos es gratuita y no le obliga a contratar ningún servicio.',
       },
       {
         q: '¿El diagnóstico reemplaza una asesoría completa?',
@@ -110,7 +110,7 @@ export const solutions: Solution[] = [
       },
       {
         q: '¿Qué información debo tener a mano?',
-        a: 'Basta con conocer el número de trabajadores, el tipo de contratos que usas y las situaciones que te preocupan. No compartas documentos con datos sensibles en el primer contacto.',
+        a: 'Basta con conocer el número de trabajadores, el tipo de contratos que utiliza y las situaciones que le preocupan. No comparta documentos con datos sensibles en el primer contacto.',
       },
     ],
     articles: ['abogado-de-planta-por-caso-o-suscripcion', 'checklist-legal-cierre-de-ano-laboral', 'ugpp-fiscalizacion-aportes-pymes'],
@@ -119,7 +119,7 @@ export const solutions: Solution[] = [
   {
     slug: 'auditoria-liquidaciones-metodo-m65',
     name: 'Auditoría de liquidaciones · Método M65',
-    short: 'Revisamos tus liquidaciones antes de pagarlas para cerrar la puerta a reclamaciones.',
+    short: 'Revisamos sus liquidaciones antes de pagarlas para cerrar la puerta a reclamaciones.',
     icon: 'shield',
     provider: 'propio',
     seo: {
@@ -135,7 +135,7 @@ export const solutions: Solution[] = [
       consequence:
         'Un concepto salarial que quedó por fuera, un pago tardío o un soporte sin firma pueden convertir una salida tranquila en una reclamación por salarios, indemnizaciones y sanción moratoria.',
       solution:
-        'Con el Método M65 revisamos cada liquidación antes de que la pagues: conceptos, bases, plazos y soportes, para que la terminación del contrato quede bien cerrada.',
+        'Con el Método M65 revisamos cada liquidación antes de que la pague: conceptos, bases, plazos y soportes, para que la terminación del contrato quede bien cerrada.',
     },
     what:
       'Es la metodología de AVENZA LEX para revisar liquidaciones de contratos de trabajo antes del pago. Su nombre hace referencia a la indemnización moratoria del artículo 65 del Código Sustantivo del Trabajo, uno de los riesgos que más se origina en liquidaciones incompletas o tardías.',
@@ -146,28 +146,28 @@ export const solutions: Solution[] = [
     ],
     need: 'Pagar cada liquidación con la tranquilidad de que incluye lo que debe incluir, a tiempo y con soporte.',
     situations: [
-      'Vas a terminar un contrato, con o sin justa causa.',
-      'Un trabajador renunció y debes liquidar.',
-      'Tu nómina incluye bonificaciones, comisiones, recargos u horas extras.',
-      'La reforma laboral cambió jornadas y recargos y no sabes si tu software se actualizó.',
+      'Va a terminar un contrato, con o sin justa causa.',
+      'Un trabajador renunció y debe liquidar.',
+      'Su nómina incluye bonificaciones, comisiones, recargos u horas extras.',
+      'La reforma laboral cambió jornadas y recargos y no sabe si su software se actualizó.',
     ],
     how: [
-      { title: 'Recibimos la liquidación', text: 'Nos compartes la liquidación proyectada y los soportes del contrato.' },
+      { title: 'Recibimos la liquidación', text: 'Usted nos comparte la liquidación proyectada y los soportes del contrato.' },
       { title: 'Revisamos conceptos y bases', text: 'Verificamos qué pagos son salario, las bases de cálculo y los recargos aplicables.' },
       { title: 'Validamos plazos y soportes', text: 'Revisamos fechas, carta de terminación, paz y salvo y firmas.' },
-      { title: 'Te entregamos ajustes', text: 'Recibes observaciones concretas antes de realizar el pago.' },
+      { title: 'Le entregamos ajustes', text: 'Recibe observaciones concretas antes de realizar el pago.' },
     ],
     includes: [
       'Revisión de conceptos salariales y prestacionales.',
       'Verificación de recargos, horas extras y jornada según la normativa vigente.',
       'Revisión de la carta de terminación o aceptación de renuncia.',
-      'Lista de soportes que debes conservar.',
+      'Lista de soportes que debe conservar.',
       'Auditoría periódica de liquidaciones: semestral en el plan Empresarial y trimestral en el Corporativo.',
     ],
     benefits: [
-      { title: 'Prevención real', text: 'Detectas diferencias antes de pagar, cuando corregir todavía es sencillo.' },
+      { title: 'Prevención real', text: 'Detecta diferencias antes de pagar, cuando corregir todavía es sencillo.' },
       { title: 'Soporte documental', text: 'Cada salida queda respaldada con documentos en orden.' },
-      { title: 'Nómina al día con la reforma', text: 'Identificas si tus procesos reflejan los cambios normativos recientes.' },
+      { title: 'Nómina al día con la reforma', text: 'Identifica si sus procesos reflejan los cambios normativos recientes.' },
     ],
     faqs: [
       {
@@ -176,7 +176,7 @@ export const solutions: Solution[] = [
       },
       {
         q: '¿La auditoría está incluida en todos los planes?',
-        a: 'Está incluida de forma semestral en el plan Empresarial y trimestral en el plan Corporativo. Para el plan Esencial puedes consultarnos el alcance.',
+        a: 'Está incluida de forma semestral en el plan Empresarial y trimestral en el plan Corporativo. No está incluida en el plan Esencial; consúltenos si desea contratarla por aparte.',
       },
       {
         q: '¿La auditoría elimina la posibilidad de una demanda?',
@@ -189,13 +189,13 @@ export const solutions: Solution[] = [
   {
     slug: 'cobro-de-cartera',
     name: 'Cobro de cartera con honorario de éxito',
-    short: 'Recupera cuentas por cobrar pagando un porcentaje solo de lo que se recupera.',
+    short: 'Recupere cuentas por cobrar pagando un porcentaje solo de lo que se recupera.',
     icon: 'coins',
     provider: 'propio',
     seo: {
       title: 'Cobro de cartera empresarial con honorario de éxito',
       description:
-        'Cobro de cartera prejurídico y jurídico para empresas: pagas un porcentaje solo sobre lo recuperado. Desde el requerimiento formal hasta el proceso ejecutivo.',
+        'Cobro de cartera prejurídico y jurídico: se paga un porcentaje solo sobre lo recuperado. Desde el requerimiento formal hasta el proceso ejecutivo.',
       keyword: 'cobro de cartera empresarial',
       related: ['cobro prejurídico', 'proceso ejecutivo', 'recuperación de cartera', 'cliente que no paga'],
     },
@@ -203,7 +203,7 @@ export const solutions: Solution[] = [
     hook: {
       problem: 'Una factura vencida no se cobra sola.',
       consequence:
-        'Cada mes que pasa, recuperar ese dinero se vuelve más difícil y tu empresa sigue financiando a un cliente con su propia caja.',
+        'Cada mes que pasa, recuperar ese dinero se vuelve más difícil y su empresa sigue financiando a un cliente con la caja de la empresa.',
       solution:
         'Organizamos el cobro por etapas, desde el requerimiento formal hasta el proceso ejecutivo, y nuestro honorario depende de lo que efectivamente se recupere.',
     },
@@ -217,15 +217,15 @@ export const solutions: Solution[] = [
     need: 'Recuperar dinero que hoy está detenido en la cartera, sin asumir un costo fijo por intentarlo.',
     situations: [
       'Un cliente lleva meses sin pagar y ya no responde.',
-      'Tienes facturas electrónicas aceptadas, pagarés o contratos que respaldan la deuda.',
+      'Tiene facturas electrónicas aceptadas, pagarés o contratos que respaldan la deuda.',
       'Un acuerdo de pago informal no se cumplió.',
-      'La cartera vencida empieza a afectar tu flujo de caja.',
+      'La cartera vencida empieza a afectar su flujo de caja.',
     ],
     how: [
       { title: 'Revisamos el soporte', text: 'Analizamos facturas, contratos o títulos valores y la antigüedad de la deuda.' },
       { title: 'Cobro prejurídico', text: 'Requerimiento formal, contacto con el deudor y propuesta de acuerdo de pago por escrito.' },
       { title: 'Cobro jurídico', text: 'Si no hay pago, evaluamos y presentamos el proceso ejecutivo correspondiente.' },
-      { title: 'Informe y liquidación', text: 'Recibes informes de avance y el honorario se calcula sobre lo recuperado.' },
+      { title: 'Informe y liquidación', text: 'Recibe informes de avance y el honorario se calcula sobre lo recuperado.' },
     ],
     includes: [
       'Análisis de viabilidad del cobro y de los soportes.',
@@ -234,7 +234,7 @@ export const solutions: Solution[] = [
       'Informe mensual de procesos para afiliados.',
     ],
     benefits: [
-      { title: 'Pagas por resultado', text: 'El honorario es un porcentaje de lo que se recupera.' },
+      { title: 'Paga por resultado', text: 'El honorario es un porcentaje de lo que se recupera.' },
       { title: 'Ruta ordenada', text: 'Cada etapa tiene un objetivo claro antes de escalar a lo judicial.' },
       { title: 'Tarifas preferenciales', text: 'Afiliados: 5 %/10 % (Esencial), 4 %/9 % (Empresarial) y 3 %/8 % (Corporativo), prejurídico/jurídico.' },
     ],
@@ -245,7 +245,7 @@ export const solutions: Solution[] = [
       },
       {
         q: '¿Qué documentos necesito para cobrar una deuda?',
-        a: 'Depende del caso: factura electrónica aceptada, pagaré, letra, cheque o un contrato con obligaciones claras. En la revisión inicial te decimos si el soporte es suficiente.',
+        a: 'Depende del caso: factura electrónica aceptada, pagaré, letra, cheque o un contrato con obligaciones claras. En la revisión inicial le decimos si el soporte es suficiente.',
       },
       {
         q: '¿Siempre hay que ir a un proceso judicial?',
@@ -274,7 +274,7 @@ export const solutions: Solution[] = [
       consequence:
         'Sin citación clara, acta firmada, decisión motivada y un reglamento interno actualizado, el proceso disciplinario queda expuesto y el conflicto puede crecer.',
       solution:
-        'Te orientamos o acompañamos en cada etapa, desde la citación hasta la decisión, para que puedas corregir conductas con soporte y cuidar el ambiente de trabajo.',
+        'Lo orientamos o acompañamos en cada etapa, desde la citación hasta la decisión, para que pueda corregir conductas con soporte y cuidar el ambiente de trabajo.',
     },
     what:
       'Es el acompañamiento jurídico al empleador en procesos disciplinarios: citación a descargos, diligencia, acta, decisión y revisión del reglamento interno de trabajo. También orientamos la atención de quejas de acoso laboral.',
@@ -286,15 +286,15 @@ export const solutions: Solution[] = [
     need: 'Sancionar o corregir conductas sin vulnerar el debido proceso.',
     situations: [
       'Un trabajador incumple reiteradamente sus obligaciones.',
-      'Necesitas citar a descargos y no tienes un formato claro.',
-      'Recibiste una queja de acoso laboral.',
-      'Tu reglamento interno no se ha actualizado con la reforma laboral.',
+      'Necesita citar a descargos y no tiene un formato claro.',
+      'Recibió una queja de acoso laboral.',
+      'Su reglamento interno no se ha actualizado con la reforma laboral.',
     ],
     how: [
-      { title: 'Analizamos los hechos', text: 'Revisamos la conducta, las pruebas y lo que dice tu reglamento interno.' },
+      { title: 'Analizamos los hechos', text: 'Revisamos la conducta, las pruebas y lo que dice su reglamento interno.' },
       { title: 'Preparamos la citación', text: 'Redactamos la citación con hechos concretos y derechos del trabajador.' },
-      { title: 'Acompañamos la diligencia', text: 'Según tu plan, orientamos o acompañamos la diligencia y el acta.' },
-      { title: 'Decisión motivada', text: 'Te ayudamos a redactar una decisión proporcional y por escrito.' },
+      { title: 'Acompañamos la diligencia', text: 'Según su plan, orientamos o acompañamos la diligencia y el acta.' },
+      { title: 'Decisión motivada', text: 'Le ayudamos a redactar una decisión proporcional y por escrito.' },
     ],
     includes: [
       'Formatos de citación, acta y decisión.',
@@ -314,7 +314,7 @@ export const solutions: Solution[] = [
       },
       {
         q: '¿El trabajador puede ir acompañado a los descargos?',
-        a: 'Sí. La normativa y el reglamento interno suelen reconocer el derecho a estar acompañado. Te ayudamos a revisar cómo aplica en tu empresa.',
+        a: 'Sí. La normativa y el reglamento interno suelen reconocer el derecho a estar acompañado. Le ayudamos a revisar cómo aplica en su empresa.',
       },
       {
         q: '¿Qué pasa si mi reglamento interno está desactualizado?',
@@ -328,7 +328,7 @@ export const solutions: Solution[] = [
 
 export const getSolution = (slug: string) => solutions.find((s) => s.slug === slug);
 
-/** Tarjetas «¿Qué necesitas resolver hoy?» — de problema a solución. */
+/** Tarjetas «¿Qué necesita resolver hoy?» — de problema a solución. */
 export const needs: {
   title: string;
   problem: string;
@@ -342,7 +342,7 @@ export const needs: {
     tag: 'Laboral',
     title: 'Despedir o liquidar a un trabajador',
     problem: '¿La liquidación incluye todo lo que debe incluir?',
-    text: 'Revisamos la terminación, la carta y cada concepto antes de que pagues.',
+    text: 'Revisamos la terminación, la carta y cada concepto antes de que pague.',
     benefit: 'Salidas bien cerradas y con soporte.',
     href: '/soluciones/auditoria-liquidaciones-metodo-m65/',
     icon: 'shield',
@@ -350,7 +350,7 @@ export const needs: {
   {
     tag: 'Laboral',
     title: 'Contratar personal o contratistas',
-    problem: '¿Tus contratistas trabajan como empleados?',
+    problem: '¿Sus contratistas trabajan como empleados?',
     text: 'Estructuramos contratos laborales, de prestación de servicios y tercerización.',
     benefit: 'Flexibilidad sin deudas ocultas.',
     href: '/recursos/contrato-prestacion-de-servicios-vs-laboral/',
@@ -359,8 +359,8 @@ export const needs: {
   {
     tag: 'Comercial',
     title: 'Firmar con clientes y proveedores',
-    problem: '¿Tu contrato dice qué pasa si el otro incumple?',
-    text: 'Revisión y elaboración ilimitada de contratos dentro de tu plan.',
+    problem: '¿Su contrato dice qué pasa si el otro incumple?',
+    text: 'Revisión y elaboración de contratos dentro de las horas mensuales de su plan.',
     benefit: 'Caja protegida antes de firmar.',
     href: '/soluciones/planes/',
     icon: 'link',
@@ -368,7 +368,7 @@ export const needs: {
   {
     tag: 'Cartera',
     title: 'Un cliente no me paga',
-    problem: '¿Cuánto dinero está detenido en tu cartera?',
+    problem: '¿Cuánto dinero está detenido en su cartera?',
     text: 'Cobro prejurídico y jurídico con honorario sobre lo recuperado.',
     benefit: 'Pagas solo por resultado.',
     href: '/soluciones/cobro-de-cartera/',
@@ -378,7 +378,7 @@ export const needs: {
     tag: 'Autoridades',
     title: 'Me llegó un requerimiento',
     problem: 'UGPP, DIAN o una autoridad pide explicaciones.',
-    text: 'Te orientamos en los primeros días, que son los que más importan.',
+    text: 'Lo orientamos en los primeros días, que son los que más importan.',
     benefit: 'Respuesta ordenada y a tiempo.',
     href: '/recursos/ugpp-fiscalizacion-aportes-pymes/',
     icon: 'clock',
@@ -386,7 +386,7 @@ export const needs: {
   {
     tag: 'Disciplinario',
     title: 'Sancionar o atender una queja',
-    problem: '¿Tu proceso disciplinario resistiría una revisión?',
+    problem: '¿Su proceso disciplinario resistiría una revisión?',
     text: 'Descargos, reglamento interno y atención de quejas de acoso laboral.',
     benefit: 'Decisiones con debido proceso.',
     href: '/soluciones/descargos-y-procesos-disciplinarios/',
@@ -395,7 +395,7 @@ export const needs: {
   {
     tag: 'Activos',
     title: 'Proteger mi marca y mis datos',
-    problem: '¿Tu nombre comercial y tus bases de datos están protegidos?',
+    problem: '¿Su nombre comercial y sus bases de datos están protegidos?',
     text: 'Orientación en registro de marca y cumplimiento de la Ley 1581 de 2012.',
     benefit: 'Activos con respaldo legal.',
     href: '/recursos/registro-de-marca-colombia-paso-a-paso/',
@@ -404,8 +404,8 @@ export const needs: {
   {
     tag: 'Gestión',
     title: 'Tener un área jurídica sin nómina',
-    problem: '¿Buscas abogado solo cuando ya hay un problema?',
-    text: 'Planes con consultas y documentos ilimitados y respuesta en tiempos definidos.',
+    problem: '¿Busca abogado solo cuando ya hay un problema?',
+    text: 'Planes con horas mensuales de consultas y documentos, y respuesta en 48, 24 o 12 horas hábiles.',
     benefit: 'Prevención continua, tarifa fija.',
     href: '/soluciones/planes/',
     icon: 'building',

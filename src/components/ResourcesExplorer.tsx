@@ -97,7 +97,7 @@ export function ResourcesExplorer({
       </div>
       {visible.size === 0 && (
         <div className="empty">
-          No encontramos guías con ese término. Prueba con otra palabra o <a href="/contacto/" style={{ textDecoration: 'underline' }}>cuéntanos tu caso</a>.
+          No encontramos guías con ese término. Pruebe con otra palabra o <a href="/contacto/" style={{ textDecoration: 'underline' }}>cuéntenos su caso</a>.
         </div>
       )}
     </div>

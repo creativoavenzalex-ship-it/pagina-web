@@ -1,6 +1,6 @@
 /**
  * Configuración institucional de AVENZA LEX.
- * Fuente: «Propuesta de planes empresariales AVENZA LEX» (nov. 2026).
+ * Fuente: portafolios AVENZA LEX (Empresas, Personas y Bienestar), dic. 2026.
  * Los campos marcados con PENDIENTE requieren validación de los socios antes de publicar.
  */
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.avenzalex.com').replace(/\/$/, '');
@@ -19,9 +19,11 @@ export const site = {
   phoneDisplay: '310 408 6374',
   phoneE164: '+573104086374',
   whatsapp: '573104086374',
-  email: 'notificaciones@avenzalex.com',
-  /** Representante legal confirmado en la propuesta comercial. */
+  email: 'clientes@avenzalex.com',
+  /** Socio y representante legal. */
   legalRep: 'Fredy Hernando Hernández Camacho',
+  /** PENDIENTE (cliente): apellido y perfil de la socia Stephanie. Se publica cuando lo envíen. */
+  partner2: { name: '', role: '' },
   /** PENDIENTE: horario de atención no confirmado. */
   hours: 'Lunes a viernes · horario pendiente de confirmar',
   /** PENDIENTE: redes sociales oficiales. Deja vacío lo que no exista. */
@@ -31,14 +33,13 @@ export const site = {
     facebook: '',
     tiktok: '',
   },
-  /** Lanzamiento de los planes: diciembre de 2026 (propuesta). */
   launch: '2026-12',
-  /** Mostrar precios publicados (propuesta pendiente de aprobación final de los socios). */
+  /** Mostrar precios publicados. */
   showPrices: true,
-  /** Oferta de lanzamiento (propuesta): las 10 primeras empresas pagan trimestral al precio anual. */
+  /** Beneficio por contratación de plan (ficha AVENZA BIENESTAR, condición 9). */
   launchOffer: {
     enabled: true,
-    text: 'Lanzamiento: las primeras 10 empresas acceden al valor mensual del plan anual pagando de forma trimestral.',
+    text: 'Al contratar un plan semestral o anual, AVENZA BIENESTAR va incluido sin costo los dos primeros meses para hasta 20 de sus trabajadores.',
   },
 } as const;
 
@@ -49,15 +50,16 @@ export function whatsappLink({ source, plan, topic }: WaContext): string {
   const parts = ['Hola, AVENZA LEX.'];
   if (plan) parts.push(`Me interesa el plan ${plan}.`);
   else if (topic) parts.push(`Quiero orientación sobre: ${topic}.`);
-  else parts.push('Quiero agendar el diagnóstico legal gratuito de 20 minutos.');
+  else parts.push('Quiero una orientación inicial gratuita.');
   void source; // se conserva para analítica (data-track), no se muestra en el mensaje
   return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(parts.join(' '))}`;
 }
 
 export const nav = [
-  { href: '/', label: 'Inicio' },
-  { href: '/nosotros/', label: 'Nosotros' },
-  { href: '/soluciones/', label: 'Soluciones' },
+  { href: '/soluciones/', label: 'Empresas' },
+  { href: '/personas/', label: 'Personas' },
+  { href: '/bienestar-laboral/', label: 'Bienestar laboral' },
   { href: '/recursos/', label: 'Recursos' },
+  { href: '/nosotros/', label: 'Nosotros' },
   { href: '/contacto/', label: 'Contacto' },
 ];

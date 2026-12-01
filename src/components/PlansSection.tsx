@@ -30,13 +30,13 @@ export function PlansSection({ source = 'home' }: { source?: string }) {
             </button>
           ))}
         </div>
-        <span style={{ fontSize: 14, color: 'var(--d-text-3)' }}>Valores sin IVA · prepagados · sin permanencia</span>
+        <span style={{ fontSize: 14, color: 'var(--d-text-3)' }}>Valores antes de IVA · prepagados · sin permanencia</span>
       </div>
 
       <div className="plans-grid">
         {plans.map((plan, i) => {
-          const total = plan.prices[period];
-          const monthly = Math.round(total / months / 1000) * 1000;
+          const total = plan.prices ? plan.prices[period] : null;
+          const monthly = total ? Math.round(total / months / 1000) * 1000 : plan.fromMonthly;
           return (
             <article key={plan.id} className={`plan${plan.featured ? ' featured' : ''}`} data-reveal style={{ ['--d' as string]: `${i * 90}ms` }}>
               {plan.featured && <span className="ribbon">Más elegido por pymes</span>}
@@ -48,15 +48,16 @@ export function PlansSection({ source = 'home' }: { source?: string }) {
               {site.showPrices && (
                 <div className="price">
                   <span className="amount" aria-live="polite">
-                    {cop(monthly)} <small>/ mes</small>
+                    {total ? null : <small style={{ marginRight: 6 }}>Desde</small>}
+                    {cop(monthly)} <small>/ mes + IVA</small>
                   </span>
                   <span className="detail">
-                    Pago {period}: {cop(total)} + IVA
+                    {total ? <>Pago {period}: {cop(total)} + IVA</> : 'Valor a la medida, según el diagnóstico'}
                   </span>
                 </div>
               )}
               <span className="sla-chip">
-                <Icon name="clock" size={15} /> Respuesta en máx. {plan.responseHours} h hábiles
+                <Icon name="clock" size={15} /> {plan.hours.replace(' profesionales', '')} · respuesta en {plan.responseHours} h hábiles
               </span>
               <ul>
                 {plan.highlights.map((h) => (
@@ -75,7 +76,7 @@ export function PlansSection({ source = 'home' }: { source?: string }) {
                   data-track="whatsapp_click"
                   data-track-label={`plan_${plan.id}`}
                 >
-                  <Icon name="whatsapp" size={18} /> Quiero el plan {plan.name}
+                  <Icon name="whatsapp" size={18} /> {plan.prices ? `Quiero el plan ${plan.name}` : 'Solicitar propuesta'}
                 </a>
                 <Link href={`/soluciones/planes/${plan.id}/`} className="link-arrow" style={{ justifyContent: 'center', color: 'var(--d-text-2)' }}>
                   Ver detalle del plan <Arrow />

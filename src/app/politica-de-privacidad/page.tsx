@@ -16,23 +16,23 @@ export default function Page() {
       <h2>Aviso de privacidad</h2>
       <p>
         {site.legalName} es responsable del tratamiento de los datos personales que recoge en este sitio. Los datos se usan para
-        atender tu solicitud y, solo si lo autorizas, para enviarte información comercial. Puedes ejercer tus derechos de
-        conocer, actualizar, rectificar y suprimir tus datos escribiendo a {site.email}. Consulta la{' '}
+        atender su solicitud y, solo si usted lo autoriza, para enviarle información comercial. Puede ejercer sus derechos de
+        conocer, actualizar, rectificar y suprimir sus datos escribiendo a {site.email}. Consulte la{' '}
         <Link href="/politica-de-tratamiento-de-datos/">Política de Tratamiento de Datos</Link>.
       </p>
       <h2>Formularios</h2>
       <p>
-        El formulario solicita solo los datos necesarios para contactarte. No almacenamos la información en el servidor del sitio:
-        se transmite de forma cifrada (HTTPS) al canal interno de atención de AVENZA LEX. Te pedimos no incluir datos sensibles.
+        El formulario solicita solo los datos necesarios para contactarle. No almacenamos la información en el servidor del sitio:
+        se transmite de forma cifrada (HTTPS) al canal interno de atención de AVENZA LEX. Le pedimos no incluir datos sensibles.
       </p>
       <h2>WhatsApp</h2>
-      <p>Si nos escribes por WhatsApp, el mensaje incluye una referencia de la página desde la que llegaste, para atenderte mejor. WhatsApp se rige por sus propias políticas.</p>
+      <p>Si nos escribe por WhatsApp, el mensaje inicial se prellena con el servicio que le interesa, para atenderle mejor. WhatsApp se rige por sus propias políticas.</p>
       <h2>Cookies</h2>
       <ul>
-        <li><strong>Necesarias:</strong> guardan tu preferencia de cookies y la atribución de la visita durante la sesión.</li>
-        <li><strong>Analíticas (opcionales):</strong> Google Analytics / Google Tag Manager, solo si las aceptas. No usamos cookies publicitarias.</li>
+        <li><strong>Necesarias:</strong> guardan su preferencia de cookies y la atribución de la visita durante la sesión.</li>
+        <li><strong>Analíticas (opcionales):</strong> Google Analytics / Google Tag Manager, solo si usted las acepta. No usamos cookies publicitarias.</li>
       </ul>
-      <p>Puedes cambiar tu decisión borrando las cookies y el almacenamiento del sitio en tu navegador.</p>
+      <p>Puede cambiar su decisión borrando las cookies y el almacenamiento del sitio en su navegador.</p>
     </LegalPage>
   );
 }

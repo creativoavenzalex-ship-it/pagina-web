@@ -40,7 +40,7 @@ export default async function SolutionPage({ params }: Props) {
       <PageHero
         crumbs={[
           { name: 'Inicio', path: '/' },
-          { name: 'Soluciones', path: '/soluciones/' },
+          { name: 'Empresas', path: '/soluciones/' },
           { name: s.name, path: `/soluciones/${s.slug}/` },
         ]}
         eyebrow={s.provider === 'propio' ? 'Servicio de AVENZA LEX' : 'Red aliada'}
@@ -112,7 +112,7 @@ export default async function SolutionPage({ params }: Props) {
             </div>
             <div className="panel">
               <h3>¿Tu empresa necesita acompañamiento permanente?</h3>
-              <p className="muted" style={{ fontSize: 15 }}>Los planes incluyen consultas y documentos ilimitados, con tarifas preferenciales en este servicio.</p>
+              <p className="muted" style={{ fontSize: 15 }}>Los planes incluyen horas de trabajo profesional al mes para consultas y documentos, con condiciones preferenciales en este servicio.</p>
               <Link href="/soluciones/planes/" className="link-arrow">Ver planes <Arrow /></Link>
             </div>
           </aside>
@@ -134,7 +134,7 @@ export default async function SolutionPage({ params }: Props) {
           <div className="container">
             <div className="section-head">
               <span className="eyebrow">Guías relacionadas</span>
-              <h2 className="h-2">Para entender mejor tu situación</h2>
+              <h2 className="h-2">Para entender mejor su situación</h2>
             </div>
             <div className="res-grid">{related.map((a) => <ResourceCard key={a!.slug} a={a!} />)}</div>
           </div>

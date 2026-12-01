@@ -4,6 +4,7 @@ import { Icon } from './Icon';
 import { site, whatsappLink } from '@/lib/site';
 import { solutions } from '@/content/solutions';
 import { categories } from '@/content/categories';
+import { personaLines } from '@/content/personas';
 
 export function Footer() {
   const social = Object.entries(site.social).filter(([, v]) => v) as [
@@ -15,10 +16,10 @@ export function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div className="footer-about">
-            <Logo />
+            <Logo variant="plate" height={64} />
             <p>
-              Asistencia jurídica empresarial por suscripción. Un equipo de abogados que conoce tu empresa, con canal
-              directo y tiempos de respuesta definidos.
+              Abogados en Bogotá para empresas y personas: planes jurídicos por suscripción, servicios para deudas, pensiones
+              y trámites, y bienestar laboral. Atención presencial y virtual.
             </p>
             <address className="footer-contact" style={{ fontStyle: 'normal' }}>
               <span>{site.legalName} · NIT {site.nit}</span>
@@ -40,7 +41,7 @@ export function Footer() {
             )}
           </div>
           <div>
-            <h2>Soluciones</h2>
+            <h2>Empresas</h2>
             <ul>
               <li><Link href="/soluciones/planes/">Planes y precios</Link></li>
               <li><Link href="/soluciones/planes/esencial/">Plan Esencial</Link></li>
@@ -48,6 +49,16 @@ export function Footer() {
               <li><Link href="/soluciones/planes/corporativo/">Plan Corporativo</Link></li>
               {solutions.map((s) => (
                 <li key={s.slug}><Link href={`/soluciones/${s.slug}/`}>{s.name}</Link></li>
+              ))}
+              <li><Link href="/bienestar-laboral/">AVENZA BIENESTAR</Link></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Personas</h2>
+            <ul>
+              <li><Link href="/personas/">AVENZA PERSONAS</Link></li>
+              {personaLines.map((l) => (
+                <li key={l.slug}><Link href={`/personas/${l.slug}/`}>{l.name}</Link></li>
               ))}
             </ul>
           </div>

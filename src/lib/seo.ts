@@ -52,6 +52,9 @@ export function organizationSchema() {
     name: site.legalName,
     alternateName: site.name,
     slogan: site.tagline,
+    description:
+      'Firma de abogados en Bogotá para empresas y personas: planes jurídicos por suscripción, deudas, centrales de riesgo, pensiones, trámites desde el exterior y bienestar laboral.',
+    knowsAbout: ['Derecho laboral', 'Contratos comerciales', 'Cobro de cartera', 'Insolvencia de persona natural', 'Centrales de riesgo', 'Pensiones', 'Derecho del consumidor', 'Arrendamientos'],
     url: SITE_URL,
     logo: `${SITE_URL}/brand/logo-avenza-lex.png`,
     image: `${SITE_URL}/brand/logo-avenza-lex.png`,
@@ -65,7 +68,7 @@ export function organizationSchema() {
       addressRegion: site.address.region,
       addressCountry: site.address.country,
     },
-    areaServed: { '@type': 'Country', name: 'Colombia' },
+    areaServed: [{ '@type': 'City', name: 'Bogotá' }, { '@type': 'Country', name: 'Colombia' }],
     priceRange: '$$',
     ...(sameAs.length ? { sameAs } : {}),
   };
@@ -84,7 +87,13 @@ export function breadcrumbSchema(items: { name: string; path: string }[]) {
   };
 }
 
-export function serviceSchema(s: { name: string; description: string; path: string; offers?: { name: string; price: number }[] }) {
+export function serviceSchema(s: {
+  name: string;
+  description: string;
+  path: string;
+  offers?: { name: string; price: number }[];
+  offerDescription?: string;
+}) {
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -100,7 +109,7 @@ export function serviceSchema(s: { name: string; description: string; path: stri
             name: o.name,
             price: o.price,
             priceCurrency: 'COP',
-            description: 'Valor mensual del pago anual, sin IVA',
+            description: s.offerDescription ?? 'Valor mensual desde, antes de IVA',
           })),
         }
       : {}),

@@ -18,7 +18,7 @@ export function HeroBg() {
       <svg className="sweep" viewBox="0 0 800 400" fill="none">
         <defs>
           <linearGradient id="sw" x1="0" x2="1">
-            <stop offset="0" stopColor="#c8102e" stopOpacity="0" />
+            <stop offset="0" stopColor="#ab1926" stopOpacity="0" />
             <stop offset=".6" stopColor="#ff4d63" stopOpacity=".55" />
             <stop offset="1" stopColor="#ff4d63" stopOpacity="0" />
           </linearGradient>
@@ -76,10 +76,10 @@ export function PageHero({
 
 export function Steps({
   items = [
-    { icon: 'chat' as const, title: 'Nos cuentas qué necesitas', text: 'Por WhatsApp, llamada o formulario. Empezamos con un diagnóstico legal gratuito de 20 minutos.' },
-    { icon: 'scan' as const, title: 'Identificamos la solución', text: 'Revisamos tu situación y te decimos qué plan o servicio corresponde, y qué no está incluido.' },
-    { icon: 'link' as const, title: 'Te conectamos con tu abogado', text: 'Activamos tu canal directo y el equipo que atenderá a tu empresa con tiempos de respuesta definidos.' },
-    { icon: 'calendar' as const, title: 'Conoces alcance y próximos pasos', text: 'Recibes prioridades, documentos e informe mensual de gestión para decidir con información.' },
+    { icon: 'chat' as const, title: 'Nos escribe', text: 'Por WhatsApp, llamada o el formulario. La orientación inicial no tiene costo.' },
+    { icon: 'scan' as const, title: 'Revisamos su caso', text: 'Identificamos qué plan o servicio corresponde y qué no está incluido.' },
+    { icon: 'link' as const, title: 'Cotización escrita', text: 'Valor, alcance y tiempo estimado antes de empezar. Sin sorpresas.' },
+    { icon: 'calendar' as const, title: 'Gestión y seguimiento', text: 'Le informamos el avance por WhatsApp o correo, con informe mensual a las empresas.' },
   ],
 }: {
   items?: { icon: 'chat' | 'scan' | 'link' | 'calendar'; title: string; text: string }[];
@@ -165,22 +165,22 @@ export function CtaFinal({ source = 'cta-final', defaultInterest }: { source?: s
         <div className="on-dark" data-reveal>
           <span className="eyebrow">Hablemos</span>
           <h2 className="h-2" style={{ marginTop: 18 }}>
-            Tu próxima decisión puede comenzar con <span className="serif-em">una conversación</span>.
+            Cuéntenos su caso. Empezamos con <span className="serif-em">una conversación</span>.
           </h2>
           <p className="lead" style={{ marginTop: 18 }}>
-            Cuéntanos qué necesitas. Nuestro equipo te ayudará a identificar el servicio correspondiente y los siguientes pasos.
+            Le respondemos en horas hábiles con una orientación inicial gratuita y le decimos qué necesita, cuánto cuesta y cuánto tarda.
           </p>
           <ul className="cta-points">
             <li>
-              <span className="ico"><Icon name="clock" size={18} /></span>Diagnóstico legal gratuito de 20 minutos, sin compromiso.
+              <span className="ico"><Icon name="clock" size={18} /></span>Empresas: diagnóstico legal gratuito de 20 minutos. Personas: orientación de 15 minutos.
             </li>
             <li>
-              <span className="ico"><Icon name="lock" size={18} /></span>Tu información se trata con reserva profesional.
+              <span className="ico"><Icon name="lock" size={18} /></span>Su información se trata con reserva profesional (Ley 1581 de 2012).
             </li>
             <li>
               <span className="ico"><Icon name="whatsapp" size={18} /></span>
               <span>
-                ¿Prefieres escribir? <a href={whatsappLink({ source: `${source}-text` })} target="_blank" rel="noopener noreferrer" style={{ color: '#fff', textDecoration: 'underline' }} data-track="whatsapp_click" data-track-label={`${source}_text`}>WhatsApp {site.phoneDisplay}</a>
+                ¿Prefiere escribir? <a href={whatsappLink({ source: `${source}-text` })} target="_blank" rel="noopener noreferrer" style={{ color: '#fff', textDecoration: 'underline' }} data-track="whatsapp_click" data-track-label={`${source}_text`}>WhatsApp {site.phoneDisplay}</a>
               </span>
             </li>
           </ul>

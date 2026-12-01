@@ -93,7 +93,7 @@ export async function POST(req: NextRequest) {
     return json(200, { ok: true });
   } catch (err) {
     await reportError(err instanceof Error ? err.message : 'Error al entregar el prospecto');
-    return json(502, { ok: false, error: 'No pudimos registrar tu solicitud. Escríbenos por WhatsApp y te atendemos de inmediato.' });
+    return json(502, { ok: false, error: 'No pudimos registrar su solicitud. Escríbanos por WhatsApp y le atendemos de inmediato.' });
   }
 }
 

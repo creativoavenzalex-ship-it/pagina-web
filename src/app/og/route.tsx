@@ -1,21 +1,24 @@
 import { ImageResponse } from 'next/og';
+import { LOGO_DATA_URI } from './logo-data';
 
-
-/** Imagen Open Graph dinámica: /og?title=... */
+/** Imagen Open Graph dinámica: /og?title=...  Usa el logotipo OFICIAL sobre placa blanca. */
 export function GET(req: Request) {
-  const title = (new URL(req.url).searchParams.get('title') || 'Asesoría legal empresarial por suscripción').slice(0, 110);
+  const url = new URL(req.url);
+  const title = (url.searchParams.get('title') || 'Abogados para empresas y personas en Bogotá').slice(0, 110);
   return new ImageResponse(
     (
-      <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', padding: 72, background: 'linear-gradient(135deg,#060b22 0%,#111b47 60%,#26357a 100%)', color: '#fff', fontFamily: 'sans-serif' }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 18 }}>
-          <svg width="64" height="54" viewBox="0 0 100 84"><path d="M50 2 4 82h18L50 30l11 19h18L50 2Z" fill="#8e9bd3" /><path d="M22 66C40 46 66 36 98 34 72 42 52 52 36 70L22 66Z" fill="#e0213f" /></svg>
-          <div style={{ display: 'flex', flexDirection: 'column' }}>
-            <div style={{ display: 'flex', fontSize: 34, letterSpacing: 6 }}><span>AVENZA</span><span style={{ color: '#ff4d63', marginLeft: 12 }}>LEX</span></div>
-            <div style={{ fontSize: 15, letterSpacing: 6, color: '#8089a8' }}>LEGAL · NEGOCIOS · FINANZAS</div>
+      <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', padding: 72, background: 'linear-gradient(135deg,#060b22 0%,#111b47 60%,#1c2d50 100%)', color: '#fff', fontFamily: 'sans-serif' }}>
+        <div style={{ display: 'flex' }}>
+          <div style={{ display: 'flex', background: '#fff', borderRadius: 18, padding: '16px 22px' }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={LOGO_DATA_URI} width={220} height={103} alt="AVENZA LEX" />
           </div>
         </div>
-        <div style={{ display: 'flex', fontSize: 62, fontWeight: 700, lineHeight: 1.08, letterSpacing: -1.5, maxWidth: 1000 }}>{title}</div>
-        <div style={{ display: 'flex', height: 6, width: 220, background: '#c8102e', borderRadius: 6 }} />
+        <div style={{ display: 'flex', fontSize: 60, fontWeight: 700, lineHeight: 1.08, letterSpacing: -1.5, maxWidth: 1000 }}>{title}</div>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 24 }}>
+          <div style={{ display: 'flex', height: 6, width: 220, background: '#ab1926', borderRadius: 6 }} />
+          <div style={{ display: 'flex', fontSize: 22, color: '#b5bdd8' }}>Empresas · Personas · Bienestar laboral · Bogotá</div>
+        </div>
       </div>
     ),
     { width: 1200, height: 630, headers: { 'Cache-Control': 'public, max-age=86400, immutable' } },

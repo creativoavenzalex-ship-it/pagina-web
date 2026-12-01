@@ -16,8 +16,8 @@ type Errors = Partial<Record<string, string>>;
 export function LeadForm({
   defaultInterest = 'diagnostico',
   source = 'form',
-  title = 'Solicita tu diagnóstico legal gratuito',
-  subtitle = 'Te contactamos para agendar una conversación de 20 minutos. Sin costo ni compromiso.',
+  title = 'Cuéntenos su caso',
+  subtitle = 'Le respondemos en horas hábiles con una orientación inicial gratuita: 20 minutos para empresas y 15 minutos para personas.',
 }: {
   defaultInterest?: string;
   source?: string;
@@ -87,14 +87,14 @@ export function LeadForm({
       const out = (await res.json().catch(() => ({}))) as { ok?: boolean; error?: string; fieldErrors?: Errors };
       if (!res.ok || !out.ok) {
         if (out.fieldErrors) setErrors(out.fieldErrors);
-        setFormError(out.error || 'No pudimos enviar tu solicitud. Intenta de nuevo o escríbenos por WhatsApp.');
+        setFormError(out.error || 'No pudimos enviar su solicitud. Intente de nuevo o escríbanos por WhatsApp.');
         track('form_error', { form: source, status: res.status });
         return;
       }
       track('generate_lead', { form: source, interest: parsed.data.interest, consent_marketing: parsed.data.consentMarketing });
       router.push(`/gracias/?i=${encodeURIComponent(parsed.data.interest)}`);
     } catch {
-      setFormError('Parece que no hay conexión. Intenta de nuevo o escríbenos por WhatsApp.');
+      setFormError('Parece que no hay conexión. Intente de nuevo o escríbanos por WhatsApp.');
     } finally {
       setSending(false);
     }
@@ -136,12 +136,12 @@ export function LeadForm({
         </div>
         <div className="field" {...field('company')}>
           <label htmlFor={`${source}-company`}>
-            Empresa <span className="opt">(opcional)</span>
+            Empresa <span className="opt">(si aplica)</span>
           </label>
           <input id={`${source}-company`} name="company" autoComplete="organization" maxLength={100} />
         </div>
         <div className="field full" {...field('interest')}>
-          <label htmlFor={`${source}-interest`}>¿Qué necesitas?</label>
+          <label htmlFor={`${source}-interest`}>¿En qué le ayudamos?</label>
           <select id={`${source}-interest`} name="interest" defaultValue={defaultInterest} required {...aria('interest')}>
             {interestOptions.map((o) => (
               <option key={o.value} value={o.value}>
@@ -152,9 +152,9 @@ export function LeadForm({
           {err('interest')}
         </div>
         <div className="field full" {...field('message')}>
-          <label htmlFor={`${source}-message`}>Cuéntanos brevemente tu situación</label>
+          <label htmlFor={`${source}-message`}>Cuéntenos brevemente su situación</label>
           <textarea id={`${source}-message`} name="message" required maxLength={600} {...aria('message')} />
-          <span className="hint">No incluyas datos sensibles (salud, procesos penales, documentos de identidad). Los revisaremos en la conversación.</span>
+          <span className="hint">No incluya datos sensibles (salud, procesos penales, documentos de identidad). Los revisaremos en la conversación.</span>
           {err('message')}
         </div>
 
@@ -211,7 +211,7 @@ export function LeadForm({
               </>
             )}
           </button>
-          <div className="or">o, si prefieres</div>
+          <div className="or">o, si prefiere</div>
           <a
             className="btn btn-wa btn-block"
             href={whatsappLink({ source: `${source}-wa` })}

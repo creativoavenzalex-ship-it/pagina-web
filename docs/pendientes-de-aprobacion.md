@@ -3,17 +3,17 @@
 Marcadas en el código con `PENDIENTE`. Por decisión del cliente, el sitio ya no muestra avisos de «pendiente» al visitante.
 
 ## Comercial (socios)
-- [ ] Precios de los tres planes y periodos (la propuesta está «para revisión de los socios»). Interruptor: `site.showPrices` en `src/lib/site.ts`.
-- [ ] Tiempos de respuesta 48/24/12 horas hábiles.
-- [ ] Porcentajes de cobro de cartera por plan (5/10, 4/9, 3/8) y descuentos en procesos judiciales (20/30/40 %).
-- [ ] Valor del acompañamiento presencial adicional ($200.000 + IVA).
-- [ ] Oferta de lanzamiento (10 primeras empresas): `site.launchOffer.enabled`.
+- [x] Precios, horas, tiempos de respuesta, % de cartera y descuentos: tomados del «Portafolio de Planes Empresariales» (dic. 2026). Interruptor de precios: `site.showPrices`.
+- [x] Oferta «10 primeras empresas» retirada; reemplazada por el beneficio de AVENZA BIENESTAR (2 meses gratis con plan semestral o anual).
+- [ ] **Representación judicial**: el portafolio en Word dice «con abogados aliados»; la maqueta del cliente dice «lo representamos». El sitio usa una frase neutra («se atiende con contrato y honorarios propios, con el descuento de su plan»). Confirmar cuál es la correcta.
+- [ ] **Síntesis de historial crediticio desde $149.990** (centrales de riesgo): viene de la maqueta del cliente, no del portafolio. Confirmar alcance y tarifa regular (`src/content/personas.ts`).
 - [ ] Contrato de suscripción con cláusula de uso razonable (enlazado en Términos).
 - [ ] Facturación electrónica habilitada y CIIU 6910 en el RUT antes de vender.
 
 ## Institucional
 - [ ] Dominio definitivo (`NEXT_PUBLIC_SITE_URL`).
-- [ ] Logotipo oficial en SVG (hoy hay una versión vectorial aproximada en `src/components/Logo.tsx` y el PNG en `public/brand/`).
+- [x] Logotipo oficial: `public/brand/logo-avenza-lex-oficial.pdf` (fuente) → `logo-avenza-lex.png`. Regla: no se redibuja ni se recolorea; en fondos oscuros va sobre placa blanca.
+- [ ] Socia **Stephanie**: apellido, perfil profesional y foto (`site.partner2` en `src/lib/site.ts`). Hoy el sitio dice «dirigida por sus socios» y solo nombra a Fredy.
 - [ ] Horario de atención.
 - [ ] Redes sociales oficiales (`site.social`).
 - [x] Foto del representante legal (incluida).

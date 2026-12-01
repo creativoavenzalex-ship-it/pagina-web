@@ -7,12 +7,13 @@ import { Logo } from './Logo';
 import { Icon, Arrow } from './Icon';
 import { solutions } from '@/content/solutions';
 import { categories } from '@/content/categories';
+import { personaLines } from '@/content/personas';
 import { nav } from '@/lib/site';
 
 const planLinks = [
-  { href: '/soluciones/planes/esencial/', name: 'Plan Esencial', desc: 'Hasta 10 trabajadores · respuesta en 48 h hábiles' },
-  { href: '/soluciones/planes/empresarial/', name: 'Plan Empresarial', desc: 'De 11 a 50 trabajadores · 24 h hábiles' },
-  { href: '/soluciones/planes/corporativo/', name: 'Plan Corporativo', desc: 'Más de 50 trabajadores · 12 h hábiles' },
+  { href: '/soluciones/planes/esencial/', name: 'Plan Esencial', desc: 'Hasta 10 trabajadores · 4 h al mes · desde $666.000' },
+  { href: '/soluciones/planes/empresarial/', name: 'Plan Empresarial', desc: 'De 11 a 50 trabajadores · 6 h al mes · desde $999.000' },
+  { href: '/soluciones/planes/corporativo/', name: 'Plan Corporativo', desc: 'Más de 50 trabajadores · a la medida' },
 ];
 
 export function Header() {
@@ -83,7 +84,7 @@ export function Header() {
       <header className={`site-header${scrolled ? ' scrolled' : ''}`}>
         <div className="container header-inner">
           <Link href="/" aria-label="AVENZA LEX, ir al inicio">
-            <Logo />
+            <Logo height={54} priority />
           </Link>
 
           <nav className="main-nav" aria-label="Principal">
@@ -104,11 +105,11 @@ export function Header() {
                         }
                       }}
                     >
-                      Soluciones <Icon name="chevron" size={14} />
+                      {item.label} <Icon name="chevron" size={14} />
                     </button>
                     <div id="mega-soluciones" className={`mega${mega ? ' open' : ''}`}>
                       <div className="mega-col">
-                        <h3>Planes de asistencia jurídica</h3>
+                        <h3>Planes empresariales</h3>
                         <ul>
                           {planLinks.map((p) => (
                             <li key={p.href}>
@@ -124,7 +125,7 @@ export function Header() {
                         </ul>
                       </div>
                       <div className="mega-col">
-                        <h3>Servicios especializados</h3>
+                        <h3>Servicios para empresas</h3>
                         <ul>
                           {solutions.map((s) => (
                             <li key={s.slug}>
@@ -136,12 +137,21 @@ export function Header() {
                               </Link>
                             </li>
                           ))}
+                          <li>
+                            <Link className="mega-item" href="/bienestar-laboral/">
+                              <span className="mega-ico"><Icon name="heart" size={18} /></span>
+                              <span>
+                                <strong>AVENZA BIENESTAR</strong>
+                                <span>Beneficio para sus trabajadores</span>
+                              </span>
+                            </Link>
+                          </li>
                         </ul>
                       </div>
                       <div className="mega-foot">
-                        <span>¿No sabes cuál necesitas? Empieza con un diagnóstico gratuito de 20 minutos.</span>
+                        <span>¿No sabe cuál necesita? Empiece con un diagnóstico legal gratuito de 20 minutos.</span>
                         <Link href="/soluciones/" className="link-arrow" style={{ color: '#fff' }}>
-                          Ver todas <Arrow />
+                          Ver todo para empresas <Arrow />
                         </Link>
                       </div>
                     </div>
@@ -158,9 +168,9 @@ export function Header() {
           </nav>
 
           <div className="header-cta">
-            <Link href="/soluciones/diagnostico-legal-gratuito/" className="btn btn-sm" data-track="cta_click" data-track-label="header_diagnostico">
-              Diagnóstico legal gratuito para tu empresa
-            </Link>
+            <a className="btn btn-sm btn-wa" href="https://wa.me/573104086374?text=Hola%2C%20AVENZA%20LEX.%20Quiero%20una%20orientaci%C3%B3n%20inicial%20gratuita." target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-track-label="header_whatsapp">
+              <Icon name="whatsapp" size={16} /> 310 408 6374
+            </a>
           </div>
 
           <button
@@ -181,13 +191,13 @@ export function Header() {
         <nav aria-label="Menú móvil">
           <ul>
             <li><Link className="m-link" href="/">Inicio</Link></li>
-            <li><Link className="m-link" href="/nosotros/">Nosotros</Link></li>
             <li>
               <details>
                 <summary>
-                  Soluciones <Icon name="chevron" size={20} />
+                  Empresas <Icon name="chevron" size={20} />
                 </summary>
                 <div className="m-sub">
+                  <Link href="/soluciones/">Todo para empresas</Link>
                   <Link href="/soluciones/planes/">Planes y precios</Link>
                   {planLinks.map((p) => (
                     <Link key={p.href} href={p.href}>{p.name}</Link>
@@ -198,6 +208,20 @@ export function Header() {
                 </div>
               </details>
             </li>
+            <li>
+              <details>
+                <summary>
+                  Personas <Icon name="chevron" size={20} />
+                </summary>
+                <div className="m-sub">
+                  <Link href="/personas/">AVENZA PERSONAS: servicios y tarifas</Link>
+                  {personaLines.map((l) => (
+                    <Link key={l.slug} href={`/personas/${l.slug}/`}>{l.name}</Link>
+                  ))}
+                </div>
+              </details>
+            </li>
+            <li><Link className="m-link" href="/bienestar-laboral/">Bienestar laboral</Link></li>
             <li>
               <details>
                 <summary>
@@ -212,12 +236,13 @@ export function Header() {
                 </div>
               </details>
             </li>
+            <li><Link className="m-link" href="/nosotros/">Nosotros</Link></li>
             <li><Link className="m-link" href="/contacto/">Contacto</Link></li>
           </ul>
         </nav>
         <div className="m-actions">
-          <Link href="/soluciones/diagnostico-legal-gratuito/" className="btn btn-block" data-track="cta_click" data-track-label="mobile_menu_diagnostico">
-            Diagnóstico legal gratuito para tu empresa <Arrow />
+          <Link href="/contacto/" className="btn btn-block" data-track="cta_click" data-track-label="mobile_menu_contacto">
+            Orientación inicial gratuita <Arrow />
           </Link>
         </div>
       </div>

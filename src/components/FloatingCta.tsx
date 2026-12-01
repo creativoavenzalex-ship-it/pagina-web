@@ -50,7 +50,7 @@ export function FloatingCta() {
           <Icon name="whatsapp" size={18} /> WhatsApp
         </a>
         <Link href="/contacto/" className="btn btn-navy" tabIndex={show ? 0 : -1} data-track="cta_click" data-track-label="mobile_bar_diagnostico">
-          Diagnóstico gratis
+          Orientación gratis
         </Link>
       </div>
     </>
