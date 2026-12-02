@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   authors: [{ name: site.legalName }],
   formatDetection: { telephone: false },
   other: {
-    'facebook-domain-verification': 'tkp6phj2yagf57y7ghjwoo9na3l9pc',
+    <meta name="facebook-domain-verification" content="tkp6phj2yagf57y7ghjwoo9na3l9pc" />,
   },
   verification: process.env.NEXT_PUBLIC_GSC_VERIFICATION ? { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION } : undefined,
 };
