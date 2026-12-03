@@ -33,6 +33,8 @@ export const site = {
     facebook: '',
     tiktok: '',
   },
+  /** Contenedor de Google Tag Manager del sitio. Se puede reemplazar con NEXT_PUBLIC_GTM_ID. */
+  gtmId: 'GTM-NGM3MCB6',
   launch: '2026-12',
   /** Mostrar precios publicados. */
   showPrices: true,

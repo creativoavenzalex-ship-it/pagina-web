@@ -22,7 +22,7 @@ npm run build && npm start   # http://localhost:3100
 | Variable | Dónde | Para qué |
 |---|---|---|
 | `NEXT_PUBLIC_SITE_URL` | público | Dominio definitivo (canonical, sitemap, OG, schema). Por defecto `https://www.avenzalex.com`. |
-| `NEXT_PUBLIC_GTM_ID` | público | Google Tag Manager. Solo se carga si el visitante acepta cookies analíticas. |
+| `NEXT_PUBLIC_GTM_ID` | público | Google Tag Manager. Vacío = `GTM-NGM3MCB6` (de `src/lib/site.ts`). Se carga siempre con Consent Mode v2 avanzado (todo en `denied` hasta que el visitante acepte). |
 | `NEXT_PUBLIC_GA4_ID` | público | GA4 directo (solo si no usas GTM). |
 | `NEXT_PUBLIC_GSC_VERIFICATION` | público | Meta de verificación de Search Console. |
 | `LEAD_WEBHOOK_URL` | servidor | Opcional. URL que recibe cada formulario como JSON (Zapier, Make, n8n, correo). Vacío = el formulario valida y responde OK, y el lead solo queda en el log del servidor. |
@@ -61,7 +61,7 @@ Para publicar un artículo nuevo: añade un objeto `Article` a un archivo `part*
 HTTPS + HSTS, CSP estricta, `X-Frame-Options: DENY`, `nosniff`, `Referrer-Policy`, `Permissions-Policy`; validación con Zod en cliente **y** servidor; sanitización de entradas; React escapa la salida (sin `innerHTML` salvo JSON-LD escapado); verificación de origen (CSRF) en `/api/lead`; rate limiting (5 envíos / 10 min por IP); honeypot + tiempo mínimo de diligenciamiento; Turnstile opcional; límite de tamaño de petición; secretos solo en servidor; no se almacenan datos personales en el sitio.
 
 ## Analítica (eventos en `dataLayer`)
-`cta_click`, `whatsapp_click`, `form_start`, `form_error`, `generate_lead` (conversión), `solution_view`, `article_read` (25/50/75/100 %), `search_resources`, `filter_resources`, `faq_open`, `plan_period_change`. Cada evento lleva `page_path` y `label`. Nunca se envían datos personales. Consent Mode v2 inicia en `denied` y GTM/GA4 solo se cargan tras aceptar.
+`cta_click`, `whatsapp_click`, `form_start`, `form_error`, `generate_lead` (conversión), `solution_view`, `article_read` (25/50/75/100 %), `search_resources`, `filter_resources`, `faq_open`, `plan_period_change`. Cada evento lleva `page_path` y `label`. Nunca se envían datos personales. Consent Mode v2 avanzado: inicia en `denied` y GTM/GA4 se cargan siempre; sin consentimiento solo envían señales sin cookies (redactadas) con las que Google modela conversiones. Al aceptar se habilitan `analytics_storage`, `ad_storage` y `ad_user_data`; `ad_personalization` queda siempre en `denied` (sin remarketing). La decisión se guarda en `localStorage.avz_consent_v2`.
 
 ## Pruebas realizadas (30-nov-2026, build de producción local)
 - Build y `tsc` sin errores; 45 páginas estáticas.

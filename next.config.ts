@@ -4,16 +4,17 @@ const isDev = process.env.NODE_ENV !== 'production';
 
 /**
  * Content-Security-Policy.
- * Permite únicamente lo necesario: GTM/GA4 (tras consentimiento) y Cloudflare Turnstile.
+ * Permite únicamente lo necesario: GTM (GTM-NGM3MCB6) con GA4 y Google Ads (conversiones), y Cloudflare Turnstile.
+ * Dominios de Google Ads según la guía de CSP de Google Tag Manager, incluido google.com.co para Colombia.
  */
 const csp = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline' ${isDev ? "'unsafe-eval'" : ''} https://www.googletagmanager.com https://www.google-analytics.com https://challenges.cloudflare.com`,
+  `script-src 'self' 'unsafe-inline' ${isDev ? "'unsafe-eval'" : ''} https://www.googletagmanager.com https://*.google-analytics.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net https://challenges.cloudflare.com`,
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob: https://www.google-analytics.com https://www.googletagmanager.com",
+  "img-src 'self' data: blob: https://*.google-analytics.com https://www.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://www.google.com.co https://www.googleadservices.com",
   "font-src 'self' data:",
-  "connect-src 'self' https://www.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com",
-  'frame-src https://challenges.cloudflare.com https://www.googletagmanager.com',
+  "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://www.google.com https://www.google.com.co https://www.googleadservices.com https://*.doubleclick.net https://pagead2.googlesyndication.com",
+  'frame-src https://challenges.cloudflare.com https://www.googletagmanager.com https://td.doubleclick.net',
   "frame-ancestors 'none'",
   "base-uri 'self'",
   "form-action 'self'",

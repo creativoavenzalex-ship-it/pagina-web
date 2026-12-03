@@ -6,13 +6,13 @@ import { site } from '@/lib/site';
 
 export const metadata: Metadata = pageMeta({
   title: 'Política de privacidad y cookies',
-  description: 'Cómo AVENZA LEX S.A.S. protege la privacidad de los visitantes de su sitio web y usa cookies técnicas y analíticas.',
+  description: 'Cómo AVENZA LEX S.A.S. protege la privacidad de los visitantes de su sitio web y usa cookies técnicas, analíticas y de medición publicitaria.',
   path: '/politica-de-privacidad/',
 });
 
 export default function Page() {
   return (
-    <LegalPage title="Política de privacidad y cookies" path="/politica-de-privacidad/" updated="1 de diciembre de 2026">
+    <LegalPage title="Política de privacidad y cookies" path="/politica-de-privacidad/" updated="3 de diciembre de 2026">
       <h2>Aviso de privacidad</h2>
       <p>
         {site.legalName} es responsable del tratamiento de los datos personales que recoge en este sitio. Los datos se usan para
@@ -30,9 +30,15 @@ export default function Page() {
       <h2>Cookies</h2>
       <ul>
         <li><strong>Necesarias:</strong> guardan su preferencia de cookies y la atribución de la visita durante la sesión.</li>
-        <li><strong>Analíticas (opcionales):</strong> Google Analytics / Google Tag Manager, solo si usted las acepta. No usamos cookies publicitarias.</li>
+        <li><strong>Analíticas (opcionales):</strong> Google Analytics, a través de Google Tag Manager, para saber qué páginas y contenidos son útiles. Solo se activan si usted las acepta.</li>
+        <li><strong>Medición publicitaria (opcionales):</strong> Google Ads, para saber si una visita o una solicitud de contacto llegó desde uno de nuestros anuncios. Solo se activan si usted las acepta. No las usamos para remarketing ni para mostrarle publicidad personalizada.</li>
       </ul>
-      <p>Puede cambiar su decisión borrando las cookies y el almacenamiento del sitio en su navegador.</p>
+      <p>
+        Usamos el modo de consentimiento de Google: mientras usted no acepte, Google Analytics y Google Ads no guardan ni leen
+        cookies en su navegador y solo reciben señales técnicas sin identificadores (por ejemplo, que se cargó una página o que se
+        envió un formulario), que Google usa de forma agregada para estimar resultados.
+      </p>
+      <p>Puede cambiar su decisión borrando las cookies y el almacenamiento del sitio en su navegador; el aviso volverá a aparecer.</p>
     </LegalPage>
   );
 }

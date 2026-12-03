@@ -44,7 +44,7 @@ Vercel te muestra los registros DNS (un `A` y un `CNAME`) que debes poner donde 
 | Variable | Valor | ¿Obligatoria? |
 |---|---|---|
 | `NEXT_PUBLIC_SITE_URL` | `https://www.avenzalex.com` | Sí, si el dominio es otro distinto |
-| `NEXT_PUBLIC_GTM_ID` | `GTM-XXXXXXX` | Opcional (analítica) |
+| `NEXT_PUBLIC_GTM_ID` | `GTM-NGM3MCB6` | Opcional: si se deja vacío, el sitio ya usa GTM-NGM3MCB6 |
 | `NEXT_PUBLIC_GSC_VERIFICATION` | código de Search Console | Opcional |
 | `LEAD_WEBHOOK_URL` | URL de Zapier/Make/n8n que recibe los formularios | Recomendada |
 
