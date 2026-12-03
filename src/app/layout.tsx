@@ -9,6 +9,7 @@ import { Analytics } from '@/components/Analytics';
 import { JsonLd } from '@/components/JsonLd';
 import { SITE_URL, site } from '@/lib/site';
 import { organizationSchema } from '@/lib/seo';
+import { tagBootstrap, tagSrc } from '@/lib/tags';
 
 const display = Sora({ subsets: ['latin'], variable: '--f-display', display: 'swap', weight: ['500', '600', '700'] });
 const body = Inter({ subsets: ['latin'], variable: '--f-body', display: 'swap' });
@@ -41,6 +42,11 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es-CO" className={`no-js ${display.variable} ${body.variable} ${brand.variable} ${mono.variable}`}>
+      <head>
+        {/* Etiqueta de Google (GTM-NGM3MCB6) con Consent Mode v2: ver src/lib/tags.ts */}
+        <script dangerouslySetInnerHTML={{ __html: tagBootstrap }} />
+        {tagSrc && <script defer src={tagSrc} />}
+      </head>
       <body>
         <a href="#main" className="skip-link">Saltar al contenido</a>
         <JsonLd data={organizationSchema()} />
