@@ -5,7 +5,7 @@ import { PageHero, CtaFinal } from '@/components/Sections';
 import { Icon, Arrow } from '@/components/Icon';
 import { JsonLd } from '@/components/JsonLd';
 import { LaunchPrice, ServicesTable } from '@/components/PersonaBits';
-import { personaLines, getPersonaLine, startingPoint, membership, launchUntil } from '@/content/personas';
+import { personaLines, getPersonaLine, startingPoint, membership, launchUntil, hogar } from '@/content/personas';
 import { pageMeta, serviceSchema } from '@/lib/seo';
 import { whatsappLink } from '@/lib/site';
 
@@ -114,6 +114,11 @@ export default async function PersonaLinePage({ params }: Props) {
               <h3>Membresía: {membership.monthly.price} al mes</h3>
               <p className="muted" style={{ fontSize: 14.5 }}>Una orientación de 30 minutos al mes y 15 % de descuento en todos los servicios.</p>
               <Link href="/personas/#servicios" className="link-arrow">Conocer la membresía <Arrow /></Link>
+            </div>
+            <div className="panel">
+              <h3>AVENZA HOGAR: plan para 6 personas</h3>
+              <p className="muted" style={{ fontSize: 14.5 }}>Para usted y su familia, desde {hogar.tiers[0].monthly} al mes, IVA incluido.</p>
+              <Link href="/personas/plan-hogar/" className="link-arrow">Conocer el plan familiar <Arrow /></Link>
             </div>
           </aside>
         </div>

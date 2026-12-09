@@ -8,7 +8,7 @@ import { LaunchPrice } from '@/components/PersonaBits';
 import { Faq } from '@/components/Faq';
 import { solutions } from '@/content/solutions';
 import { exclusions, hoursPolicy, cop } from '@/content/plans';
-import { personaLines, startingPoint, membership, launchUntil } from '@/content/personas';
+import { personaLines, startingPoint, membership, launchUntil, hogar } from '@/content/personas';
 import { bienestarTiers, bienestarPlanBonus } from '@/content/bienestar';
 import { faqGroups } from '@/content/faqs';
 import { articles } from '@/content/articles';
@@ -23,8 +23,8 @@ export const metadata: Metadata = pageMeta({
 });
 
 /*
- * Titular: «Abogados para empresas y personas en Bogotá» (propuesta del cliente, dic. 2026).
- * Concentra la búsqueda principal (abogados + Bogotá) y presenta las dos audiencias desde el H1.
+ * Titular: «Asesoría jurídica y empresarial para empresas y personas en Bogotá D.C.» (ajuste del cliente, dic. 2026).
+ * Presenta las dos audiencias desde el H1; el title SEO conserva «Abogados ... en Bogotá».
  */
 
 function HeroConsole() {
@@ -137,7 +137,7 @@ export default function Home() {
                 <b>Bogotá</b> Atención presencial y virtual
               </span>
               <h1 className="h-display">
-                Abogados para empresas y personas <em>en Bogotá.</em>
+                Asesoría jurídica y empresarial para empresas y personas <em>en Bogotá D.C.</em>
               </h1>
               <p className="lead" style={{ maxWidth: 580 }}>
                 Asesoría jurídica permanente para su empresa y soluciones claras para sus deudas, su pensión y sus trámites. Le
@@ -294,6 +294,16 @@ export default function Home() {
               <p className="muted">Una orientación de 30 minutos al mes, 15 % de descuento en todos los servicios y una revisión anual de su historial en centrales de riesgo.</p>
             </div>
           </div>
+          <div className="panel hogar-home" style={{ marginTop: 16 }}>
+            <span className="eyebrow">Nuevo · Plan familiar</span>
+            <h3>AVENZA HOGAR: un solo plan para 6 personas, desde {hogar.tiers[0].monthly} al mes</h3>
+            <p className="muted">
+              Usted y hasta cinco miembros de su familia comparten orientaciones, revisión de documentos, cálculo de liquidaciones
+              laborales, derechos de petición y revisión en centrales de riesgo. Hogar {hogar.tiers[0].monthly} o Hogar Plus{' '}
+              {hogar.tiers[1].monthly} al mes, IVA incluido.
+            </p>
+            <Link href="/personas/plan-hogar/" className="link-arrow">Conocer AVENZA HOGAR <Arrow /></Link>
+          </div>
           <p className="muted" style={{ fontSize: 14, marginTop: 18, maxWidth: 820 }}>
             No garantizamos descuentos, eliminaciones de reportes, puntajes crediticios ni aprobaciones: la decisión final es de la
             entidad. Solo pedimos eliminar un reporte cuando existe una causal legal.
@@ -365,7 +375,7 @@ export default function Home() {
             </ul>
             <p className="founder-sign">
               <strong>{site.legalRep}</strong>
-              <span>Socio y representante legal · Abogado y conciliador extrajudicial</span>
+              <span>Socio y representante legal · Profesional en Derecho y en Relaciones Internacionales</span>
             </p>
             <div className="row-wrap">
               <Link href="/nosotros/" className="btn btn-ghost">Conozca la firma</Link>

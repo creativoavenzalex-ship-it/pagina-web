@@ -3,9 +3,9 @@ import type { Metadata } from 'next';
 import { PageHero, CtaFinal, Steps } from '@/components/Sections';
 import { Icon, Arrow } from '@/components/Icon';
 import { JsonLd } from '@/components/JsonLd';
-import { LaunchPrice } from '@/components/PersonaBits';
+import { LaunchPrice, HogarTable } from '@/components/PersonaBits';
 import { Faq } from '@/components/Faq';
-import { personaLines, startingPoint, membership, personasSteps, personasConditions, launchUntil } from '@/content/personas';
+import { personaLines, startingPoint, membership, personasSteps, personasConditions, launchUntil, hogar } from '@/content/personas';
 import { faqGroups } from '@/content/faqs';
 import { pageMeta, serviceSchema } from '@/lib/seo';
 import { whatsappLink } from '@/lib/site';
@@ -81,6 +81,23 @@ export default function Personas() {
               </ul>
               <p className="muted" style={{ fontSize: 14 }}>El pago anual equivale a dos meses gratis. IVA incluido.</p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section bg-mist" id="plan-hogar">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow">Nuevo · Plan familiar</span>
+            <h2 className="h-2">AVENZA HOGAR: un solo plan para 6 personas</h2>
+            <p className="lead">{hogar.members} Una mensualidad fija para orientarlos, revisar sus documentos y ayudarlos a hacer valer sus derechos.</p>
+          </div>
+          <HogarTable />
+          <div className="row-wrap" style={{ marginTop: 20 }}>
+            <Link href="/personas/plan-hogar/" className="btn">Conocer AVENZA HOGAR <Arrow /></Link>
+            <a className="btn btn-ghost" href={whatsappLink({ source: 'personas-hogar', topic: 'AVENZA HOGAR' })} target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-track-label="personas_hogar">
+              <Icon name="whatsapp" size={18} /> Preguntar por WhatsApp
+            </a>
           </div>
         </div>
       </section>

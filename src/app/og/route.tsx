@@ -4,7 +4,7 @@ import { LOGO_DATA_URI } from './logo-data';
 /** Imagen Open Graph dinámica: /og?title=...  Usa el logotipo OFICIAL sobre placa blanca. */
 export function GET(req: Request) {
   const url = new URL(req.url);
-  const title = (url.searchParams.get('title') || 'Abogados para empresas y personas en Bogotá').slice(0, 110);
+  const title = (url.searchParams.get('title') || 'Asesoría jurídica y empresarial para empresas y personas en Bogotá D.C.').slice(0, 110);
   return new ImageResponse(
     (
       <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', padding: 72, background: 'linear-gradient(135deg,#060b22 0%,#111b47 60%,#1c2d50 100%)', color: '#fff', fontFamily: 'sans-serif' }}>

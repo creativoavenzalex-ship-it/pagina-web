@@ -57,6 +57,7 @@ export function Footer() {
             <h2>Personas</h2>
             <ul>
               <li><Link href="/personas/">AVENZA PERSONAS</Link></li>
+              <li><Link href="/personas/plan-hogar/">AVENZA HOGAR (plan familiar)</Link></li>
               {personaLines.map((l) => (
                 <li key={l.slug}><Link href={`/personas/${l.slug}/`}>{l.name}</Link></li>
               ))}

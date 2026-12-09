@@ -6,7 +6,8 @@ Marcadas en el código con `PENDIENTE`. Por decisión del cliente, el sitio ya n
 - [x] Precios, horas, tiempos de respuesta, % de cartera y descuentos: tomados del «Portafolio de Planes Empresariales» (dic. 2026). Interruptor de precios: `site.showPrices`.
 - [x] Oferta «10 primeras empresas» retirada; reemplazada por el beneficio de AVENZA BIENESTAR (2 meses gratis con plan semestral o anual).
 - [ ] **Representación judicial**: el portafolio en Word dice «con abogados aliados»; la maqueta del cliente dice «lo representamos». El sitio usa una frase neutra («se atiende con contrato y honorarios propios, con el descuento de su plan»). Confirmar cuál es la correcta.
-- [ ] **Síntesis de historial crediticio desde $149.990** (centrales de riesgo): viene de la maqueta del cliente, no del portafolio. Confirmar alcance y tarifa regular (`src/content/personas.ts`).
+- [x] **Síntesis de historial crediticio**: el $149.990 no estaba en el portafolio (ese valor es el Seguimiento mensual de deudas). Ahora se publica «Según diagnóstico»; la tarjeta de Centrales de riesgo muestra «Reclamo desde $490.990 por obligación» (dic. 2026).
+- [x] **AVENZA HOGAR** (plan familiar, 6 personas): publicado en `/personas/plan-hogar/` según el PDF del cliente (dic. 2026).
 - [ ] Contrato de suscripción con cláusula de uso razonable (enlazado en Términos).
 - [ ] Facturación electrónica habilitada y CIIU 6910 en el RUT antes de vender.
 

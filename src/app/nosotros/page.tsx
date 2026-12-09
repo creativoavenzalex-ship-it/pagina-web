@@ -66,7 +66,7 @@ export default function Nosotros() {
               <Image src="/img/equipo/fredy-hernandez.jpg" alt="Fredy Hernando Hernández Camacho, socio y representante legal de AVENZA LEX" width={900} height={1200} sizes="(min-width: 768px) 360px, 100vw" />
               <figcaption>
                 <strong>{site.legalRep}</strong>
-                <span>Socio y representante legal · Abogado y conciliador extrajudicial</span>
+                <span>Socio y representante legal · Profesional en Derecho y en Relaciones Internacionales</span>
               </figcaption>
             </figure>
             <div className="trust-card span2">

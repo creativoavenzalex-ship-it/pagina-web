@@ -3,8 +3,9 @@
  * Fuente: «Portafolio AVENZA PERSONAS» + ajustes del cliente (maqueta dic. 2026).
  * Valores con IVA incluido. `regular` = tarifa regular (se muestra tachada);
  * `launch` = tarifa de lanzamiento vigente hasta el 30 de abril de 2027.
- * PENDIENTE (cliente): «Síntesis de historial crediticio desde $149.990» viene de la maqueta
- * del cliente y no aparece en el portafolio en Word; confirmar alcance y tarifa regular.
+ * La «Síntesis de historial crediticio» no tiene valor en el portafolio: se publica «según diagnóstico»
+ * (el $149.990 del portafolio corresponde al Seguimiento mensual de deudas).
+ * AVENZA HOGAR: fuente «Avenza Hogar Plan Familiar» (PDF, dic. 2026), valores vigentes hasta el 31/12/2027.
  */
 import type { AnyIcon } from '@/components/Icon';
 
@@ -102,19 +103,19 @@ export const personaLines: PersonaLine[] = [
     name: 'Centrales de riesgo',
     icon: 'scan',
     short: 'Síntesis de Datacrédito y TransUnion, reclamos por reportes, castigos, permanencias y plan de mejoramiento.',
-    from: 'Síntesis desde $149.990',
+    from: 'Reclamo desde $490.990 por obligación',
     forWho: 'Para quien tiene reportes negativos o no entiende por qué le niegan un crédito.',
     h1: 'Reportes negativos en Datacrédito y TransUnion: revisión y reclamo',
     seo: {
       title: 'Reportes negativos en Datacrédito: revisión y reclamo',
       description:
-        'Revisamos su historial en Datacrédito y TransUnion y, si hay causal legal, reclamamos la eliminación del reporte negativo con seguimiento. Desde $149.990.',
+        'Revisamos su historial en Datacrédito y TransUnion y, si hay causal legal, reclamamos la eliminación del reporte negativo con seguimiento. Desde $490.990 por obligación.',
       keyword: 'eliminar reporte negativo Datacrédito',
     },
     intro:
       'Un reporte negativo puede cerrarle la puerta a un crédito, un arriendo o incluso un empleo. Analizamos su historial en Datacrédito y TransUnion, le explicamos qué significa cada reporte (moras, castigos, permanencias, embargos) y, solo si existe una causal legal, presentamos el reclamo ante la entidad y la central de riesgo.',
     services: [
-      { name: 'Síntesis de su historial crediticio', includes: 'Lectura de su reporte en Datacrédito y TransUnion explicada en lenguaje claro: obligaciones, moras, castigos, permanencias y embargos, con un plan de mejoramiento del historial.', price: 'Desde $149.990' },
+      { name: 'Síntesis de su historial crediticio', includes: 'Lectura de su reporte en Datacrédito y TransUnion explicada en lenguaje claro: obligaciones, moras, castigos, permanencias y embargos, con un plan de mejoramiento del historial.', price: 'Según diagnóstico' },
       { name: 'Revisión y eliminación de reportes negativos', includes: 'Análisis del reporte y, si existe una causal legal, reclamo ante la entidad y la central de riesgo, con seguimiento hasta la respuesta.', regular: '$590.000', price: 'Desde $490.990 por obligación' },
     ],
     note: 'La gestión de eliminación solo se cotiza si la consulta identifica una causal legal. No garantizamos eliminaciones ni puntajes crediticios: la decisión es de la entidad.',
@@ -238,3 +239,50 @@ export const personaLines: PersonaLine[] = [
 ];
 
 export const getPersonaLine = (slug: string) => personaLines.find((l) => l.slug === slug);
+
+/** AVENZA HOGAR: plan familiar para el titular y hasta cinco miembros de su familia (6 personas). */
+export const hogar = {
+  slug: 'plan-hogar',
+  name: 'AVENZA HOGAR',
+  tagline: 'Respaldo jurídico y financiero para usted y su familia: un solo plan para 6 personas',
+  intro:
+    'Un contrato de arriendo por firmar, una liquidación al salir de un trabajo, un cobro que no corresponde o una duda sobre una cuota alimentaria: en cualquier familia surgen preguntas que conviene resolver a tiempo. Con AVENZA HOGAR, usted y hasta cinco miembros de su familia cuentan con un equipo de confianza para orientarlos, revisar sus documentos y ayudarlos a hacer valer sus derechos, por una mensualidad fija.',
+  members:
+    'El titular y hasta cinco miembros de su familia (cónyuge o compañero(a) permanente, hijos, padres o hermanos), que comparten los cupos del plan.',
+  validUntil: '31 de diciembre de 2027',
+  tiers: [
+    { id: 'hogar', name: 'Hogar', monthly: '$99.990', yearly: '$999.990' },
+    { id: 'hogar-plus', name: 'Hogar Plus', monthly: '$179.990', yearly: '$1.799.990' },
+  ],
+  /** Cupos compartidos para la familia: [beneficio, Hogar, Hogar Plus]. */
+  rows: [
+    ['Orientación personal de 30 minutos, por WhatsApp o videollamada', '1 al mes', '2 al mes'],
+    ['Revisión de un documento con comentarios por escrito (arriendo, compraventa, contrato laboral, crédito o pagaré, hasta 10 páginas)', '1 cada 2 meses', '1 al mes'],
+    ['Cálculo de liquidación laboral (prestaciones, vacaciones e indemnización estimada)', '1 por trimestre', '1 al mes'],
+    ['Derecho de petición o queja ante bancos, EPS, empresas de servicios públicos o comercios', '1 al año', '1 por semestre'],
+    ['Revisión del historial en centrales de riesgo', '1 al año, titular', '1 al año, 2 adultos'],
+    ['Descuento en los demás servicios de AVENZA PERSONAS', '15 %', '20 %'],
+  ] as const,
+  examples: [
+    { t: 'Vivienda', d: 'qué revisar antes de firmar un arriendo o una promesa de compraventa.' },
+    { t: 'Trabajo', d: 'cuánto le deben pagar al terminar un contrato y cómo reclamarlo.' },
+    { t: 'Deudas', d: 'cómo negociar una obligación o entender un reporte negativo.' },
+    { t: 'Consumidor', d: 'cómo reclamarle a un banco, una EPS o una empresa de servicios.' },
+    { t: 'Pensión', d: 'qué revisar en la historia laboral y qué pasos seguir.' },
+    { t: 'Familia', d: 'orientación general sobre cuota alimentaria, custodia, sucesiones o separación.' },
+  ],
+  conditions: [
+    { t: 'Miembros inscritos', d: 'El titular inscribe hasta seis personas, incluido él, con nombre completo y número de documento. Los miembros pueden cambiarse una vez cada seis meses. Los menores de edad consultan por medio de su padre, madre o representante.' },
+    { t: 'Cupos', d: 'Son mensuales, se comparten entre los miembros inscritos y no se acumulan de un mes a otro.' },
+    { t: 'Activación', d: 'Las orientaciones se pueden usar desde el primer pago. La revisión de documentos, las liquidaciones laborales, los derechos de petición y la revisión de centrales de riesgo se activan desde el segundo mes de pago consecutivo.' },
+    { t: 'Orientaciones', d: 'De hasta 30 minutos, con cita previa, de lunes a sábado de 8:00 a. m. a 5:00 p. m., por WhatsApp o videollamada. Consisten en orientar sobre la situación y las alternativas; no incluyen la elaboración de documentos.' },
+    { t: 'Revisión de documentos', d: 'De hasta 10 páginas, con comentarios por escrito dentro de los tres días hábiles siguientes. No incluye la redacción de documentos nuevos, que se cotiza con el descuento del plan.' },
+    { t: 'Temas de familia', d: 'El plan incluye orientación general sobre cuota alimentaria, custodia, régimen de visitas, sucesiones y separación. No incluye la elaboración de demandas, solicitudes de conciliación ni el trámite de estos asuntos. Si el caso lo requiere, se remite a un abogado aliado, que cotiza sus honorarios por separado.' },
+    { t: 'Exclusiones', d: 'Procesos judiciales y su representación, asuntos penales, asuntos de empresas o negocios (que se atienden con los planes empresariales) y asuntos de un miembro del plan contra otro miembro del mismo plan.' },
+    { t: 'Descuento', d: 'Aplica sobre la tarifa vigente de los servicios de AVENZA PERSONAS, para cualquiera de los miembros inscritos.' },
+    { t: 'Pago', d: 'Mensual anticipado, por transferencia o débito automático, o anual con dos meses gratis. Se expide factura electrónica a nombre del titular.' },
+    { t: 'Cancelación', d: 'El plan no tiene cláusula de permanencia. El titular puede cancelarlo con aviso antes de la siguiente fecha de pago; el mes en curso se presta completo y no se reembolsa, sin perjuicio del derecho de retracto previsto en la ley.' },
+    { t: 'Datos personales', d: 'La información de los miembros se trata con reserva, conforme a la Ley 1581 de 2012. El titular declara contar con la autorización de los miembros que inscribe.' },
+    { t: 'Valores y resultados', d: 'Los valores incluyen IVA y están vigentes hasta el 31 de diciembre de 2027. AVENZA LEX gestiona cada caso con diligencia, pero no garantiza resultados ante entidades, acreedores o autoridades.' },
+  ],
+};

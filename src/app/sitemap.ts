@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...plans.map((p) => s(`/soluciones/planes/${p.id}/`, 0.85)),
     ...solutions.map((x) => s(`/soluciones/${x.slug}/`, 0.85)),
     s('/personas/', 0.95, 'weekly'),
+    s('/personas/plan-hogar/', 0.9),
     ...personaLines.map((l) => s(`/personas/${l.slug}/`, 0.85)),
     s('/bienestar-laboral/', 0.9),
     s('/recursos/', 0.8, 'weekly'),

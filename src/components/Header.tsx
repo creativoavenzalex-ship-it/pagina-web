@@ -215,6 +215,7 @@ export function Header() {
                 </summary>
                 <div className="m-sub">
                   <Link href="/personas/">AVENZA PERSONAS: servicios y tarifas</Link>
+                  <Link href="/personas/plan-hogar/">AVENZA HOGAR: plan familiar</Link>
                   {personaLines.map((l) => (
                     <Link key={l.slug} href={`/personas/${l.slug}/`}>{l.name}</Link>
                   ))}

@@ -15,6 +15,7 @@ export const interestOptions = [
   { value: 'persona-exterior', label: 'Persona · Trámites desde el exterior' },
   { value: 'persona-consumidor', label: 'Persona · Reclamos de consumidor' },
   { value: 'persona-arriendos', label: 'Persona · Arriendos' },
+  { value: 'persona-hogar', label: 'Persona · AVENZA HOGAR (plan familiar)' },
   { value: 'no-se', label: 'No estoy seguro, necesito orientación' },
 ] as const;
 

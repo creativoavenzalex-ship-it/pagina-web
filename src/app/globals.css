@@ -3189,3 +3189,58 @@ a:hover > .link-arrow .arrow {
   font-size: 0.6em;
   font-weight: 400;
 }
+
+/* ---------- AVENZA HOGAR ---------- */
+.hogar-table {
+  min-width: 600px;
+}
+.hogar-table tbody th {
+  width: 50%;
+}
+.hogar-table td {
+  text-align: center;
+}
+.hogar-table thead th:not(:first-child) {
+  text-align: center;
+}
+.hogar-table .hogar-price th {
+  font-weight: 600;
+  color: var(--navy-900);
+}
+.hogar-table .hogar-price strong {
+  font-family: var(--font-display);
+  font-size: 17px;
+  color: var(--red-600);
+}
+.hogar-examples {
+  display: grid;
+  gap: 12px;
+}
+@media (min-width: 700px) {
+  .hogar-examples {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .hogar-examples {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.hogar-conditions {
+  display: grid;
+  gap: 14px;
+  max-width: 900px;
+  padding-left: 1.3em;
+}
+.hogar-conditions li {
+  color: var(--ink-2);
+  line-height: 1.6;
+}
+.hogar-conditions li strong {
+  color: var(--ink);
+}
+
+/* Titular del inicio más largo («Asesoría jurídica y empresarial…»): un punto más pequeño. */
+.hero .hero-copy .h-display {
+  font-size: clamp(34px, 4.2vw, 54px);
+}
