@@ -35,6 +35,16 @@ export const site = {
   },
   /** Contenedor de Google Tag Manager del sitio. Se puede reemplazar con NEXT_PUBLIC_GTM_ID. */
   gtmId: 'GTM-NGM3MCB6',
+  /** Cuenta de Google Ads (etiqueta de Google ya cargada en el contenedor). Se puede reemplazar con NEXT_PUBLIC_ADS_ID. */
+  adsId: 'AW-18607555827',
+  /**
+   * Etiquetas de las acciones de conversión de Google Ads (la parte después de «/» en send_to).
+   * Vacío = no se envía conversión. También se pueden poner con NEXT_PUBLIC_ADS_LABEL_WHATSAPP / NEXT_PUBLIC_ADS_LABEL_LEAD.
+   */
+  adsLabels: {
+    whatsapp: 'Pbm7CKG1r8odEPOJ46hF', // «Clic en WhatsApp» (objetivo Contacto)
+    lead: 'zOk6CKS1r8odEPOJ46hF', // «Formulario enviado» (objetivo Enviar formulario de clientes potenciales)
+  },
   launch: '2026-12',
   /** Mostrar precios publicados. */
   showPrices: true,
