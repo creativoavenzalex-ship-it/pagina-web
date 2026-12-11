@@ -1,3 +1,5 @@
+import { site } from '@/lib/site';
+
 /**
  * Capa de medición. Todos los eventos se envían a window.dataLayer (GTM/GA4).
  * Nunca se envían datos personales (nombre, teléfono, correo, descripción).
@@ -26,6 +28,20 @@ export function track(event: TrackEvent, params: Record<string, string | number 
   if (typeof window === 'undefined') return;
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({ event, page_path: window.location.pathname, ...params });
+  sendAdsConversion(event);
+}
+
+/** Conversiones de Google Ads: clic en WhatsApp y formulario enviado. Respeta el Consent Mode (sin cookies si no hay consentimiento). */
+const ADS_ID = process.env.NEXT_PUBLIC_ADS_ID || site.adsId;
+const ADS_LABELS: Partial<Record<TrackEvent, string>> = {
+  whatsapp_click: process.env.NEXT_PUBLIC_ADS_LABEL_WHATSAPP || site.adsLabels.whatsapp,
+  generate_lead: process.env.NEXT_PUBLIC_ADS_LABEL_LEAD || site.adsLabels.lead,
+};
+
+function sendAdsConversion(event: TrackEvent) {
+  const label = ADS_LABELS[event];
+  if (!ADS_ID || !label || !window.gtag) return;
+  window.gtag('event', 'conversion', { send_to: `${ADS_ID}/${label}` });
 }
 
 const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'] as const;
