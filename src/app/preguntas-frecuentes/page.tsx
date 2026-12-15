@@ -6,7 +6,7 @@ import { pageMeta } from '@/lib/seo';
 
 export const metadata: Metadata = pageMeta({
   title: 'Preguntas frecuentes sobre asesoría legal por suscripción',
-  description: 'Qué es AVENZA LEX, cómo funcionan los planes, cuánto cuestan, qué incluyen, tiempos de respuesta y confidencialidad. Respuestas claras.',
+  description: 'Qué es AVENZA LEX, cómo funcionan los planes para empresas, cómo se definen los honorarios para personas y cómo protegemos su información.',
   path: '/preguntas-frecuentes/',
 });
 
@@ -21,7 +21,7 @@ export default function FaqPage() {
         crumbs={[{ name: 'Inicio', path: '/' }, { name: 'Preguntas frecuentes', path: '/preguntas-frecuentes/' }]}
         eyebrow="Preguntas frecuentes"
         title="Preguntas frecuentes sobre AVENZA LEX"
-        lead="Planes para empresas, servicios para personas, AVENZA BIENESTAR y cómo protegemos su información."
+        lead="Planes para empresas, servicios para personas y cómo protegemos su información."
       />
       <section className="section">
         <div className="container">

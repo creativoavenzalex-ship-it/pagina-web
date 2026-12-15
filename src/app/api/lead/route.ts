@@ -83,6 +83,10 @@ export async function POST(req: NextRequest) {
   try {
     const { website, turnstileToken, startedAt, ...data } = lead;
     void website; void turnstileToken; void startedAt;
+    // La hoja de Apps Script tiene columnas fijas: «Empresa o persona» y el número de trabajadores van en la columna «Empresa».
+    const workersLabel: Record<string, string> = { 'hasta-10': 'hasta 10', '11-50': '11 a 50', '51-200': '51 a 200', 'mas-200': 'más de 200' };
+    const segment = data.kind === 'empresa' ? `Empresa${data.workers ? ` · ${workersLabel[data.workers]} trabajadores` : ''}` : 'Persona';
+    data.company = data.company ? `${segment} · ${data.company}` : segment;
     const r = await fetch(hook, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },

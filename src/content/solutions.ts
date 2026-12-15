@@ -3,7 +3,6 @@ import type { SolutionSlug } from './types';
 /**
  * Líneas de solución de AVENZA LEX.
  * Servicio propio = lo presta directamente AVENZA LEX.
- * Red aliada = lo presta un tercero aliado (centro de conciliación, contadores aliados).
  */
 export type Provider = 'propio' | 'aliado';
 
@@ -142,7 +141,7 @@ export const solutions: Solution[] = [
     forWho: [
       'Empresas con rotación de personal o retiros frecuentes.',
       'Áreas de nómina que liquidan con software sin revisar la actualización normativa.',
-      'Afiliados a los planes Empresarial (auditoría semestral) y Corporativo (auditoría trimestral).',
+      'Afiliados a los planes Empresarial (auditoría semestral), Corporativo y Gran Empresa (auditoría trimestral).',
     ],
     need: 'Pagar cada liquidación con la tranquilidad de que incluye lo que debe incluir, a tiempo y con soporte.',
     situations: [
@@ -162,7 +161,7 @@ export const solutions: Solution[] = [
       'Verificación de recargos, horas extras y jornada según la normativa vigente.',
       'Revisión de la carta de terminación o aceptación de renuncia.',
       'Lista de soportes que debe conservar.',
-      'Auditoría periódica de liquidaciones: semestral en el plan Empresarial y trimestral en el Corporativo.',
+      'Auditoría periódica de liquidaciones: semestral en el plan Empresarial y trimestral en los planes Corporativo y Gran Empresa.',
     ],
     benefits: [
       { title: 'Prevención real', text: 'Detecta diferencias antes de pagar, cuando corregir todavía es sencillo.' },
@@ -176,7 +175,7 @@ export const solutions: Solution[] = [
       },
       {
         q: '¿La auditoría está incluida en todos los planes?',
-        a: 'Está incluida de forma semestral en el plan Empresarial y trimestral en el plan Corporativo. No está incluida en el plan Esencial; consúltenos si desea contratarla por aparte.',
+        a: 'Está incluida de forma semestral en el plan Empresarial y trimestral en los planes Corporativo y Gran Empresa. No está incluida en el plan Esencial; consúltenos si desea contratarla por aparte.',
       },
       {
         q: '¿La auditoría elimina la posibilidad de una demanda?',
@@ -236,7 +235,7 @@ export const solutions: Solution[] = [
     benefits: [
       { title: 'Paga por resultado', text: 'El honorario es un porcentaje de lo que se recupera.' },
       { title: 'Ruta ordenada', text: 'Cada etapa tiene un objetivo claro antes de escalar a lo judicial.' },
-      { title: 'Tarifas preferenciales', text: 'Afiliados: 5 %/10 % (Esencial), 4 %/9 % (Empresarial) y 3 %/8 % (Corporativo), prejurídico/jurídico.' },
+      { title: 'Tarifas preferenciales', text: 'Afiliados: 5 %/10 % (Esencial), 4 %/9 % (Empresarial) y 3 %/8 % (Corporativo), prejurídico/jurídico. Gran Empresa: según la propuesta.' },
     ],
     faqs: [
       {
@@ -281,7 +280,7 @@ export const solutions: Solution[] = [
     forWho: [
       'Gerentes, jefes de área y equipos de talento humano.',
       'Empresas que necesitan actualizar su reglamento interno.',
-      'Afiliados: orientación (Esencial), acompañamiento (Empresarial) y acompañamiento completo (Corporativo).',
+      'Afiliados: orientación (Esencial), acompañamiento (Empresarial) y acompañamiento completo (Corporativo y Gran Empresa).',
     ],
     need: 'Sancionar o corregir conductas sin vulnerar el debido proceso.',
     situations: [
@@ -360,7 +359,7 @@ export const needs: {
     tag: 'Comercial',
     title: 'Firmar con clientes y proveedores',
     problem: '¿Su contrato dice qué pasa si el otro incumple?',
-    text: 'Revisión y elaboración de contratos dentro de las horas mensuales de su plan.',
+    text: 'Revisión y elaboración de contratos dentro del alcance de su plan.',
     benefit: 'Caja protegida antes de firmar.',
     href: '/soluciones/planes/',
     icon: 'link',
@@ -405,7 +404,7 @@ export const needs: {
     tag: 'Gestión',
     title: 'Tener un área jurídica sin nómina',
     problem: '¿Busca abogado solo cuando ya hay un problema?',
-    text: 'Planes con horas mensuales de consultas y documentos, y respuesta en 48, 24 o 12 horas hábiles.',
+    text: 'Planes por número de trabajadores, con atención directa de los socios para consultas y documentos.',
     benefit: 'Prevención continua, tarifa fija.',
     href: '/soluciones/planes/',
     icon: 'building',

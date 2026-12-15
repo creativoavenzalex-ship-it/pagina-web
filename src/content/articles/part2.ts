@@ -23,7 +23,7 @@ export const articlesPart2: Article[] = [
     ],
     readingMinutes: 7,
     publishedAt: '2026-12-01',
-    updatedAt: '2026-12-01',
+    updatedAt: '2026-12-15',
     intro:
       'Un buen contrato con proveedores debe tener, como mínimo, siete cláusulas: objeto y entregables medibles, forma de pago y garantía del anticipo, plazos con multas o cláusula penal, confidencialidad, propiedad de lo que se produce, terminación anticipada y un mecanismo claro para resolver conflictos. Con ellas, cuando algo sale mal, ya sabe qué pasa, quién responde y cómo reclamar.',
     body: [
@@ -185,7 +185,7 @@ export const articlesPart2: Article[] = [
     ],
     cta: {
       title: '¿Sus contratos con proveedores le protegen de verdad?',
-      text: 'Con un plan de asistencia legal revisamos y redactamos sus contratos con las horas de trabajo profesional de su plan, para que cada negociación quede bien amarrada desde el inicio.',
+      text: 'Con un plan de asistencia legal revisamos y redactamos sus contratos dentro del alcance de su plan, para que cada negociación quede bien amarrada desde el inicio.',
       solution: 'planes',
     },
   },
@@ -387,7 +387,7 @@ export const articlesPart2: Article[] = [
     ],
     readingMinutes: 7,
     publishedAt: '2026-12-01',
-    updatedAt: '2026-12-01',
+    updatedAt: '2026-12-15',
     intro:
       'Un abogado de planta da dedicación total pero implica un costo fijo alto con prestaciones; contratar por caso solo cuesta cuando hay un problema, aunque normalmente llega tarde; y la suscripción legal combina prevención continua con una tarifa fija. Para la mayoría de pymes, el modelo más eficiente depende del volumen de consultas y de cuánto valor le da a prevenir antes que reaccionar.',
     body: [
@@ -424,7 +424,7 @@ export const articlesPart2: Article[] = [
       { type: 'h2', id: 'suscripcion-legal', text: 'Suscripción legal: prevención continua con tarifa fija' },
       {
         type: 'p',
-        text: 'En este modelo paga una tarifa periódica y tiene acceso a un equipo legal para consultas, revisión y redacción de documentos, dentro de un número definido de horas de trabajo al mes. La idea es que consulte **antes** de firmar, despedir o decidir, no después.',
+        text: 'En este modelo paga una tarifa periódica y tiene acceso a un equipo legal para consultas, revisión y redacción de documentos, dentro de un alcance pactado. La idea es que consulte **antes** de firmar, despedir o decidir, no después.',
       },
       {
         type: 'ul',
@@ -502,20 +502,21 @@ export const articlesPart2: Article[] = [
       { type: 'h2', id: 'como-elegir-segun-tamano', text: 'Cómo elegir según el tamaño de su empresa' },
       {
         type: 'p',
-        text: 'El número de trabajadores es un buen indicador del volumen legal, porque la carga laboral y contractual crece con el equipo. Como referencia, así están pensados los planes de AVENZA LEX, cuyos precios son **sujetos a confirmación**, sin IVA y sin permanencia:',
+        text: 'El número de trabajadores es un buen indicador del volumen legal, porque la carga laboral y contractual crece con el equipo. Como referencia, así están organizados los planes de AVENZA LEX, todos con atención directa de los socios, valor según diagnóstico y sin permanencia:',
       },
       {
         type: 'table',
-        head: ['Plan', 'Tamaño de empresa', 'Desde (mensual, sin IVA)', 'Horas al mes', 'Respuesta máxima'],
+        head: ['Plan', 'Tamaño de empresa', 'Trabajadores', 'Atención', 'Valor'],
         rows: [
-          ['Esencial', 'Hasta 10 trabajadores', '$666.000', 'Hasta 4 h', '48 horas hábiles'],
-          ['Empresarial', 'De 11 a 50 trabajadores', '$999.000', 'Hasta 6 h', '24 horas hábiles'],
-          ['Corporativo', 'Más de 50 trabajadores', '$2.500.000 (a la medida, según diagnóstico)', 'Desde 12 h', '12 horas hábiles'],
+          ['Esencial', 'Microempresa', 'Hasta 10', 'Directa con los socios', 'Según diagnóstico'],
+          ['Empresarial', 'Pequeña empresa', 'De 11 a 50', 'Directa con los socios', 'Según diagnóstico'],
+          ['Corporativo', 'Mediana empresa', 'De 51 a 200', 'Directa con los socios', 'Según diagnóstico'],
+          ['Gran Empresa', 'Gran empresa', 'Más de 200', 'Directa con los socios', 'Según diagnóstico'],
         ],
       },
       {
         type: 'p',
-        text: 'Cada plan incluye un número definido de **horas de trabajo profesional al mes** (Esencial hasta 4 h, Empresarial hasta 6 h y Corporativo desde 12 h), que se usan en consultas por WhatsApp, llamada o correo, revisión y redacción de documentos y reuniones virtuales. Además incluyen un diagnóstico legal inicial y un informe mensual de gestión. Cada hora adicional cuesta $200.000 + IVA. Se pagan por anticipado de forma trimestral, semestral o anual, sin cláusula de permanencia. **Los asuntos penales no están incluidos en los planes.** Si un asunto llega a un juez, se maneja con un contrato y honorarios propios, con un descuento del 20 %, 30 % o 40 % para los miembros de plan.',
+        text: 'Cada empresa recibe el alcance y el valor de su plan en una propuesta escrita, después del diagnóstico legal inicial gratuito. El tiempo de respuesta se pacta en el contrato según el plan.',
       },
       { type: 'h3', id: 'cuando-combinar-modelos', text: 'Cuándo combinar modelos' },
       {

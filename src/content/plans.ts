@@ -1,52 +1,42 @@
 /**
  * Planes empresariales de AVENZA LEX (asistencia jurídica y empresarial permanente).
- * Fuente: «Portafolio de Planes Empresariales AVENZA LEX» (dic. 2026).
- * Modelo: suscripción prepagada, sin permanencia, con HORAS de trabajo profesional al mes
- * (consultas, documentos y reuniones se descuentan de esas horas). Valores antes de IVA (19 %).
+ * Fuente: «Portafolio de Planes Empresariales AVENZA LEX» (dic. 2026) y brief de cambios del 12/12/2026.
+ * Modelo: suscripción prepagada (trimestral, semestral o anual), sin permanencia, con atención directa de los socios.
+ * Los planes se ordenan por número de trabajadores. NO se publican horas ni valores: cada empresa recibe su valor
+ * en la propuesta escrita, después del diagnóstico legal inicial gratuito.
  */
-export type PlanId = 'esencial' | 'empresarial' | 'corporativo';
-export type Period = 'trimestral' | 'semestral' | 'anual';
+export type PlanId = 'esencial' | 'empresarial' | 'corporativo' | 'gran-empresa';
 
 export interface Plan {
   id: PlanId;
   name: string;
+  /** Tamaño de empresa (Microempresa, Pequeña empresa…). */
+  size: string;
   audience: string;
   employees: string;
   tagline: string;
-  /** Valor mensual «desde» (equivalente del pago anual), antes de IVA. */
-  fromMonthly: number;
-  /** null = a la medida (Corporativo). */
-  prices: Record<Period, number> | null;
-  hours: string;
-  responseHours: number;
-  featured?: boolean;
   highlights: string[];
   seo: { title: string; description: string; keyword: string };
   intro: string;
   idealFor: string[];
 }
 
-export const periods: { id: Period; label: string; months: number }[] = [
-  { id: 'trimestral', label: 'Trimestral', months: 3 },
-  { id: 'semestral', label: 'Semestral', months: 6 },
-  { id: 'anual', label: 'Anual', months: 12 },
-];
+export const planCta = 'Solicitar diagnóstico y propuesta';
+export const planValue = 'Valor según diagnóstico';
+export const planAttention = 'Atención directa con los socios';
 
 export const plans: Plan[] = [
   {
     id: 'esencial',
     name: 'Esencial',
+    size: 'Microempresa',
     audience: 'Microempresas',
     employees: 'Hasta 10 trabajadores',
     tagline: 'El respaldo jurídico que una microempresa necesita para crecer con orden.',
-    fromMonthly: 666000,
-    prices: { trimestral: 2490000, semestral: 4290000, anual: 7990000 },
-    hours: 'Hasta 4 horas profesionales al mes',
-    responseHours: 48,
     highlights: [
-      'Hasta 4 horas profesionales al mes para consultas, documentos y reuniones',
-      'Diagnóstico legal inicial',
-      'Respuesta en máximo 48 horas hábiles',
+      planAttention,
+      'Diagnóstico legal inicial gratuito',
+      'Consultas por WhatsApp, llamada y correo',
       '4 acompañamientos presenciales al año',
       'Orientación en descargos y procesos disciplinarios',
       'Cobro de cartera: 5 % prejurídico y 10 % jurídico',
@@ -54,11 +44,11 @@ export const plans: Plan[] = [
     seo: {
       title: 'Plan Esencial: abogado para microempresas',
       description:
-        'Asesoría jurídica por suscripción para empresas de hasta 10 trabajadores: 4 horas profesionales al mes y respuesta en 48 h hábiles. Desde $666.000 + IVA.',
+        'Asesoría jurídica por suscripción para empresas de hasta 10 trabajadores, con atención directa de los socios. Valor según diagnóstico, sin permanencia.',
       keyword: 'asesoría legal para microempresas',
     },
     intro:
-      'Pensado para el negocio que ya contrata, factura y firma contratos, pero todavía no tiene un área jurídica. Le da una línea directa con abogados que conocen su empresa, para que cada decisión pase por una revisión antes de convertirse en un problema.',
+      'Pensado para el negocio que ya contrata, factura y firma contratos, pero todavía no tiene un área jurídica. Le da una línea directa con los socios de la firma, que conocen su empresa, para que cada decisión pase por una revisión antes de convertirse en un problema.',
     idealFor: [
       'Emprendimientos y microempresas con hasta 10 trabajadores.',
       'Negocios que contratan su primer equipo y necesitan contratos y liquidaciones en orden.',
@@ -68,17 +58,13 @@ export const plans: Plan[] = [
   {
     id: 'empresarial',
     name: 'Empresarial',
-    audience: 'Pequeñas y medianas empresas',
+    size: 'Pequeña empresa',
+    audience: 'Pequeñas empresas',
     employees: 'De 11 a 50 trabajadores',
-    tagline: 'Más horas, más velocidad y auditoría laboral para la pyme en crecimiento.',
-    fromMonthly: 999000,
-    prices: { trimestral: 3590000, semestral: 6390000, anual: 11990000 },
-    hours: 'Hasta 6 horas profesionales al mes',
-    responseHours: 24,
-    featured: true,
+    tagline: 'Acompañamiento disciplinario y auditoría laboral para la empresa en crecimiento.',
     highlights: [
-      'Hasta 6 horas profesionales al mes para consultas, documentos y reuniones',
-      'Respuesta en máximo 24 horas hábiles',
+      planAttention,
+      'Diagnóstico legal inicial gratuito',
       '8 acompañamientos presenciales al año',
       'Acompañamiento en descargos y procesos disciplinarios',
       'Auditoría semestral de liquidaciones con el Método M65',
@@ -87,52 +73,78 @@ export const plans: Plan[] = [
     seo: {
       title: 'Plan Empresarial: asesoría jurídica para pymes',
       description:
-        'Asesoría legal para pymes de 11 a 50 trabajadores: 6 horas profesionales al mes, respuesta en 24 h hábiles y auditoría de liquidaciones M65.',
+        'Asesoría legal para empresas de 11 a 50 trabajadores: atención directa de los socios, procesos disciplinarios y auditoría de liquidaciones M65.',
       keyword: 'asesoría jurídica para pymes',
     },
     intro:
-      'Cuando el equipo crece, también crecen las contrataciones, los retiros, los contratos con proveedores y las preguntas que no pueden esperar. El plan Empresarial suma horas, velocidad de respuesta, acompañamiento en procesos disciplinarios y una auditoría periódica de sus liquidaciones.',
+      'Cuando el equipo crece, también crecen las contrataciones, los retiros, los contratos con proveedores y las preguntas que no pueden esperar. El plan Empresarial suma acompañamiento en procesos disciplinarios y una auditoría periódica de sus liquidaciones.',
     idealFor: [
-      'Pymes con entre 11 y 50 trabajadores.',
+      'Empresas con entre 11 y 50 trabajadores.',
       'Empresas con rotación de personal, turnos o nómina variable.',
-      'Equipos de gerencia y talento humano que necesitan respuestas en un día hábil.',
+      'Equipos de gerencia y talento humano que necesitan respuestas ágiles.',
     ],
   },
   {
     id: 'corporativo',
     name: 'Corporativo',
-    audience: 'Empresas con operación compleja',
-    employees: 'Más de 50 trabajadores',
-    tagline: 'Un plan a la medida, con atención directa de los socios y la respuesta más rápida.',
-    fromMonthly: 2500000,
-    prices: null,
-    hours: 'Desde 12 horas profesionales al mes',
-    responseHours: 12,
+    size: 'Mediana empresa',
+    audience: 'Medianas empresas',
+    employees: 'De 51 a 200 trabajadores',
+    tagline: 'Respaldo permanente para la empresa con operación compleja.',
     highlights: [
-      'Desde 12 horas profesionales al mes, según la propuesta',
-      'Atención directa de los socios',
+      planAttention,
       'Diagnóstico inicial con informe escrito de riesgos',
-      'Respuesta en máximo 12 horas hábiles',
+      '12 acompañamientos presenciales al año',
+      'Acompañamiento completo en descargos y procesos disciplinarios',
       'Auditoría trimestral de liquidaciones con el Método M65',
-      'Una conciliación al año incluida en el centro aliado',
+      '5 usuarios con acceso al canal directo',
     ],
     seo: {
-      title: 'Plan Corporativo: asesoría legal para empresas',
+      title: 'Plan Corporativo: asesoría legal para medianas empresas',
       description:
-        'Asesoría legal a la medida para empresas de más de 50 trabajadores: desde 12 horas al mes, atención de los socios y respuesta en 12 h hábiles.',
+        'Asesoría legal para empresas de 51 a 200 trabajadores: atención directa de los socios, informe escrito de riesgos y auditoría trimestral M65.',
       keyword: 'asesoría legal corporativa para empresas',
     },
     intro:
-      'Para organizaciones con más de 50 trabajadores o con operación compleja, donde una decisión mal soportada puede comprometer a la empresa y a sus administradores. El valor final y las horas se definen después del diagnóstico, según el tamaño y los frentes de trabajo de su empresa.',
+      'Para organizaciones medianas, donde una decisión mal soportada puede comprometer a la empresa y a sus administradores. El alcance y el valor se definen después del diagnóstico, según el tamaño y los frentes de trabajo de su empresa.',
     idealFor: [
-      'Empresas con más de 50 trabajadores o varias sedes.',
+      'Empresas con entre 51 y 200 trabajadores o varias sedes.',
       'Compañías con alto volumen de contratos, cartera por recuperar o contratación pública.',
       'Organizaciones que atienden requerimientos de autoridades de control y vigilancia.',
     ],
   },
+  {
+    id: 'gran-empresa',
+    name: 'Gran Empresa',
+    size: 'Gran empresa',
+    audience: 'Grandes empresas',
+    employees: 'Más de 200 trabajadores',
+    tagline: 'Un plan a la medida para grandes organizaciones, con los socios al frente.',
+    highlights: [
+      planAttention,
+      'Diagnóstico inicial con informe escrito de riesgos',
+      'Acompañamientos presenciales según la propuesta',
+      'Acompañamiento completo en descargos y procesos disciplinarios',
+      'Auditoría trimestral de liquidaciones con el Método M65',
+      'Usuarios con acceso al canal según la propuesta',
+    ],
+    seo: {
+      title: 'Plan Gran Empresa: asesoría legal a la medida',
+      description:
+        'Asesoría legal a la medida para empresas de más de 200 trabajadores, con atención directa de los socios. Valor según diagnóstico, sin permanencia.',
+      keyword: 'asesoría legal para grandes empresas',
+    },
+    intro:
+      'Para organizaciones de más de 200 trabajadores, con varios frentes jurídicos abiertos al tiempo. Después del diagnóstico le presentamos una propuesta escrita con el alcance, los frentes priorizados y el valor.',
+    idealFor: [
+      'Empresas con más de 200 trabajadores o varias sedes y regiones.',
+      'Compañías con alto volumen de contratación laboral, comercial o pública.',
+      'Organizaciones vigiladas por autoridades de control.',
+    ],
+  },
 ];
 
-/** Factores que definen la propuesta del plan Corporativo. */
+/** Factores que definen la propuesta de cada plan. */
 export const corporateFactors = [
   'Número de trabajadores y de sedes.',
   'Volumen de contratos con clientes y proveedores.',
@@ -141,25 +153,23 @@ export const corporateFactors = [
   'Requerimientos de autoridades de control y vigilancia.',
 ];
 
-/** Tabla comparativa (sección 3 del portafolio). */
-export const comparison: { label: string; values: [string, string, string] }[] = [
-  { label: 'Horas de trabajo profesional al mes (consultas, documentos y reuniones)', values: ['Hasta 4', 'Hasta 6', 'Desde 12, según la propuesta'] },
-  { label: 'Diagnóstico legal inicial', values: ['Sí', 'Sí', 'Sí, con informe escrito de riesgos'] },
-  { label: 'Consultas por WhatsApp, llamada y correo', values: ['Dentro de las horas del plan', 'Dentro de las horas del plan', 'Dentro de las horas pactadas, con los socios'] },
-  { label: 'Revisión y elaboración de documentos', values: ['Dentro de las horas del plan', 'Dentro de las horas del plan', 'Dentro de las horas pactadas'] },
-  { label: 'Reuniones virtuales', values: ['Dentro de las horas del plan', 'Dentro de las horas del plan', 'Dentro de las horas pactadas'] },
-  { label: 'Tiempo máximo de respuesta', values: ['48 horas hábiles', '24 horas hábiles', '12 horas hábiles'] },
-  { label: 'Acompañamientos presenciales al año', values: ['4', '8', '12'] },
-  { label: 'Descargos y procesos disciplinarios', values: ['Orientación', 'Acompañamiento', 'Acompañamiento completo'] },
-  { label: 'Auditoría de liquidaciones (Método M65)', values: ['—', 'Semestral', 'Trimestral'] },
-  { label: 'Informe mensual de gestión (con detalle de horas)', values: ['Sí', 'Sí', 'Sí, con reunión de cierre'] },
-  { label: 'Usuarios con acceso al canal', values: ['1', '3', '5'] },
-  { label: 'Cobro de cartera (honorario de éxito prejurídico · jurídico)', values: ['5 % · 10 %', '4 % · 9 %', '3 % · 8 %'] },
-  { label: 'Descuento en procesos judiciales', values: ['20 %', '30 %', '40 %'] },
-  { label: 'Conciliaciones en el centro aliado', values: ['Tarifa preferencial', 'Tarifa preferencial', 'Una al año incluida'] },
+/** Tabla comparativa. */
+export const comparison: { label: string; values: [string, string, string, string] }[] = [
+  { label: 'Tamaño de empresa', values: ['Microempresa', 'Pequeña empresa', 'Mediana empresa', 'Gran empresa'] },
+  { label: 'Trabajadores', values: ['Hasta 10', 'De 11 a 50', 'De 51 a 200', 'Más de 200'] },
+  { label: 'Atención', values: ['Directa con los socios', 'Directa con los socios', 'Directa con los socios', 'Directa con los socios'] },
+  { label: 'Diagnóstico legal inicial', values: ['Sí, gratuito', 'Sí, gratuito', 'Sí, con informe escrito de riesgos', 'Sí, con informe escrito de riesgos'] },
+  { label: 'Consultas, documentos y reuniones virtuales', values: ['Según el alcance pactado', 'Según el alcance pactado', 'Según el alcance pactado', 'Según el alcance pactado'] },
+  { label: 'Tiempo de respuesta', values: ['Se pacta en su contrato', 'Se pacta en su contrato', 'Se pacta en su contrato', 'Se pacta en su contrato'] },
+  { label: 'Acompañamientos presenciales al año', values: ['4', '8', '12', 'Según la propuesta'] },
+  { label: 'Descargos y procesos disciplinarios', values: ['Orientación', 'Acompañamiento', 'Acompañamiento completo', 'Acompañamiento completo'] },
+  { label: 'Auditoría de liquidaciones (Método M65)', values: ['—', 'Semestral', 'Trimestral', 'Trimestral'] },
+  { label: 'Informe mensual de gestión', values: ['Sí', 'Sí', 'Sí, con reunión de cierre', 'Sí, con reunión de cierre'] },
+  { label: 'Usuarios con acceso al canal', values: ['1', '3', '5', 'Según la propuesta'] },
+  { label: 'Cobro de cartera (honorario de éxito prejurídico · jurídico)', values: ['5 % · 10 %', '4 % · 9 %', '3 % · 8 %', 'Según la propuesta'] },
+  { label: 'Descuento en procesos judiciales', values: ['20 %', '30 %', '40 %', 'Según la propuesta'] },
+  { label: 'Valor', values: [planValue, planValue, planValue, planValue] },
 ];
-
-export const extraHourPrice = 200000;
 
 export const exclusions = [
   'Asuntos penales.',
@@ -167,12 +177,9 @@ export const exclusions = [
   'Desplazamientos fuera de Bogotá.',
 ];
 
-/** Cómo funcionan las horas del plan (condiciones 4 y 5 del portafolio). */
-export const hoursPolicy =
-  'El tiempo dedicado a su empresa (consultas, documentos y reuniones) se registra en fracciones de 15 minutos y se descuenta de las horas del plan; el informe mensual muestra el detalle. Antes de llegar al límite le avisamos: usted decide si autoriza horas adicionales ($200.000 + IVA cada una) o si el asunto pasa al mes siguiente. Las horas no usadas no se acumulan.';
+/** Cómo se define el valor del plan. */
+export const valuePolicy =
+  'No publicamos un precio fijo por plan: cada empresa recibe su valor en una propuesta escrita, después del diagnóstico legal inicial gratuito. Pago anticipado trimestral, semestral o anual, sin cláusula de permanencia.';
 
 export const fairUse =
   'El plan atiende las necesidades propias de la empresa afiliada, no las de terceros, y no incluye la elaboración masiva de documentos.';
-
-export const cop = (n: number) =>
-  new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(n).replace(/\s/g, ' ');

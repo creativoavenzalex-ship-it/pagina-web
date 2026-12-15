@@ -6,19 +6,19 @@ export const faqGroups: { id: string; name: string; items: { q: string; a: strin
     items: [
       {
         q: '¿Qué es AVENZA LEX?',
-        a: 'AVENZA LEX S.A.S. es una firma de Bogotá con tres líneas de servicio: planes jurídicos por suscripción para empresas, AVENZA PERSONAS para deudas, pensiones, trámites y reclamos de personas naturales, y AVENZA BIENESTAR, un beneficio de orientación jurídica y financiera para los trabajadores de una empresa.',
+        a: 'AVENZA LEX S.A.S. es una firma de abogados de Bogotá con dos líneas de servicio: planes jurídicos por suscripción para empresas, con atención directa de los socios, y AVENZA PERSONAS para deudas, pensiones, trámites y reclamos de personas naturales.',
       },
       {
         q: '¿Atienden fuera de Bogotá?',
-        a: 'Sí. Atendemos de forma presencial en Bogotá y virtual en todo el país, y también a colombianos que viven en el exterior.',
+        a: 'Sí. Atendemos de forma presencial en Bogotá, con cita previa, y virtual en todo el país, y también a colombianos que viven en el exterior.',
       },
       {
         q: '¿Me representan ante un juez?',
-        a: 'Si su asunto llega a un proceso judicial, se atiende con contrato y honorarios propios, y se lo decimos desde el inicio. Las empresas con plan tienen un descuento del 20, 30 o 40 % según su plan.',
+        a: 'Sí. Lo representamos ante jueces y autoridades. El proceso judicial se contrata aparte y las empresas con plan tienen descuento.',
       },
       {
-        q: '¿Qué servicios presta AVENZA LEX directamente y cuáles un aliado?',
-        a: 'La asesoría, los documentos, la auditoría de liquidaciones, los procesos disciplinarios, el cobro de cartera y los trámites de AVENZA PERSONAS los presta directamente AVENZA LEX. Las conciliaciones se realizan en un centro de conciliación aliado, con tarifa preferencial para empresas con plan.',
+        q: '¿Qué servicios presta AVENZA LEX directamente?',
+        a: 'La asesoría, los documentos, la auditoría de liquidaciones, los procesos disciplinarios, el cobro de cartera, la representación judicial y los trámites de AVENZA PERSONAS los presta directamente AVENZA LEX. Los asuntos tributarios se atienden en coordinación con el contador de la empresa.',
       },
     ],
   },
@@ -28,15 +28,15 @@ export const faqGroups: { id: string; name: string; items: { q: string; a: strin
     items: [
       {
         q: '¿Cuánto cuesta un plan de asesoría legal para mi empresa?',
-        a: 'Esencial (hasta 10 trabajadores) desde $666.000 al mes, Empresarial (11 a 50) desde $999.000 al mes y Corporativo (más de 50 o con operación compleja) desde $2.500.000 al mes, a la medida. Valores antes de IVA; el valor mensual más bajo corresponde al pago anual.',
+        a: 'El valor se define según diagnóstico. Después del diagnóstico legal inicial gratuito le enviamos una propuesta escrita con el alcance y el valor de su plan, según su número de trabajadores, sus sedes y los frentes de trabajo de su empresa.',
       },
       {
-        q: '¿Cuántas consultas incluye un plan?',
-        a: 'Las que quepan en las horas del plan: hasta 4 horas profesionales al mes en el Esencial, hasta 6 en el Empresarial y las pactadas en el Corporativo (desde 12). De esas horas se descuentan las consultas, los documentos y las reuniones virtuales, en fracciones de 15 minutos, y usted ve el detalle en el informe mensual.',
+        q: '¿Qué plan corresponde a mi empresa?',
+        a: 'Se ordenan por número de trabajadores: Esencial (microempresa, hasta 10), Empresarial (pequeña empresa, de 11 a 50), Corporativo (mediana empresa, de 51 a 200) y Gran Empresa (más de 200). Todos tienen atención directa con los socios.',
       },
       {
-        q: '¿Qué pasa si necesito más horas en un mes?',
-        a: 'Antes de llegar al límite le avisamos. Usted decide si autoriza horas adicionales, a $200.000 + IVA cada una, o si el asunto se programa para el mes siguiente. Las horas no usadas no se acumulan.',
+        q: '¿En cuánto tiempo responden?',
+        a: 'El tiempo de respuesta se pacta en su contrato según el plan.',
       },
       {
         q: '¿Hay cláusula de permanencia?',
@@ -44,29 +44,29 @@ export const faqGroups: { id: string; name: string; items: { q: string; a: strin
       },
       {
         q: '¿Qué no incluyen los planes?',
-        a: 'Asuntos penales, tasas, gastos y expensas oficiales, y desplazamientos fuera de Bogotá. Los acompañamientos presenciales adicionales a los del plan cuestan $200.000 + IVA cada uno.',
+        a: 'Asuntos penales, tasas, gastos y expensas oficiales, y desplazamientos fuera de Bogotá.',
       },
       {
-        q: '¿Cuál es la diferencia entre los planes Esencial, Empresarial y Corporativo?',
-        a: 'Las horas profesionales al mes (4, 6 o desde 12), el tiempo máximo de respuesta (48, 24 o 12 horas hábiles), los acompañamientos presenciales (4, 8 o 12 al año), la auditoría de liquidaciones M65, los usuarios con acceso al canal y los porcentajes de cobro de cartera y de descuento en procesos judiciales.',
+        q: '¿Cuál es la diferencia entre los planes?',
+        a: 'El tamaño de empresa al que van dirigidos, los acompañamientos presenciales al año, el nivel de acompañamiento en procesos disciplinarios, la auditoría de liquidaciones M65, los usuarios con acceso al canal y los porcentajes de cobro de cartera y de descuento en procesos judiciales.',
       },
     ],
   },
   {
     id: 'personas',
-    name: 'Personas y Bienestar',
+    name: 'Personas',
     items: [
       {
         q: '¿Cuánto cuesta la consulta para personas?',
-        a: 'La consulta y revisión de documentos cuesta $290.990 con IVA (tarifa de lanzamiento hasta el 30 de abril de 2027; tarifa regular $350.000). Si contrata dentro de los 15 días siguientes, el 50 % se abona a sus honorarios. La orientación inicial de 15 minutos es gratuita.',
+        a: 'La orientación inicial de 15 minutos por WhatsApp o llamada es gratuita. Si su caso requiere consulta, la consulta y revisión de documentos cuesta $300.000, IVA incluido; se paga antes de la consulta y no se abona a los honorarios.',
+      },
+      {
+        q: '¿Cuánto cobran por mi caso?',
+        a: 'Los honorarios de cada servicio se informan por escrito en la consulta, según la complejidad del caso, antes de empezar.',
       },
       {
         q: '¿Pueden borrar mis reportes negativos en centrales de riesgo?',
-        a: 'Solo pedimos eliminar un reporte cuando existe una causal legal. No garantizamos eliminaciones ni puntajes: la decisión es de la entidad y de la central de riesgo.',
-      },
-      {
-        q: '¿Qué es AVENZA BIENESTAR?',
-        a: 'Un beneficio que la empresa ofrece a sus trabajadores: una orientación jurídica y financiera de 20 minutos al mes, una charla virtual mensual y modelos de peticiones, desde $19.900 + IVA por trabajador al mes. Es confidencial: la empresa no sabe quién consulta ni sobre qué.',
+        a: 'Solo presentamos un reclamo cuando existe una causal legal. No garantizamos eliminaciones ni puntajes: la decisión es de la entidad y de la central de riesgo.',
       },
     ],
   },

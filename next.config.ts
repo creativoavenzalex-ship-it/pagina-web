@@ -57,6 +57,11 @@ const nextConfig: NextConfig = {
       { source: '/contactanos', destination: '/contacto/', permanent: true },
       { source: '/afiliate', destination: '/soluciones/planes/', permanent: true },
       { source: '/faq', destination: '/preguntas-frecuentes/', permanent: true },
+      // AVENZA HOGAR y AVENZA BIENESTAR salieron del sitio (brief del 12/12/2026).
+      { source: '/personas/plan-hogar', destination: '/personas/', permanent: true },
+      { source: '/personas/plan-hogar/', destination: '/personas/', permanent: true },
+      { source: '/bienestar-laboral', destination: '/soluciones/', permanent: true },
+      { source: '/bienestar-laboral/', destination: '/soluciones/', permanent: true },
     ];
   },
 };

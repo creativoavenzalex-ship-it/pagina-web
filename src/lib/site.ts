@@ -1,6 +1,6 @@
 /**
  * Configuración institucional de AVENZA LEX.
- * Fuente: portafolios AVENZA LEX (Empresas, Personas y Bienestar), dic. 2026.
+ * Fuente: portafolios AVENZA LEX (Empresas y Personas), dic. 2026; brief de cambios del 12/12/2026.
  * Los campos marcados con PENDIENTE requieren validación de los socios antes de publicar.
  */
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.avenzalex.com').replace(/\/$/, '');
@@ -15,10 +15,12 @@ export const site = {
     city: 'Bogotá D.C.',
     region: 'Bogotá D.C.',
     country: 'CO',
+    /** La oficina atiende con cita previa (decisión 15/12/2026). */
+    note: 'Atención presencial con cita previa',
   },
-  phoneDisplay: '310 408 6374',
-  phoneE164: '+573104086374',
-  whatsapp: '573104086374',
+  phoneDisplay: '312 374 5533',
+  phoneE164: '+573123745533',
+  whatsapp: '573123745533',
   email: 'clientes@avenzalex.com',
   /** Socio y representante legal. */
   legalRep: 'Fredy Hernando Hernández Camacho',
@@ -26,12 +28,18 @@ export const site = {
   partner2: { name: '', role: '' },
   /** PENDIENTE: horario de atención no confirmado. */
   hours: 'Lunes a viernes · horario pendiente de confirmar',
-  /** PENDIENTE: redes sociales oficiales. Deja vacío lo que no exista. */
+  /** Redes sociales oficiales. Deja vacío lo que no exista. */
   social: {
-    instagram: '',
+    instagram: 'https://www.instagram.com/avenzalex/',
     linkedin: '',
     facebook: '',
     tiktok: '',
+  },
+  /** Perfil de Empresa en Google (ficha con reseñas). */
+  google: {
+    profileUrl: 'https://maps.app.goo.gl/ZoUmvtxJzUQjebXC6',
+    /** Abre la ficha por su CID (estable, sin parámetros de sesión). */
+    mapsUrl: 'https://www.google.com/maps?cid=5488366558670087052',
   },
   /** Contenedor de Google Tag Manager del sitio. Se puede reemplazar con NEXT_PUBLIC_GTM_ID. */
   gtmId: 'GTM-NGM3MCB6',
@@ -46,13 +54,6 @@ export const site = {
     lead: 'zOk6CKS1r8odEPOJ46hF', // «Formulario enviado» (objetivo Enviar formulario de clientes potenciales)
   },
   launch: '2026-12',
-  /** Mostrar precios publicados. */
-  showPrices: true,
-  /** Beneficio por contratación de plan (ficha AVENZA BIENESTAR, condición 9). */
-  launchOffer: {
-    enabled: true,
-    text: 'Al contratar un plan semestral o anual, AVENZA BIENESTAR va incluido sin costo los dos primeros meses para hasta 20 de sus trabajadores.',
-  },
 } as const;
 
 export type WaContext = { source: string; plan?: string; topic?: string };
@@ -70,7 +71,6 @@ export function whatsappLink({ source, plan, topic }: WaContext): string {
 export const nav = [
   { href: '/soluciones/', label: 'Empresas' },
   { href: '/personas/', label: 'Personas' },
-  { href: '/bienestar-laboral/', label: 'Bienestar laboral' },
   { href: '/recursos/', label: 'Recursos' },
   { href: '/nosotros/', label: 'Nosotros' },
   { href: '/contacto/', label: 'Contacto' },

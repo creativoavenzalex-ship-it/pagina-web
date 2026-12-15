@@ -4,7 +4,7 @@ import Link from 'next/link';
 import Script from 'next/script';
 import { useRouter } from 'next/navigation';
 import { useRef, useState } from 'react';
-import { interestOptions, leadSchema } from '@/lib/lead-schema';
+import { kindOptions, leadSchema, workersOptions } from '@/lib/lead-schema';
 import { getAttribution, track } from '@/lib/analytics';
 import { whatsappLink } from '@/lib/site';
 import { Icon, Arrow } from './Icon';
@@ -17,7 +17,7 @@ export function LeadForm({
   defaultInterest = 'diagnostico',
   source = 'form',
   title = 'Cuéntenos su caso',
-  subtitle = 'Le respondemos en horas hábiles con una orientación inicial gratuita: 20 minutos para empresas y 15 minutos para personas.',
+  subtitle = 'Déjenos su nombre y su WhatsApp. Le escribimos en horas hábiles para su orientación inicial gratuita.',
 }: {
   defaultInterest?: string;
   source?: string;
@@ -30,6 +30,8 @@ export function LeadForm({
   const [sending, setSending] = useState(false);
   const started = useRef<number | null>(null);
   const formRef = useRef<HTMLFormElement>(null);
+  const initialKind = defaultInterest.startsWith('persona') ? 'persona' : defaultInterest === 'no-se' ? '' : 'empresa';
+  const [kind, setKind] = useState<string>(initialKind);
 
   const onFocus = () => {
     if (!started.current) {
@@ -44,10 +46,9 @@ export function LeadForm({
     return {
       name: String(fd.get('name') || ''),
       phone: String(fd.get('phone') || ''),
-      email: String(fd.get('email') || ''),
-      company: String(fd.get('company') || ''),
-      interest: String(fd.get('interest') || ''),
-      message: String(fd.get('message') || ''),
+      kind: String(fd.get('kind') || ''),
+      workers: kind === 'empresa' ? String(fd.get('workers') || '') : '',
+      interest: String(fd.get('interest') || 'no-se'),
       consentData: fd.get('consentData') === 'on' ? true : undefined,
       consentMarketing: fd.get('consentMarketing') === 'on',
       website: String(fd.get('website') || ''),
@@ -129,34 +130,46 @@ export function LeadForm({
           <input id={`${source}-phone`} name="phone" type="tel" inputMode="tel" autoComplete="tel" placeholder="310 123 4567" required maxLength={20} {...aria('phone')} />
           {err('phone')}
         </div>
-        <div className="field" {...field('email')}>
-          <label htmlFor={`${source}-email`}>Correo electrónico</label>
-          <input id={`${source}-email`} name="email" type="email" inputMode="email" autoComplete="email" required maxLength={120} {...aria('email')} />
-          {err('email')}
-        </div>
-        <div className="field" {...field('company')}>
-          <label htmlFor={`${source}-company`}>
-            Empresa <span className="opt">(si aplica)</span>
-          </label>
-          <input id={`${source}-company`} name="company" autoComplete="organization" maxLength={100} />
-        </div>
-        <div className="field full" {...field('interest')}>
-          <label htmlFor={`${source}-interest`}>¿En qué le ayudamos?</label>
-          <select id={`${source}-interest`} name="interest" defaultValue={defaultInterest} required {...aria('interest')}>
-            {interestOptions.map((o) => (
-              <option key={o.value} value={o.value}>
-                {o.label}
-              </option>
+        <fieldset className="field full seg-field" {...field('kind')}>
+          <legend>¿Es empresa o persona?</legend>
+          <div className="seg" role="radiogroup">
+            {kindOptions.map((o) => (
+              <label key={o.value} className="seg-opt">
+                <input
+                  type="radio"
+                  name="kind"
+                  value={o.value}
+                  checked={kind === o.value}
+                  onChange={() => setKind(o.value)}
+                  required
+                  {...aria('kind')}
+                />
+                <span>{o.label}</span>
+              </label>
             ))}
-          </select>
-          {err('interest')}
-        </div>
-        <div className="field full" {...field('message')}>
-          <label htmlFor={`${source}-message`}>Cuéntenos brevemente su situación</label>
-          <textarea id={`${source}-message`} name="message" required maxLength={600} {...aria('message')} />
-          <span className="hint">No incluya datos sensibles (salud, procesos penales, documentos de identidad). Los revisaremos en la conversación.</span>
-          {err('message')}
-        </div>
+          </div>
+          {err('kind')}
+        </fieldset>
+        {kind === 'empresa' && (
+          <div className="field full" {...field('workers')}>
+            <label htmlFor={`${source}-workers`}>Número de trabajadores</label>
+            <select id={`${source}-workers`} name="workers" defaultValue="" {...aria('workers')}>
+              <option value="" disabled>
+                Seleccione un rango
+              </option>
+              {workersOptions.map((o) => (
+                <option key={o.value} value={o.value}>
+                  {o.label}
+                </option>
+              ))}
+            </select>
+            {err('workers')}
+          </div>
+        )}
+        <input type="hidden" name="interest" value={defaultInterest} />
+        <p className="hint full" style={{ margin: 0 }}>
+          No incluya datos sensibles (salud, procesos penales, documentos de identidad). Los revisaremos en la conversación.
+        </p>
 
         <div className="hp" aria-hidden="true">
           <label htmlFor={`${source}-website`}>No llenar este campo</label>

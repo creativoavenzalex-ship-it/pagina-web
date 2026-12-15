@@ -5,6 +5,7 @@ import { site, whatsappLink } from '@/lib/site';
 import { solutions } from '@/content/solutions';
 import { categories } from '@/content/categories';
 import { personaLines } from '@/content/personas';
+import { plans } from '@/content/plans';
 
 export function Footer() {
   const social = Object.entries(site.social).filter(([, v]) => v) as [
@@ -18,17 +19,20 @@ export function Footer() {
           <div className="footer-about">
             <Logo variant="plate" height={64} />
             <p>
-              Abogados en Bogotá para empresas y personas: planes jurídicos por suscripción, servicios para deudas, pensiones
-              y trámites, y bienestar laboral. Atención presencial y virtual.
+              Abogados en Bogotá para empresas y personas: planes jurídicos por suscripción con atención directa de los socios,
+              y servicios para deudas, pensiones y trámites. Atención presencial con cita previa y virtual.
             </p>
             <address className="footer-contact" style={{ fontStyle: 'normal' }}>
               <span>{site.legalName} · NIT {site.nit}</span>
-              <span>{site.address.street}, {site.address.city}</span>
+              <span>{site.address.street}, {site.address.city} · con cita previa</span>
               <a href={`tel:${site.phoneE164}`}>Cel. {site.phoneDisplay}</a>
               <a href={whatsappLink({ source: 'footer' })} target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-track-label="footer">
                 WhatsApp {site.phoneDisplay}
               </a>
               <a href={`mailto:${site.email}`}>{site.email}</a>
+              <a href={site.google.profileUrl} target="_blank" rel="noopener noreferrer" data-track="cta_click" data-track-label="footer_google_reviews">
+                ★ Reseñas en Google
+              </a>
             </address>
             {social.length > 0 && (
               <div className="social">
@@ -43,21 +47,19 @@ export function Footer() {
           <div>
             <h2>Empresas</h2>
             <ul>
-              <li><Link href="/soluciones/planes/">Planes y precios</Link></li>
-              <li><Link href="/soluciones/planes/esencial/">Plan Esencial</Link></li>
-              <li><Link href="/soluciones/planes/empresarial/">Plan Empresarial</Link></li>
-              <li><Link href="/soluciones/planes/corporativo/">Plan Corporativo</Link></li>
+              <li><Link href="/soluciones/planes/">Planes para empresas</Link></li>
+              {plans.map((p) => (
+                <li key={p.id}><Link href={`/soluciones/planes/${p.id}/`}>Plan {p.name}</Link></li>
+              ))}
               {solutions.map((s) => (
                 <li key={s.slug}><Link href={`/soluciones/${s.slug}/`}>{s.name}</Link></li>
               ))}
-              <li><Link href="/bienestar-laboral/">AVENZA BIENESTAR</Link></li>
             </ul>
           </div>
           <div>
             <h2>Personas</h2>
             <ul>
               <li><Link href="/personas/">AVENZA PERSONAS</Link></li>
-              <li><Link href="/personas/plan-hogar/">AVENZA HOGAR (plan familiar)</Link></li>
               {personaLines.map((l) => (
                 <li key={l.slug}><Link href={`/personas/${l.slug}/`}>{l.name}</Link></li>
               ))}

@@ -8,13 +8,14 @@ import { Icon, Arrow } from './Icon';
 import { solutions } from '@/content/solutions';
 import { categories } from '@/content/categories';
 import { personaLines } from '@/content/personas';
-import { nav } from '@/lib/site';
+import { plans } from '@/content/plans';
+import { nav, site, whatsappLink } from '@/lib/site';
 
-const planLinks = [
-  { href: '/soluciones/planes/esencial/', name: 'Plan Esencial', desc: 'Hasta 10 trabajadores · 4 h al mes · desde $666.000' },
-  { href: '/soluciones/planes/empresarial/', name: 'Plan Empresarial', desc: 'De 11 a 50 trabajadores · 6 h al mes · desde $999.000' },
-  { href: '/soluciones/planes/corporativo/', name: 'Plan Corporativo', desc: 'Más de 50 trabajadores · a la medida' },
-];
+const planLinks = plans.map((p) => ({
+  href: `/soluciones/planes/${p.id}/`,
+  name: `Plan ${p.name}`,
+  desc: `${p.size} · ${p.employees.toLowerCase()}`,
+}));
 
 export function Header() {
   const pathname = usePathname();
@@ -137,19 +138,10 @@ export function Header() {
                               </Link>
                             </li>
                           ))}
-                          <li>
-                            <Link className="mega-item" href="/bienestar-laboral/">
-                              <span className="mega-ico"><Icon name="heart" size={18} /></span>
-                              <span>
-                                <strong>AVENZA BIENESTAR</strong>
-                                <span>Beneficio para sus trabajadores</span>
-                              </span>
-                            </Link>
-                          </li>
                         </ul>
                       </div>
                       <div className="mega-foot">
-                        <span>¿No sabe cuál necesita? Empiece con un diagnóstico legal gratuito de 20 minutos.</span>
+                        <span>¿No sabe cuál necesita? Empiece con un diagnóstico legal gratuito.</span>
                         <Link href="/soluciones/" className="link-arrow" style={{ color: '#fff' }}>
                           Ver todo para empresas <Arrow />
                         </Link>
@@ -168,8 +160,8 @@ export function Header() {
           </nav>
 
           <div className="header-cta">
-            <a className="btn btn-sm btn-wa" href="https://wa.me/573104086374?text=Hola%2C%20AVENZA%20LEX.%20Quiero%20una%20orientaci%C3%B3n%20inicial%20gratuita." target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-track-label="header_whatsapp">
-              <Icon name="whatsapp" size={16} /> 310 408 6374
+            <a className="btn btn-sm btn-wa" href={whatsappLink({ source: 'header' })} target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-track-label="header_whatsapp">
+              <Icon name="whatsapp" size={16} /> {site.phoneDisplay}
             </a>
           </div>
 
@@ -198,7 +190,7 @@ export function Header() {
                 </summary>
                 <div className="m-sub">
                   <Link href="/soluciones/">Todo para empresas</Link>
-                  <Link href="/soluciones/planes/">Planes y precios</Link>
+                  <Link href="/soluciones/planes/">Planes para empresas</Link>
                   {planLinks.map((p) => (
                     <Link key={p.href} href={p.href}>{p.name}</Link>
                   ))}
@@ -214,15 +206,13 @@ export function Header() {
                   Personas <Icon name="chevron" size={20} />
                 </summary>
                 <div className="m-sub">
-                  <Link href="/personas/">AVENZA PERSONAS: servicios y tarifas</Link>
-                  <Link href="/personas/plan-hogar/">AVENZA HOGAR: plan familiar</Link>
+                  <Link href="/personas/">AVENZA PERSONAS: servicios</Link>
                   {personaLines.map((l) => (
                     <Link key={l.slug} href={`/personas/${l.slug}/`}>{l.name}</Link>
                   ))}
                 </div>
               </details>
             </li>
-            <li><Link className="m-link" href="/bienestar-laboral/">Bienestar laboral</Link></li>
             <li>
               <details>
                 <summary>

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: '%s | AVENZA LEX',
   },
   description:
-    'Abogados en Bogotá para empresas y personas: planes jurídicos por suscripción desde $666.000 + IVA, deudas, pensiones, trámites y bienestar laboral.',
+    'Abogados en Bogotá para empresas y personas: planes jurídicos por suscripción con atención directa de los socios, deudas, pensiones y trámites.',
   applicationName: site.name,
   authors: [{ name: site.legalName }],
   formatDetection: { telephone: false },

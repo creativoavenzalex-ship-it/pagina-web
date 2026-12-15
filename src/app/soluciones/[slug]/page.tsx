@@ -43,7 +43,7 @@ export default async function SolutionPage({ params }: Props) {
           { name: 'Empresas', path: '/soluciones/' },
           { name: s.name, path: `/soluciones/${s.slug}/` },
         ]}
-        eyebrow={s.provider === 'propio' ? 'Servicio de AVENZA LEX' : 'Red aliada'}
+        eyebrow="Servicio de AVENZA LEX"
         title={s.h1}
         lead={s.short}
       >
@@ -112,7 +112,7 @@ export default async function SolutionPage({ params }: Props) {
             </div>
             <div className="panel">
               <h3>¿Tu empresa necesita acompañamiento permanente?</h3>
-              <p className="muted" style={{ fontSize: 15 }}>Los planes incluyen horas de trabajo profesional al mes para consultas y documentos, con condiciones preferenciales en este servicio.</p>
+              <p className="muted" style={{ fontSize: 15 }}>Los planes incluyen atención directa de los socios para consultas y documentos, con condiciones preferenciales en este servicio.</p>
               <Link href="/soluciones/planes/" className="link-arrow">Ver planes <Arrow /></Link>
             </div>
           </aside>

@@ -1,21 +1,13 @@
 import type { PersonaService } from '@/content/personas';
-import { hogar } from '@/content/personas';
+import { feesNote, freeOrientationCta, membership } from '@/content/personas';
+import { whatsappLink } from '@/lib/site';
+import { Icon } from './Icon';
 
-/** Precio con tarifa regular tachada (lanzamiento). */
-export function LaunchPrice({ regular, price }: { regular?: string; price: string }) {
-  return (
-    <span className="lp">
-      {regular && (
-        <s className="lp-old" aria-label={`Tarifa regular ${regular}`}>
-          {regular}
-        </s>
-      )}
-      <strong>{price}</strong>
-    </span>
-  );
-}
-
-export function ServicesTable({ services, caption }: { services: PersonaService[]; caption: string }) {
+/**
+ * Servicios de AVENZA PERSONAS sin honorarios publicados: cada servicio dice
+ * «Honorarios: se informan en la consulta» y lleva a la orientación gratuita por WhatsApp.
+ */
+export function ServicesTable({ services, caption, source }: { services: PersonaService[]; caption: string; source: string }) {
   return (
     <div className="table-wrap" role="region" aria-label={caption} tabIndex={0}>
       <table className="compare svc-table">
@@ -24,7 +16,7 @@ export function ServicesTable({ services, caption }: { services: PersonaService[
           <tr>
             <th scope="col">Servicio</th>
             <th scope="col">Qué incluye</th>
-            <th scope="col">Valor (IVA incluido)</th>
+            <th scope="col">Honorarios</th>
           </tr>
         </thead>
         <tbody>
@@ -33,7 +25,19 @@ export function ServicesTable({ services, caption }: { services: PersonaService[
               <th scope="row">{s.name}</th>
               <td>{s.includes}</td>
               <td>
-                <LaunchPrice regular={s.regular} price={s.price} />
+                <span className="svc-fee">
+                  <strong>{feesNote}</strong>
+                  <a
+                    className="link-arrow"
+                    href={whatsappLink({ source: `${source}-svc`, topic: s.name })}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-track="whatsapp_click"
+                    data-track-label={`${source}_svc`}
+                  >
+                    <Icon name="whatsapp" size={15} /> {freeOrientationCta}
+                  </a>
+                </span>
               </td>
             </tr>
           ))}
@@ -43,37 +47,33 @@ export function ServicesTable({ services, caption }: { services: PersonaService[
   );
 }
 
-/** Tabla comparativa de AVENZA HOGAR (Hogar vs. Hogar Plus). */
-export function HogarTable() {
+/** Tabla de la membresía personal: lanzamiento, regular y ahorro (sin precios tachados ni «antes»). */
+export function MembershipTable() {
+  const rows = [
+    { k: 'Mensual', v: membership.monthly },
+    { k: 'Anual (2 meses gratis)', v: membership.yearly },
+  ];
   return (
-    <div className="table-wrap" role="region" aria-label="Lo que incluye cada plan AVENZA HOGAR" tabIndex={0}>
-      <table className="compare hogar-table">
-        <caption className="sr-only">Cupos compartidos para la familia en los planes Hogar y Hogar Plus</caption>
+    <div className="table-wrap" role="region" aria-label="Valores de la membresía personal" tabIndex={0}>
+      <table className="compare">
+        <caption className="sr-only">Membresía personal de AVENZA PERSONAS (1 persona), IVA incluido</caption>
         <thead>
           <tr>
-            <th scope="col">Cupos compartidos para la familia</th>
-            <th scope="col">{hogar.tiers[0].name}</th>
-            <th scope="col" className="hl">{hogar.tiers[1].name}</th>
+            <th scope="col">Pago</th>
+            <th scope="col">Lanzamiento</th>
+            <th scope="col">Regular desde el 1 de mayo de 2027</th>
+            <th scope="col">Ahorra</th>
           </tr>
         </thead>
         <tbody>
-          {hogar.rows.map(([b, a, c]) => (
-            <tr key={b}>
-              <th scope="row">{b}</th>
-              <td>{a}</td>
-              <td>{c}</td>
+          {rows.map((r) => (
+            <tr key={r.k}>
+              <th scope="row">{r.k}</th>
+              <td><strong>{r.v.launch}</strong></td>
+              <td>{r.v.regular}</td>
+              <td>{r.v.save}</td>
             </tr>
           ))}
-          <tr className="hogar-price">
-            <th scope="row">Valor mensual (IVA incluido)</th>
-            <td><strong>{hogar.tiers[0].monthly}</strong></td>
-            <td><strong>{hogar.tiers[1].monthly}</strong></td>
-          </tr>
-          <tr className="hogar-price">
-            <th scope="row">Pago anual: dos meses gratis (IVA incluido)</th>
-            <td><strong>{hogar.tiers[0].yearly}</strong></td>
-            <td><strong>{hogar.tiers[1].yearly}</strong></td>
-          </tr>
         </tbody>
       </table>
     </div>

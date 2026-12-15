@@ -7,7 +7,7 @@ import { site, whatsappLink } from '@/lib/site';
 
 export const metadata: Metadata = pageMeta({
   title: 'Contacto: abogados en Bogotá para empresas y personas',
-  description: 'Escriba a AVENZA LEX por WhatsApp (310 408 6374), llamada o formulario. Orientación inicial gratuita para empresas y personas. Bogotá, Colombia.',
+  description: 'Escriba a AVENZA LEX por WhatsApp (312 374 5533), llamada o formulario. Orientación inicial gratuita para empresas y personas. Bogotá, Colombia.',
   path: '/contacto/',
 });
 
@@ -18,7 +18,7 @@ export default function Contacto() {
         crumbs={[{ name: 'Inicio', path: '/' }, { name: 'Contacto', path: '/contacto/' }]}
         eyebrow="Contacto"
         title="Cuéntenos su caso."
-        lead="Le decimos qué necesita, cuánto cuesta y cuánto tarda, antes de empezar. Orientación inicial gratuita: 20 minutos para empresas y 15 minutos para personas."
+        lead="Déjenos su nombre y su WhatsApp, y le escribimos en horas hábiles. Orientación inicial gratuita: diagnóstico legal para empresas y 15 minutos para personas."
       />
       <section className="section">
         <div className="container split">
@@ -36,10 +36,28 @@ export default function Contacto() {
               <ul className="ticks">
                 <li><Icon name="phone" size={16} /><a href={`tel:${site.phoneE164}`}>{site.phoneDisplay}</a></li>
                 <li><Icon name="mail" size={16} /><a href={`mailto:${site.email}`}>{site.email}</a></li>
-                <li><Icon name="pin" size={16} />{site.address.street}, {site.address.city}</li>
+                <li><Icon name="pin" size={16} />{site.address.street}, {site.address.city} · {site.address.note}</li>
                 <li><Icon name="clock" size={16} />{site.hours}</li>
               </ul>
               <p className="muted" style={{ fontSize: 13 }}>{site.legalName} · NIT {site.nit}</p>
+            </div>
+            <div className="panel">
+              <h2>Opiniones de clientes</h2>
+              <p className="muted" style={{ fontSize: 15 }}>Lea las reseñas de AVENZA LEX en Google o deje la suya si ya trabajó con nosotros.</p>
+              <ul className="ticks">
+                <li>
+                  <Icon name="mark" size={16} />
+                  <a href={site.google.profileUrl} target="_blank" rel="noopener noreferrer" data-track="cta_click" data-track-label="contacto_google_reviews">
+                    Ver y dejar reseñas en Google
+                  </a>
+                </li>
+                <li>
+                  <Icon name="instagram" size={16} />
+                  <a href={site.social.instagram} target="_blank" rel="noopener noreferrer" data-track="cta_click" data-track-label="contacto_instagram">
+                    Instagram @avenzalex
+                  </a>
+                </li>
+              </ul>
             </div>
           </aside>
         </div>

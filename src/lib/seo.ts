@@ -44,7 +44,7 @@ export function pageMeta({
 export const orgId = `${SITE_URL}/#organization`;
 
 export function organizationSchema() {
-  const sameAs = Object.values(site.social).filter(Boolean);
+  const sameAs = [...Object.values(site.social).filter(Boolean), site.google.mapsUrl];
   return {
     '@context': 'https://schema.org',
     '@type': ['Organization', 'LegalService'],
@@ -53,7 +53,7 @@ export function organizationSchema() {
     alternateName: site.name,
     slogan: site.tagline,
     description:
-      'Firma de abogados en Bogotá para empresas y personas: planes jurídicos por suscripción, deudas, centrales de riesgo, pensiones, trámites desde el exterior y bienestar laboral.',
+      'Firma de abogados en Bogotá para empresas y personas: planes jurídicos por suscripción, deudas, centrales de riesgo, pensiones, trámites desde el exterior y arriendos.',
     knowsAbout: ['Derecho laboral', 'Contratos comerciales', 'Cobro de cartera', 'Insolvencia de persona natural', 'Centrales de riesgo', 'Pensiones', 'Derecho del consumidor', 'Arrendamientos'],
     url: SITE_URL,
     logo: `${SITE_URL}/brand/logo-avenza-lex.png`,
@@ -69,6 +69,8 @@ export function organizationSchema() {
       addressCountry: site.address.country,
     },
     areaServed: [{ '@type': 'City', name: 'Bogotá' }, { '@type': 'Country', name: 'Colombia' }],
+    hasMap: site.google.mapsUrl,
+    founder: [{ '@type': 'Person', name: site.legalRep, jobTitle: 'Socio y representante legal' }],
     priceRange: '$$',
     ...(sameAs.length ? { sameAs } : {}),
   };

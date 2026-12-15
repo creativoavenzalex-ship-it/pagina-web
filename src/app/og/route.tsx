@@ -17,7 +17,7 @@ export function GET(req: Request) {
         <div style={{ display: 'flex', fontSize: 60, fontWeight: 700, lineHeight: 1.08, letterSpacing: -1.5, maxWidth: 1000 }}>{title}</div>
         <div style={{ display: 'flex', alignItems: 'center', gap: 24 }}>
           <div style={{ display: 'flex', height: 6, width: 220, background: '#ab1926', borderRadius: 6 }} />
-          <div style={{ display: 'flex', fontSize: 22, color: '#b5bdd8' }}>Empresas · Personas · Bienestar laboral · Bogotá</div>
+          <div style={{ display: 'flex', fontSize: 22, color: '#b5bdd8' }}>Empresas · Personas · Bogotá</div>
         </div>
       </div>
     ),

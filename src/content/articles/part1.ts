@@ -784,7 +784,7 @@ export const articlesPart1: Article[] = [
     ],
     readingMinutes: 7,
     publishedAt: '2026-12-01',
-    updatedAt: '2026-12-01',
+    updatedAt: '2026-12-15',
     intro:
       'Los errores de IVA más comunes en pymes son clasificarse mal como responsable o no responsable, confundir bienes excluidos con exentos, facturar sin cumplir los requisitos de la facturación electrónica y declarar tarde. Todos tienen consecuencias económicas, pero la mayoría se previene con una revisión periódica junto con su contador.',
     body: [
@@ -907,7 +907,7 @@ export const articlesPart1: Article[] = [
       { type: 'h2', id: 'como-prevenir', text: 'Cómo prevenir estos errores con su contador' },
       {
         type: 'p',
-        text: 'El cumplimiento tributario es un trabajo en equipo. En AVENZA LEX trabajamos con **contadores aliados** y revisamos el cumplimiento **junto con el contador de su empresa**: él lleva la contabilidad y las declaraciones, y nosotros aportamos la mirada legal sobre contratos, facturación, riesgos y respuesta a requerimientos.',
+        text: 'El cumplimiento tributario es un trabajo en equipo. En AVENZA LEX revisamos el cumplimiento **junto con el contador de su empresa**: él lleva la contabilidad y las declaraciones, y nosotros aportamos la mirada legal sobre contratos, facturación, riesgos y respuesta a requerimientos.',
       },
       {
         type: 'ul',

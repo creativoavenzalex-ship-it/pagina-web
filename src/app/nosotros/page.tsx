@@ -9,7 +9,7 @@ import { site } from '@/lib/site';
 export const metadata: Metadata = pageMeta({
   title: 'Nosotros: firma de abogados en Bogotá',
   description:
-    'AVENZA LEX S.A.S.: firma bogotana dirigida por sus socios. Planes jurídicos para empresas, servicios para personas y bienestar laboral.',
+    'AVENZA LEX S.A.S.: abogados en Bogotá dirigidos por sus socios. Prevenimos, negociamos y litigamos por su empresa y por usted.',
   path: '/nosotros/',
 });
 
@@ -19,8 +19,8 @@ export default function Nosotros() {
       <PageHero
         crumbs={[{ name: 'Inicio', path: '/' }, { name: 'Nosotros', path: '/nosotros/' }]}
         eyebrow="Nosotros"
-        title="Somos facilitadores: analizamos, proponemos y acompañamos."
-        lead="AVENZA LEX S.A.S. es una firma de Bogotá, dirigida por sus socios, que integra lo legal, los negocios y las finanzas para empresas, personas y trabajadores."
+        title="Somos abogados en Bogotá: prevenimos, negociamos y litigamos por su empresa y por usted."
+        lead="AVENZA LEX S.A.S. es una firma de Bogotá, dirigida por sus socios, que integra lo legal, los negocios y las finanzas para empresas y personas."
       />
       <section className="section">
         <div className="container value-grid">
@@ -32,10 +32,9 @@ export default function Nosotros() {
               paga. Creamos AVENZA LEX para que el respaldo jurídico esté presente antes, en las decisiones de todos los días.
             </p>
             <p className="muted">
-              Para las empresas, planes por suscripción con horas de trabajo profesional al mes, canal directo y tiempos máximos
-              de respuesta. Para las personas, AVENZA PERSONAS: deudas, pensiones, trámites y reclamos con tarifas publicadas.
-              Y para los equipos de trabajo, AVENZA BIENESTAR. Cuando un asunto requiere un especialista, lo coordinamos con
-              nuestra red de abogados aliados.
+              Para las empresas, planes por suscripción según su número de trabajadores, con atención directa de los socios.
+              Para las personas, AVENZA PERSONAS: deudas, pensiones, trámites y reclamos, con orientación inicial gratuita y
+              honorarios informados por escrito antes de empezar. Y cuando un asunto llega a un juez, lo representamos.
             </p>
           </div>
           <div className="value-cards">
@@ -71,11 +70,15 @@ export default function Nosotros() {
             </figure>
             <div className="trust-card span2">
               <span className="ico-tile"><Icon name="link" size={22} /></span>
-              <h3>Socios que atienden cada cuenta y red aliada</h3>
+              <h3>Socios que atienden cada cuenta</h3>
               <p>
-                La firma está dirigida por sus dos socios, que atienden personalmente cada cuenta. Cuando un asunto requiere un
-                especialista, lo coordinamos con nuestra red de abogados aliados. Las conciliaciones se realizan en un centro de
-                conciliación aliado y los asuntos tributarios se coordinan con el contador de la empresa.
+                La firma está dirigida por sus dos socios, que atienden personalmente cada cuenta. Representamos a nuestros clientes
+                ante jueces y autoridades, y los asuntos tributarios se coordinan con el contador de la empresa.
+              </p>
+              <p>
+                <a className="link-arrow" href={site.google.profileUrl} target="_blank" rel="noopener noreferrer" data-track="cta_click" data-track-label="nosotros_google_reviews">
+                  Ver reseñas de clientes en Google <Arrow />
+                </a>
               </p>
             </div>
           </div>

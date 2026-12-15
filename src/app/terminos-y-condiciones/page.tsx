@@ -17,11 +17,11 @@ export default function Page() {
       <p>Este sitio es operado por {site.legalName}. Al usarlo aceptas estos términos. El contenido es informativo y general; no constituye asesoría jurídica personalizada ni crea una relación abogado-cliente.</p>
       <h2>2. Planes de asistencia jurídica</h2>
       <ul>
-        <li>Los precios publicados no incluyen IVA y se pagan por anticipado (trimestral, semestral o anual).</li>
+        <li>El valor de cada plan se define según diagnóstico, consta en la propuesta escrita y se paga por anticipado (trimestral, semestral o anual).</li>
         <li>Los planes no tienen cláusula de permanencia.</li>
         <li>Uso razonable: {fairUse}</li>
         <li>No incluyen asuntos penales, tasas y gastos oficiales, ni acompañamientos presenciales adicionales.</li>
-        <li>Los tiempos de respuesta se cuentan en horas hábiles.</li>
+        <li>El tiempo de respuesta se pacta en el contrato según el plan.</li>
       </ul>
       <p>Las condiciones definitivas de cada plan constan en el contrato de suscripción.</p>
       <h2>3. Resultados</h2>
