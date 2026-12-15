@@ -8,7 +8,7 @@ import { ArticleTools } from '@/components/ArticleTools';
 import { Faq } from '@/components/Faq';
 import { JsonLd } from '@/components/JsonLd';
 import { Icon, Arrow } from '@/components/Icon';
-import { articles, getArticle, reviewer } from '@/content/articles';
+import { articles, getArticle, author } from '@/content/articles';
 import { getCategory } from '@/content/categories';
 import { getSolution } from '@/content/solutions';
 import { abs, orgId, pageMeta } from '@/lib/seo';
@@ -57,7 +57,7 @@ export default async function ArticlePage({ params }: Props) {
     image: abs(`/og/?title=${encodeURIComponent(a.title)}`),
     articleSection: cat.name,
     keywords: [a.keyword, ...a.relatedKeywords].join(', '),
-    author: { '@id': orgId },
+    author: { '@type': 'Person', name: author.fullName, jobTitle: author.role, worksFor: { '@id': orgId } },
     publisher: { '@id': orgId },
   };
 
@@ -78,7 +78,7 @@ export default async function ArticlePage({ params }: Props) {
           <span>Publicado: <strong><time dateTime={a.publishedAt}>{formatDate(a.publishedAt)}</time></strong></span>
           <span>Actualizado: <strong><time dateTime={a.updatedAt}>{formatDate(a.updatedAt)}</time></strong></span>
           <span>{a.readingMinutes} min de lectura</span>
-          <span>Revisión: <strong>{reviewer.name}</strong></span>
+          <span>Por: <strong>{author.name}</strong>, socio de AVENZA LEX</span>
         </div>
       </PageHero>
 

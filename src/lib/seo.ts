@@ -70,6 +70,7 @@ export function organizationSchema() {
     },
     areaServed: [{ '@type': 'City', name: 'Bogotá' }, { '@type': 'Country', name: 'Colombia' }],
     hasMap: site.google.mapsUrl,
+    openingHoursSpecification: site.openingHours.map((h) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: h.days, opens: h.opens, closes: h.closes })),
     founder: [{ '@type': 'Person', name: site.legalRep, jobTitle: 'Socio y representante legal' }],
     priceRange: '$$',
     ...(sameAs.length ? { sameAs } : {}),

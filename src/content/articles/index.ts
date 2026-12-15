@@ -12,8 +12,11 @@ export const articles: Article[] = [...articlesPart1, ...articlesPart2, ...artic
 export const getArticle = (slug: string) => articles.find((a) => a.slug === slug);
 export const articlesByCategory = (cat: string) => articles.filter((a) => a.category === cat);
 
-/** Responsable de revisión editorial. PENDIENTE: confirmar nombre y tarjeta profesional del abogado revisor. */
-export const reviewer = {
-  name: 'Equipo jurídico AVENZA LEX',
-  pending: true,
+/** Autor de todas las guías (confirmado por el cliente el 15/12/2026). */
+export const author = {
+  name: 'Fredy Hernández',
+  fullName: 'Fredy Hernando Hernández Camacho',
+  role: 'Socio y representante legal de AVENZA LEX',
 };
+/** Se conserva por compatibilidad: la revisión la firma el mismo autor. */
+export const reviewer = { name: author.name, pending: false };

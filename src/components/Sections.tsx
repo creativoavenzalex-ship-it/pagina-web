@@ -6,6 +6,7 @@ import { JsonLd } from './JsonLd';
 import { comparison, plans } from '@/content/plans';
 import { getCategory } from '@/content/categories';
 import type { Article } from '@/content/types';
+import { author } from '@/content/articles';
 import { breadcrumbSchema } from '@/lib/seo';
 import { site, whatsappLink } from '@/lib/site';
 
@@ -141,6 +142,7 @@ export function ResourceCard({ a, headingLevel = 3 }: { a: Article; headingLevel
       <div className="res-body">
         <div className="res-meta">
           <span className="res-cat">{cat.name}</span>
+          <span>Por {author.name}</span>
           <span>{a.readingMinutes} min de lectura</span>
         </div>
         <H>

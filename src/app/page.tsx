@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import { Icon, Arrow } from '@/components/Icon';
 import { HeroBg, Steps, CtaFinal } from '@/components/Sections';
 import { PlansSection } from '@/components/PlansSection';
+import { Reviews } from '@/components/Reviews';
 import { exclusions, valuePolicy } from '@/content/plans';
 import { personaLines, startingPoint, freeOrientationCta } from '@/content/personas';
 import { site, whatsappLink } from '@/lib/site';
@@ -182,6 +183,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* 3b · OPINIONES DE CLIENTES (Google) */}
+      <Reviews />
 
       {/* 4 · CÓMO TRABAJAMOS */}
       <section className="section bg-dark" id="como-funciona">

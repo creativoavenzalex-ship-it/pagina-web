@@ -26,8 +26,13 @@ export const site = {
   legalRep: 'Fredy Hernando Hernández Camacho',
   /** PENDIENTE (cliente): apellido y perfil de la socia Stephanie. Se publica cuando lo envíen. */
   partner2: { name: '', role: '' },
-  /** PENDIENTE: horario de atención no confirmado. */
-  hours: 'Lunes a viernes · horario pendiente de confirmar',
+  /** Horario de atención (confirmado por el cliente el 15/12/2026). */
+  hours: 'Lunes a viernes de 8:00 a. m. a 5:00 p. m. · sábados de 8:00 a. m. a 12:00 m.',
+  /** Mismo horario en formato schema.org. */
+  openingHours: [
+    { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '17:00' },
+    { days: ['Saturday'], opens: '08:00', closes: '12:00' },
+  ],
   /** Redes sociales oficiales. Deja vacío lo que no exista. */
   social: {
     instagram: 'https://www.instagram.com/avenzalex/',

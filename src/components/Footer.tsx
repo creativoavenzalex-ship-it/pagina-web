@@ -25,6 +25,7 @@ export function Footer() {
             <address className="footer-contact" style={{ fontStyle: 'normal' }}>
               <span>{site.legalName} · NIT {site.nit}</span>
               <span>{site.address.street}, {site.address.city} · con cita previa</span>
+              <span>{site.hours}</span>
               <a href={`tel:${site.phoneE164}`}>Cel. {site.phoneDisplay}</a>
               <a href={whatsappLink({ source: 'footer' })} target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-track-label="footer">
                 WhatsApp {site.phoneDisplay}
